@@ -109,9 +109,9 @@ GREY_L = HexColor('#9AA0AE')
 
 EPOCHS = {
     'ANTICHITÀ': dict(name='Antichità', color=HexColor('#B5532E'), icon='tempio'),
-    'MEDIOEVO': dict(name='Medioevo', color=HexColor('#6B4C9A'), icon='torre'),
+    'MEDIOEVO': dict(name='Medioevo', color=HexColor('#6B4C9A'), icon='scudo'),
     'ETÀ MODERNA': dict(name='Età moderna', color=HexColor('#1F7A8C'), icon='bussola'),
-    'OTTOCENTO': dict(name='Ottocento', color=HexColor('#4F7D3A'), icon='ingranaggio'),
+    'OTTOCENTO': dict(name='Ottocento', color=HexColor('#4F7D3A'), icon='lampadina'),
     'NOVECENTO': dict(name='Novecento', color=HexColor('#2B5FA8'), icon='aereo'),
     'DAL 2000 A OGGI': dict(name='Dal 2000', color=HexColor('#C2185B'), icon='smartphone'),
 }
@@ -289,6 +289,8 @@ def _gear_pts():
     return pts
 
 
+# Simboli delle epoche (D20): tempio, scudo, bussola, lampadina, aereo, smartphone.
+# Torre e ingranaggio restano disponibili ma non sono più usati.
 def icon(c, kind, cx, cy, s, color, lw=1.9):
     c.saveState()
     c.translate(cx, cy)
@@ -337,8 +339,19 @@ def icon(c, kind, cx, cy, s, color, lw=1.9):
            ('L', 10.2, 5.2), ('C', 10.2, 3.8, 10.8, 2.8, 12, 2.8)], close=True)
     elif kind == 'smartphone':
         c.roundRect(7, 2.5, 10, 19, 2.6, stroke=1, fill=0)
-        for y in (9, 12.5, 16):
-            P([('M', 10, y), ('L', 14, y)])
+        P([('M', 10.5, 5), ('L', 13.5, 5)])
+        P([('M', 10.5, 19), ('L', 13.5, 19)])
+    elif kind == 'scudo':
+        P([('M', 12, 3), ('C', 9.5, 4.3, 7, 4.8, 5, 4.8), ('L', 5, 11), ('C', 5, 15.5, 8, 19, 12, 21),
+           ('C', 16, 19, 19, 15.5, 19, 11), ('L', 19, 4.8), ('C', 17, 4.8, 14.5, 4.3, 12, 3)], close=True)
+        P([('M', 12, 7), ('L', 12, 17)])
+        P([('M', 8, 10.5), ('L', 16, 10.5)])
+    elif kind == 'lampadina':
+        P([('M', 9, 15.5), ('C', 9, 13.5, 6, 12, 6, 8.5), ('C', 6, 5.2, 8.7, 2.8, 12, 2.8),
+           ('C', 15.3, 2.8, 18, 5.2, 18, 8.5), ('C', 18, 12, 15, 13.5, 15, 15.5)], close=True)
+        for (x1, y, x2) in ((9.3, 17.5, 14.7), (9.8, 19.5, 14.2), (11, 21.3, 13)):
+            P([('M', x1, y), ('L', x2, y)])
+        P([('M', 10, 11), ('L', 11, 9), ('L', 12, 11), ('L', 13, 9), ('L', 14, 11)])
     c.restoreState()
 
 

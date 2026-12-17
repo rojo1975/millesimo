@@ -205,6 +205,17 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 
 **Perché.** Modificare a mano JSON da 120–300 carte è lento e facile da sbagliare, e i controlli oggi si vedono solo lanciando il generatore. Un database (SQLite, Datasette) avrebbe richiesto esportazioni a ogni modifica; un artifact su claude.ai non può scrivere nel repository. Giovanni ha chiesto i commit dall'app.
 
+## D20 · Simboli delle epoche
+
+**Decisione.** Un oggetto rappresentativo per epoca, a tratto uniforme con angoli arrotondati: Antichità il tempio, Medioevo lo scudo crociato, Età moderna la bussola, Ottocento la lampadina, Novecento l'aereo, Dal 2000 lo smartphone. Rispetto ai simboli dell'identità visiva originale cambiano il Medioevo (prima la torre), l'Ottocento (prima l'ingranaggio) e il disegno dello smartphone (ora solo contorno con due tacche, senza righe di testo). Scelti da Giovanni il 17 dicembre 2026. Valgono anche come soggetto delle sei incisioni (D10).
+
+**Perché.**
+- Giovanni voleva oggetti che rappresentino ciascuna epoca, non un tema unico (scartate le serie «il tempo», «le monete», «la scrittura»).
+- I simboli devono leggersi stampati piccoli: sulle carte misurano 5,4 mm (fascia del fronte), 4,6 mm (moneta del retro) e 3,6–4,2 mm (tessere). Provati a quella dimensione: si riconoscono tutti. Torre e ingranaggio erano meno chiari dello scudo e della lampadina. Scartati perché illeggibili sotto i 6 mm: caravella, cannocchiale, drone, tricorno, elmi, visore, alloro.
+- Disegni nuovi, fatti per il progetto: nessuna licenza di terzi.
+
+**Da controllare in stampa.** La lampadina è il simbolo più debole: a 4–5 mm il filamento si perde. Se nella prova di stampa non si legge, si toglie il filamento e restano bulbo e attacco.
+
 ---
 
 ## Questioni aperte
