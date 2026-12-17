@@ -237,6 +237,22 @@ Dal 2000 resta a 27 carte perché con un anno diverso per ogni carta gli anni 20
 
 **Conseguenze.** Il regolamento (`docs/regole-la-finestra.md`), il README, la guida `generatore/Uso.txt` e `materiali_finestra.py` dicevano «120 carte» perché descrivevano il prototipo: ora dicono 220. I PDF di stampa si rigenerano solo a mazzo definitivo.
 
+## D22 · Verifica del marchio «Millesimo» (prima ricerca, 17 dicembre 2026)
+
+**Decisione.** Il nome «Millesimo» resta, ma la registrazione non è ancora libera da dubbi: prima di stampare o di depositare serve una verifica ufficiale su UIBM ed EUIPO, meglio con un consulente di marchi. Nessuna decisione di cambiare nome.
+
+**Cosa è stato controllato.** Ricerca su TMview (banca dati di EUIPO che raccoglie UIBM, EUIPO, WIPO e altri uffici; non è un registro ufficiale e non ha effetto giuridico) con il nome esatto e con nomi simili (Millesima, Millesime, Millesimi, Millennio, Milesimo). Ricerca web di giochi o libri con lo stesso nome.
+
+**Risultati.**
+- Nessun marchio «Millesimo» nella classe 28 (giochi), né nell'UE (EUIPO), né come registrazione internazionale (WIPO). Nessun gioco o libro con questo nome è emerso dal web.
+- Italia, MILLESIMO (parola), classi 9 («software») e 36 («amministrazione condominiale»), titolare L'Informatica di Gemma Stefano, domanda 18/03/2019, registrato il 09/09/2019 (n. 2019000013609); scadenza prevista intorno a marzo 2029. Interessa se uscirà una versione digitale (classe 9).
+- Italia, MILLESIMO, classi 16, 35, 36, 38, 41, 42, titolari Franco Cicogna e Cariplo, domanda 09/07/1993, registrato il 12/04/1996 (n. 674958). Le classi 16 (materiale didattico, schede) e 41 (istruzione e informazione) toccano il campo di un gioco storico. In TMview risulta «Registrato», ma l'unico rinnovo annotato è del 2003: i rinnovi del 2013 e del 2023 non compaiono, quindi potrebbe essere scaduto. Da confermare sulla banca dati UIBM.
+- Marchi con parole simili ma diverse (MILLESIME e Millesima francesi, per lo più vino e carta; MILLENNIA di Paradox, videogioco) non si sovrappongono in modo evidente.
+
+**Perché non basta.** Un nome identico registrato in classi vicine può bloccare o contestare un deposito, anche se il prodotto è diverso; la valutazione di somiglianza spetta all'ufficio e ai tribunali. La verifica non ha coperto i marchi non registrati usati nel commercio.
+
+**Da fare.** Controllare su UIBM e EUIPO eSearch lo stato dei due marchi italiani; se il marchio 1993 è scaduto si può procedere; altrimenti valutare un accordo o un nome diverso per il prodotto fisico. Depositare «Millesimo» nelle classi 28, 16 e 41 (e 9 per l'app) solo dopo.
+
 ---
 
 ## Questioni aperte
@@ -244,7 +260,7 @@ Dal 2000 resta a 27 carte perché con un anno diverso per ogni carta gli anni 20
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
 - [ ] Confermare l'età in scatola (D9).
 - [x] Portare il mazzo del prototipo a 220 carte (D21): fatto il 17 dicembre 2026, 100 carte nuove con fonte verificata, anni tutti diversi e lettere A–D bilanciate.
-- [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
+- [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO (D22): prima ricerca fatta su TMview il 17 dicembre 2026, restano da confermare sui registri ufficiali i due marchi italiani identici (classi 9/36 del 2019 e 16/35/36/38/41/42 del 1993).
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 220 su 220 il 17 dicembre 2026; restano da verificare i fatti dei tre file da 300 che non sono entrati nel mazzo.
