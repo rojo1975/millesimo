@@ -246,7 +246,7 @@ def tessere_monete(out_dir, anni):
 
 
 # ------------------------------------------------------------------ regolamento
-def regolamento(out_dir):
+def regolamento(out_dir, n_carte=220):
     c = nuova(os.path.join(out_dir, 'regolamento.pdf'), 210, 297, 'Millesimo · Ogni anno al suo posto · regolamento')
     g.begin_page(c)
     X, W = 18.0, 174.0
@@ -264,7 +264,7 @@ def regolamento(out_dir):
 
     # colonna sinistra e destra della parte alta
     y = titolo('Nella scatola', 58)
-    y = paragrafo(c, '120 carte: davanti il fatto, dietro l’anno e una curiosità · 1 plancia · '
+    y = paragrafo(c, f'{n_carte} carte: davanti il fatto, dietro l’anno e una curiosità · 1 plancia · '
                      '24 tessere A–D (4 per giocatore, un colore a testa) · 42 monete.', X, y, 82)
     y = titolo('Preparazione', y + 4)
     y = paragrafo(c, 'Ognuno prende le 4 tessere del suo colore. Mescolate il mazzo e posatelo con il fatto in '
@@ -382,7 +382,7 @@ def main():
     random.Random(1).shuffle(anni)
     plancia(a.output)
     tessere_monete(a.output, anni or ['1492'])
-    regolamento(a.output)
+    regolamento(a.output, len(carte))
     print('Fatto: plancia_A3.pdf, plancia_2xA4.pdf, tessere_monete.pdf, regolamento.pdf in', a.output)
 
 

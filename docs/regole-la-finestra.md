@@ -6,7 +6,7 @@
 
 ## Nella scatola
 
-- 120 carte: davanti il fatto; dietro titolo breve, anno e una curiosità
+- 220 carte: davanti il fatto; dietro titolo breve, anno e una curiosità
 - 1 plancia con tre posti per le carte e le lettere A–D negli spazi
 - 24 tessere A–D (4 per giocatore, un colore e un simbolo a testa)
 - 42 monete

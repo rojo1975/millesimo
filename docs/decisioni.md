@@ -67,7 +67,7 @@ Ultimo aggiornamento: 17 dicembre 2026
 
 ## D8 · Mazzo del prototipo
 
-**Decisione.** 120 carte, 20 per epoca, prima i livelli 1–2, senza temi delicati.
+**Decisione.** 120 carte, 20 per epoca, prima i livelli 1–2, senza temi delicati. (Il numero di carte è superato da D21: il mazzo del prototipo diventa la scatola base da 220 carte.)
 
 **Perché.** I playtest devono coinvolgere anche famiglie e persone non appassionate; 20 carte per epoca bastano per partite variate.
 
@@ -175,7 +175,11 @@ Testi cambiati per aderire alla fonte: Higgs «il CERN annuncia l'osservazione d
 
 Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzione della pila» (1800: scoperta a fine 1799, annuncio il 20 marzo 1800); Bell «presenta la domanda di brevetto» (6 febbraio 1876); Porta Pia «l'esercito italiano occupa Roma» (20 settembre 1870, Roma capitale è del 1871); Topolino «Walt Disney crea Topolino» (1928, la voce non cita Steamboat Willie).
 
-**Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso), leggendo il testo di ogni voce e cercando l'anno: la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova).
+Quarta tornata, 100 carte nuove per arrivare a 220 (17 dicembre 2026, su richiesta di Giovanni, vedi D21): prese dai 900 fatti (tranne Pompei, nuova) e inserite nel mazzo solo dopo aver trovato una fonte che confermasse evento e anno; i candidati senza riscontro sono stati scartati e sostituiti (per esempio il primo volo in mongolfiera 1783, la cattura di Atahualpa 1532, Gutenberg 1455 perché la voce dà «1454 e 1455»). Il mazzo è ora di 220 carte, numerate 1–220: le nuove sono 121–220, in ordine di epoca. Risultato: 220 carte verificate, 0 in «proposta», 0 senza fonte; 202 su Treccani e 18 su fonti istituzionali; nessun anno ripetuto su tutte le 220.
+Testi cambiati per aderire alla fonte: Spagna 711 «Gli Arabi iniziano la conquista della Spagna visigota» (la voce dice «Arabi», non «arabo-berbere»); Gengis Khan 1206 «Una dieta mongola riconosce Temüjin come Gengis Khan» (la voce: sovranità «riconosciuta nel 1206 da una dieta panmongola»); Marco Polo 1271 «parte per il viaggio in Asia verso la corte del Gran Khan» (la voce: «Partito (1271) da Laiazzo»); Giovanna d'Arco 1429 «guida l'esercito francese in soccorso di Orléans» (la voce: «che andava a soccorrere Orléans»); Champollion 1822 «riesce a decifrare i geroglifici» (la voce: «riuscì a decifrare»); Penny Black 1840 «il primo francobollo della storia» (la voce non dice «adesivo»); Esposizione universale 1851 «Si apre a Londra la prima Esposizione universale» (la voce non nomina il Crystal Palace). L'armistizio del 1918 è diventato «Armistizio di Villa Giusti: l'Austria-Ungheria cessa le ostilità», 3 novembre 1918 (voce Villa Giusti), perché l'armistizio con la Germania dell'11 novembre non è stato verificato. Curiosità corrette: incendio di Roma 64 (la voce Incendio dà «tre giorni» per l'incendio dell'80 sotto Tito, non per quello del 64: tolti i «sei giorni», resta l'accusa ai cristiani secondo Tacito); Convenzione di Ginevra 1864 (la Croce Rossa non nasce nello stesso anno: la voce dice che nasce «sotto gli auspici» della convenzione).
+Dal 2000 resta a 27 carte perché con un anno diverso per ogni carta gli anni 2000–2025 liberi erano 7; le 7 nuove sono tutte su fonti istituzionali: Columbia 2003 (NASA), pandemia H1N1 2009 (OMS, comunicato dell'11 giugno 2009), Mondiale in Sudafrica 2010 (FIFA), New Horizons su Plutone 2015 (NASA), Rio 2016 (CIO), Cassini 2017 (NASA), Euclid 2023 (ESA). Le curiosità non sono coperte dalla fonte, come per le prime 120.
+
+**Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso), leggendo il testo di ogni voce e cercando l'anno: la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova). Per trovare la voce giusta serve la ricerca interna di Treccani (`/enciclopedia/ricerca/<testo>/`): il nome esatto (slug) ha spesso un suffisso come `_(Enciclopedia-Italiana)` o `_(Dizionario-di-Storia)`. La voce è accettata solo se l'anno compare vicino alle parole dell'evento nel testo.
 
 ## D17 · Ordine di aggiornamento: prima questo registro, poi GitHub
 
@@ -193,7 +197,7 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 
 **Perché.** Con una lettera giusta nel 40–70% dei casi nella vecchia modalità A–D si indovina senza conoscere la storia: era già il problema dei 601-900 originali (D14). Nella Finestra le lettere non si usano, ma i dati restano coerenti se si riprende la modalità classica o si usano le carte nelle espansioni. Lo spostamento a caso del solo PDF non sistemava i file, quindi chi li apriva o li filtrava vedeva ancora l'errore.
 
-**Limiti.** Alcune carte di anni vicini al 2025 non possono avere tutti gli errori dopo la risposta: lì si usano date sbagliate prima. Nei file restano anche alcune date sbagliate nel futuro (2026–2029) che c'erano già: sono solo date errate, non risposte.
+**Limiti.** Alcune carte di anni vicini al 2025 non possono avere tutti gli errori dopo la risposta: lì si usano date sbagliate prima. Nei file restano anche alcune date sbagliate nel futuro (2026–2029) che c'erano già: sono solo date errate, non risposte. Con il mazzo da 220 carte (D21) il prototipo è stato ribilanciato: 55 carte per lettera, senza toccare le prime 120.
 
 ## D19 · App locale per gestire le carte
 
@@ -216,16 +220,34 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 
 **Da controllare in stampa.** La lampadina è il simbolo più debole: a 4–5 mm il filamento si perde. Se nella prova di stampa non si legge, si toglie il filamento e restano bulbo e attacco.
 
+## D21 · Scatola base da 220 carte
+
+**Decisione.** La scatola base «Millesimo · Storia» ha 220 carte. Il mazzo del prototipo passa da 120 a 220 carte: le 120 già verificate restano, le altre 100 si prendono dai 900 fatti esistenti e si verificano con le stesse regole delle prime (D16: fonte autorevole per ogni carta, testo e anno allineati alla fonte, nessun anno ripetuto, lettere A–D al 25%). Le espansioni restano da circa 110 carte (D13). Deciso da Giovanni il 17 dicembre 2026.
+
+**Perché.**
+- Una partita usa circa 15–18 carte (3 della finestra più 12–15 turni). Con 120 carte si fanno circa 7 partite prima di rivedere le stesse carte, con 220 circa 13, con 300 circa 18. In un gioco in cui conta l'anno, una carta già vista perde quasi tutto il suo valore, quindi 120 carte si esauriscono in un paio di serate.
+- 220 carte tengono la scatola piccola e il prezzo da regalo (15–20 €, D7) e richiedono meno verifiche delle fonti di 300.
+- Le espansioni da circa 110 carte si sommano alla base e allungano la vita del gioco.
+
+**Alternative scartate.** 120 carte (troppo poche); 300 carte (più costo di verifica e di stampa, senza un vantaggio immediato).
+
+**Distribuzione per epoca.** Non più 20 per epoca (220 non si divide per sei) e non uguale per tutte: con un anno diverso per ogni carta, «Dal 2000» ha solo 26 anni disponibili (2000–2025) e 19 sono già usati, quindi ne restano 7. Obiettivo: Antichità 39, Medioevo 39, Età moderna 39, Ottocento 38, Novecento 38, Dal 2000 27. Si possono ripartire in modo diverso se in una epoca non si trovano abbastanza carte verificabili.
+
+**Stato al 17 dicembre 2026.** Fatto: `prototipo_finestra.json` ha 220 carte: Antichità 39, Medioevo 39, Età moderna 39, Ottocento 38, Novecento 38, Dal 2000 27, esattamente come da obiettivo. Tutte con fonte verificata (vedi D16), tutte con un anno diverso, lettere A–D 55 ciascuna (D18). Le 120 carte precedenti non sono state toccate. Le carte nuove comprendono anche 22 di livello 3 e 11 di livello 1 (67 di livello 2): il vincolo «prima i livelli 1–2» di D8 valeva per le 120 del prototipo, ma tra i fatti verificabili con una fonte autorevole c'erano troppo pochi livelli 1–2.
+
+**Conseguenze.** Il regolamento (`docs/regole-la-finestra.md`), il README, la guida `generatore/Uso.txt` e `materiali_finestra.py` dicevano «120 carte» perché descrivevano il prototipo: ora dicono 220. I PDF di stampa si rigenerano solo a mazzo definitivo.
+
 ---
 
 ## Questioni aperte
 
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
 - [ ] Confermare l'età in scatola (D9).
+- [x] Portare il mazzo del prototipo a 220 carte (D21): fatto il 17 dicembre 2026, 100 carte nuove con fonte verificata, anni tutti diversi e lettere A–D bilanciate.
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
-- [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 120 su 120 il 17 dicembre 2026; restano le carte degli altri file di fatti.
+- [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 220 su 220 il 17 dicembre 2026; restano da verificare i fatti dei tre file da 300 che non sono entrati nel mazzo.
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
 - [x] Ribilanciare le lettere delle risposte giuste (D18): fatto il 17 dicembre 2026 su prototipo e 900 fatti; da ripetere a ogni nuova carta con `bilancia_lettere.py`.
 - [ ] Rigenerare i PDF di stampa quando il mazzo del prototipo è definitivo (`genera_carte.py` e `materiali_finestra.py`, comandi nel README). I cinque PDF vecchi sono stati cancellati dal repository il 17 dicembre 2026, su richiesta di Giovanni, perché non riflettevano i testi cambiati e le carte sostituite.

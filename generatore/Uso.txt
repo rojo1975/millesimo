@@ -4,8 +4,9 @@ MILLESIMO · LA FINESTRA · come generare il prototipo
 0) Una sola volta
    pip install reportlab
 
-1) Scegli il mazzo (120 carte: 20 per epoca, prima i livelli 1-2, senza temi delicati)
-   python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o prototipo_finestra.json
+1) Il mazzo del prototipo (220 carte) è già pronto in prototipo_finestra.json, con fonte verificata per ogni carta.
+   Per estrarne uno nuovo dai 900 fatti (120 carte: 20 per epoca, prima i livelli 1-2, senza temi delicati):
+   python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o mazzo_estratto.json
    opzioni: --per-epoca 30   (più carte)   --seed 5   (un'altra estrazione)
 
 2) Stampa le carte (fronte = fatto, retro = anno coniato)

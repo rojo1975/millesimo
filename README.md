@@ -33,7 +33,7 @@ Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori). Regole complete i
 
 Il repository non contiene PDF di stampa: si generano con gli script (vedi sotto) quando il mazzo è definitivo. Dopo la generazione:
 
-- `carte_finestra_120.pdf`: fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
+- `carte_finestra_220.pdf`: fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
 - `plancia_A3.pdf` oppure `plancia_2xA4.pdf` (due metà da incollare)
 - `tessere_monete.pdf`: pagine 1–2 fronte/retro, pagina 3 solo fronte
 - `regolamento.pdf`: una pagina A4
@@ -56,8 +56,9 @@ Serve Python 3 con reportlab.
 cd generatore
 pip install -r requirements.txt
 
-# 1. scegliere il mazzo (20 carte per epoca, livelli 1-2, senza temi delicati)
-python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o prototipo_finestra.json
+# 1. il mazzo da 220 carte è già in prototipo_finestra.json (fonte verificata per ogni carta).
+#    Per estrarre un altro mazzo dai 900 fatti (non sovrascrivere prototipo_finestra.json):
+# python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o mazzo_estratto.json
 
 # 2. carte (modalità finestra, predefinita)
 python genera_carte.py prototipo_finestra.json -o carte_finestra.pdf
@@ -83,10 +84,10 @@ La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora spo
 
 - [x] Analisi dei concorrenti e scelta della variante
 - [x] Nome e sottotitolo: Millesimo – Ogni anno al suo posto
-- [x] Prototipo stampabile (120 carte, plancia, tessere, monete, regolamento)
+- [x] Prototipo stampabile (220 carte, plancia, tessere, monete, regolamento)
 - [x] Correzione dello sbilanciamento delle risposte A–D nel generatore
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra
-- [ ] Fonte autorevole verificata per ogni carta (prima le 120 del prototipo)
+- [x] Fonte autorevole verificata per ogni carta del mazzo da 220 (restano da verificare gli altri fatti dei tre file da 300)
 - [ ] Decidere l'età in scatola
 - [ ] Verificare il marchio «Millesimo» per giochi (classe 28) su UIBM ed EUIPO
 - [ ] Carte campione definitive e illustrazioni (sei incisioni, una per epoca)

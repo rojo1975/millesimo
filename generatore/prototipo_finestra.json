@@ -2829,6 +2829,2306 @@
         "verificata_il": "2026-12-17",
         "nota": "Giochi dal 7 al 23 febbraio 2014."
       }
+    },
+    {
+      "numero": 121,
+      "epoca": "Antichità",
+      "titolo": "Fondazione di Roma secondo la tradizione",
+      "opzioni": [
+        "829 a.C.",
+        "753 a.C.",
+        "715 a.C.",
+        "648 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "la data del 753 a.C. fu calcolata secoli dopo dall'erudito Varrone e poi adottata dai Romani.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Roma",
+        "url": "https://www.treccani.it/enciclopedia/roma/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La tradizione annalistica collocava la fondazione al «754 o 753 a.C.»; la carta usa il 753 a.C."
+      }
+    },
+    {
+      "numero": 122,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Maratona tra Ateniesi e Persiani",
+      "opzioni": [
+        "508 a.C.",
+        "490 a.C.",
+        "478 a.C.",
+        "398 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "la gara di 42,195 km deve il nome a questa battaglia, ma la corsa del messaggero è probabilmente una leggenda.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Maratona",
+        "url": "https://www.treccani.it/enciclopedia/maratona/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Dove fu combattuta nel 490 a.C. la celebre battaglia» con cui gli Ateniesi respinsero i Persiani."
+      }
+    },
+    {
+      "numero": 123,
+      "epoca": "Antichità",
+      "titolo": "Battaglia delle Termopili",
+      "opzioni": [
+        "480 a.C.",
+        "452 a.C.",
+        "393 a.C.",
+        "373 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "gli Spartani di Leonida erano 300 guerrieri, ma in tutto i Greci schierati alle Termopili erano alcune migliaia.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Termopili",
+        "url": "https://www.treccani.it/enciclopedia/termopili/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Passo dove i Greci, nel 480 a.C., tentarono di fermare l'esercito di Serse."
+      }
+    },
+    {
+      "numero": 124,
+      "epoca": "Antichità",
+      "titolo": "Morte di Pericle ad Atene",
+      "opzioni": [
+        "462 a.C.",
+        "429 a.C.",
+        "404 a.C.",
+        "375 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "Tucidide dedicò a Pericle un celebre ritratto elogiandone l'autorevolezza e la lungimiranza politica.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pèricle",
+        "url": "https://www.treccani.it/enciclopedia/pericle/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pericle: Atene 495 circa – 429 a.C."
+      }
+    },
+    {
+      "numero": 125,
+      "epoca": "Antichità",
+      "titolo": "Nasce Alessandro Magno",
+      "opzioni": [
+        "400 a.C.",
+        "376 a.C.",
+        "363 a.C.",
+        "356 a.C."
+      ],
+      "corretta": "D",
+      "curiosita": "Alessandro Magno ebbe come maestro il filosofo Aristotele.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Alessandro Magno",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-magno_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Alessandro III di Macedonia «nacque l'anno 356 a.C.»."
+      }
+    },
+    {
+      "numero": 126,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Isso",
+      "opzioni": [
+        "350 a.C.",
+        "333 a.C.",
+        "257 a.C.",
+        "241 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "dopo la battaglia di Isso, Alessandro catturò la famiglia di Dario III e la trattò con grande rispetto.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Isso",
+        "url": "https://www.treccani.it/enciclopedia/isso/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Vittoria di Alessandro Magno sui Persiani di Dario III nel 333 a.C."
+      }
+    },
+    {
+      "numero": 127,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Gaugamela: Alessandro Magno sconfigge definitivamente Dario III",
+      "opzioni": [
+        "408 a.C.",
+        "372 a.C.",
+        "354 a.C.",
+        "331 a.C."
+      ],
+      "corretta": "D",
+      "curiosita": "poco prima di Gaugamela Alessandro aveva fondato in Egitto Alessandria, destinata a diventare un grande centro culturale.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Gaugamela",
+        "url": "https://www.treccani.it/enciclopedia/gaugamela/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia del 331 a.C. tra Alessandro Magno e Dario III di Persia."
+      }
+    },
+    {
+      "numero": 128,
+      "epoca": "Antichità",
+      "titolo": "Inizia la prima guerra punica",
+      "opzioni": [
+        "368 a.C.",
+        "309 a.C.",
+        "264 a.C.",
+        "201 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "durante la prima guerra punica Roma costruì per la prima volta una grande flotta da guerra.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Puniche, guerre",
+        "url": "https://www.treccani.it/enciclopedia/guerre-puniche/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La prima guerra punica ebbe inizio nel 264 a.C.»"
+      }
+    },
+    {
+      "numero": 129,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Canne",
+      "opzioni": [
+        "333 a.C.",
+        "308 a.C.",
+        "236 a.C.",
+        "216 a.C."
+      ],
+      "corretta": "D",
+      "curiosita": "a Canne i Romani subirono un accerchiamento perfetto: la battaglia è ancora studiata nelle accademie militari.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Canne",
+        "url": "https://www.treccani.it/enciclopedia/canne/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Vittoria dei Cartaginesi di Annibale sui Romani nel 216 a.C."
+      }
+    },
+    {
+      "numero": 130,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Zama: Scipione sconfigge Annibale",
+      "opzioni": [
+        "317 a.C.",
+        "254 a.C.",
+        "202 a.C.",
+        "133 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "dopo Zama, Scipione ricevette il soprannome di Africano.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Zama",
+        "url": "https://www.treccani.it/enciclopedia/zama/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia del 202 a.C. presso Naraggara, dove Scipione l'Africano vinse Annibale."
+      }
+    },
+    {
+      "numero": 131,
+      "epoca": "Antichità",
+      "titolo": "Viene incisa in Egitto la Stele di Rosetta",
+      "opzioni": [
+        "264 a.C.",
+        "218 a.C.",
+        "196 a.C.",
+        "129 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "la Stele di Rosetta riporta lo stesso decreto in tre scritture diverse e permise nel 1822 di decifrare i geroglifici.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Rosetta",
+        "url": "https://www.treccani.it/enciclopedia/rosetta_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Stele di basalto nero «del tempo di Tolomeo Epifane (196 a. C.)», oggi al British Museum."
+      }
+    },
+    {
+      "numero": 132,
+      "epoca": "Antichità",
+      "titolo": "Inizia la rivolta di Spartaco",
+      "opzioni": [
+        "182 a.C.",
+        "115 a.C.",
+        "73 a.C.",
+        "23 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "Spartaco era un gladiatore trace e la sua rivolta tenne in scacco Roma per circa due anni.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Spàrtaco",
+        "url": "https://www.treccani.it/enciclopedia/spartaco/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La sua rivolta contro Roma «iniziata nel 73 a.C.»."
+      }
+    },
+    {
+      "numero": 133,
+      "epoca": "Antichità",
+      "titolo": "Giulio Cesare attraversa il Rubicone",
+      "opzioni": [
+        "148 a.C.",
+        "61 a.C.",
+        "49 a.C.",
+        "17 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "attraversare il Rubicone in armi era illegale: da qui l'espressione «passare il Rubicone».",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Dantesca",
+        "voce": "Rubicone",
+        "url": "https://www.treccani.it/enciclopedia/rubicone_(Enciclopedia-Dantesca)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Cesare passò il fiume con l'esercito nella notte del 10 marzo del 49 a.C."
+      }
+    },
+    {
+      "numero": 134,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Azio",
+      "opzioni": [
+        "134 a.C.",
+        "74 a.C.",
+        "51 a.C.",
+        "31 a.C."
+      ],
+      "corretta": "D",
+      "curiosita": "dopo Azio Ottaviano fondò Nicopoli, la «città della vittoria», vicino al luogo dello scontro.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Azio",
+        "url": "https://www.treccani.it/enciclopedia/azio/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il 2 settembre del 31 a.C. la flotta di Ottaviano, comandata da Agrippa, vinse quella di Antonio."
+      }
+    },
+    {
+      "numero": 135,
+      "epoca": "Antichità",
+      "titolo": "Grande incendio di Roma sotto Nerone",
+      "opzioni": [
+        "16",
+        "27",
+        "45",
+        "64"
+      ],
+      "corretta": "D",
+      "curiosita": "secondo lo storico Tacito, Nerone accusò i cristiani di avere appiccato l'incendio.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Incendio",
+        "url": "https://www.treccani.it/enciclopedia/incendio_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Notissimo è l'incendio neroniano del 64.» La voce non dà altri dettagli."
+      }
+    },
+    {
+      "numero": 136,
+      "epoca": "Antichità",
+      "titolo": "Editto di Caracalla: cittadinanza romana a quasi tutti gli abitanti dell'Impero",
+      "opzioni": [
+        "212",
+        "275",
+        "287",
+        "298"
+      ],
+      "corretta": "A",
+      "curiosita": "Caracalla era un soprannome, dal nome di un mantello gallico: il suo vero nome era Marco Aurelio Antonino.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Caracalla",
+        "url": "https://www.treccani.it/enciclopedia/caracalla_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Costituzione antoniniana: Caracalla «l'anno 212 d. C. elargì la cittadinanza romana agli abitanti liberi dell'Impero»."
+      }
+    },
+    {
+      "numero": 137,
+      "epoca": "Antichità",
+      "titolo": "Concilio di Nicea",
+      "opzioni": [
+        "220",
+        "234",
+        "246",
+        "325"
+      ],
+      "corretta": "D",
+      "curiosita": "dal concilio di Nicea nasce il primo nucleo del Credo ancora recitato da molti cristiani.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Nicea",
+        "url": "https://www.treccani.it/enciclopedia/nicea/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il primo concilio, «I ecumenico, 325», inaugurato e chiuso da Costantino, condannò l'eresia di Ario."
+      }
+    },
+    {
+      "numero": 138,
+      "epoca": "Antichità",
+      "titolo": "I Visigoti di Alarico saccheggiano Roma",
+      "opzioni": [
+        "383",
+        "395",
+        "410",
+        "453"
+      ],
+      "corretta": "C",
+      "curiosita": "il saccheggio di Roma da parte di Alarico durò tre giorni e scosse tutto il mondo antico.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Alarico I",
+        "url": "https://www.treccani.it/enciclopedia/alarico-i/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Condottiero dei Visigoti, «autore del celebre saccheggio di Roma del 410»."
+      }
+    },
+    {
+      "numero": 139,
+      "epoca": "Antichità",
+      "titolo": "L'eruzione del Vesuvio seppellisce Pompei",
+      "opzioni": [
+        "44",
+        "79",
+        "121",
+        "176"
+      ],
+      "corretta": "B",
+      "curiosita": "la città restò sepolta sotto cenere e lapilli per circa diciassette secoli, fino alle prime scoperte del Settecento.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pompei",
+        "url": "https://www.treccani.it/enciclopedia/pompei/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel 79 la grandiosa eruzione del Vesuvio la seppellì sotto uno strato di lapilli e ceneri.»"
+      }
+    },
+    {
+      "numero": 140,
+      "epoca": "Medioevo",
+      "titolo": "I Longobardi guidati da Alboino invadono l'Italia",
+      "opzioni": [
+        "559",
+        "568",
+        "637",
+        "647"
+      ],
+      "corretta": "B",
+      "curiosita": "la discesa dei Longobardi spezzò per la prima volta l'unità politica dell'Italia dopo l'epoca romana.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Longobardi",
+        "url": "https://www.treccani.it/enciclopedia/longobardi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Per oltre duecento anni, dal 568 al 774» gran parte della penisola cadde sotto il dominio dei Longobardi."
+      }
+    },
+    {
+      "numero": 141,
+      "epoca": "Medioevo",
+      "titolo": "Morte di Maometto",
+      "opzioni": [
+        "632",
+        "663",
+        "675",
+        "710"
+      ],
+      "corretta": "A",
+      "curiosita": "Maometto morì a Medina, dove è sepolto.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Maométto",
+        "url": "https://www.treccani.it/enciclopedia/maometto/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Fondatore dell'Islam: La Mecca 570 circa – Medina 632."
+      }
+    },
+    {
+      "numero": 142,
+      "epoca": "Medioevo",
+      "titolo": "Gli Arabi iniziano la conquista della Spagna visigota",
+      "opzioni": [
+        "634",
+        "657",
+        "702",
+        "711"
+      ],
+      "corretta": "D",
+      "curiosita": "il nome di Gibilterra viene da Jebel Tariq, «il monte di Tariq», il comandante dell'invasione.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Spagna",
+        "url": "https://www.treccani.it/enciclopedia/spagna/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Gli Arabi «conquistarono gran parte del territorio spagnolo (711)», dominio durato fino al 1492. La voce non nomina i berberi."
+      }
+    },
+    {
+      "numero": 143,
+      "epoca": "Medioevo",
+      "titolo": "Carlo Magno conquista Pavia e pone fine al regno longobardo",
+      "opzioni": [
+        "732",
+        "741",
+        "756",
+        "774"
+      ],
+      "corretta": "D",
+      "curiosita": "dopo la vittoria su Desiderio, Carlo Magno assunse il titolo di re dei Franchi e dei Longobardi.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Longobardi",
+        "url": "https://www.treccani.it/enciclopedia/longobardi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il dominio longobardo finì «in modo definitivo» con Carlomagno nel 774, dopo le aggressioni di Desiderio."
+      }
+    },
+    {
+      "numero": 144,
+      "epoca": "Medioevo",
+      "titolo": "I Vichinghi attaccano il monastero di Lindisfarne",
+      "opzioni": [
+        "740",
+        "771",
+        "793",
+        "839"
+      ],
+      "corretta": "C",
+      "curiosita": "l'attacco a Lindisfarne è considerato l'inizio dell'età dei Vichinghi.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Vichinghi",
+        "url": "https://www.treccani.it/enciclopedia/vichinghi_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«L'8 giugno del 793» l'abbazia di Lindisfarne, su un'isola della costa orientale inglese, fu attaccata."
+      }
+    },
+    {
+      "numero": 145,
+      "epoca": "Medioevo",
+      "titolo": "Trattato di Verdun: l'impero carolingio viene diviso",
+      "opzioni": [
+        "759",
+        "815",
+        "838",
+        "843"
+      ],
+      "corretta": "D",
+      "curiosita": "il trattato di Verdun divise l'impero carolingio tra i tre nipoti di Carlo Magno.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Francia",
+        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«L'unità imperiale […] crollò nel trattato di Verdun dell'843»; Lotario ebbe l'Italia, la Provenza e parte della Borgogna. La voce «Verdun» conferma il trattato dell'843."
+      }
+    },
+    {
+      "numero": 146,
+      "epoca": "Medioevo",
+      "titolo": "Ottone I viene incoronato imperatore",
+      "opzioni": [
+        "890",
+        "904",
+        "913",
+        "962"
+      ],
+      "corretta": "D",
+      "curiosita": "il Sacro Romano Impero, nato con Ottone I, durò fino al 1806.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Sacro Romano Impero",
+        "url": "https://www.treccani.it/enciclopedia/sacro-romano-impero/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«A partire da Ottone I di Sassonia (962)» l'impero si ridusse al regno italico e a quello di Germania."
+      }
+    },
+    {
+      "numero": 147,
+      "epoca": "Medioevo",
+      "titolo": "Papa Urbano II bandisce la prima crociata a Clermont",
+      "opzioni": [
+        "1015",
+        "1095",
+        "1130",
+        "1177"
+      ],
+      "corretta": "B",
+      "curiosita": "secondo le cronache, a Clermont la folla rispose al papa gridando «Dio lo vuole!».",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Crociate",
+        "url": "https://www.treccani.it/enciclopedia/crociate/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel concilio di Clermont-Ferrand (1095) papa Urbano II stabilì le finalità religiose» della crociata."
+      }
+    },
+    {
+      "numero": 148,
+      "epoca": "Medioevo",
+      "titolo": "Viene fondato l'Ordine dei Templari a Gerusalemme",
+      "opzioni": [
+        "1099",
+        "1100",
+        "1118",
+        "1119"
+      ],
+      "corretta": "D",
+      "curiosita": "nato per proteggere i pellegrini, l'ordine divenne ricchissimo finché Filippo IV il Bello non ne ottenne lo scioglimento nel 1312.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Templari, ordine dei",
+        "url": "https://www.treccani.it/enciclopedia/ordine-dei-templari/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Ordine religioso-militare creato nel 1119 a Gerusalemme da Ugo di Payns.»"
+      }
+    },
+    {
+      "numero": 149,
+      "epoca": "Medioevo",
+      "titolo": "Quarta crociata: saccheggio di Costantinopoli",
+      "opzioni": [
+        "1204",
+        "1239",
+        "1253",
+        "1266"
+      ],
+      "corretta": "A",
+      "curiosita": "si pensa che i quattro cavalli di bronzo di San Marco a Venezia siano stati portati da Costantinopoli come bottino.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Crociate",
+        "url": "https://www.treccani.it/enciclopedia/crociate/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Nel 1204 «Veneziani e crociati […] saccheggiarono Costantinopoli»."
+      }
+    },
+    {
+      "numero": 150,
+      "epoca": "Medioevo",
+      "titolo": "Una dieta mongola riconosce Temüjin come Gengis Khan",
+      "opzioni": [
+        "1128",
+        "1206",
+        "1220",
+        "1254"
+      ],
+      "corretta": "B",
+      "curiosita": "Gengis Khan si chiamava in realtà Temüjin: il titolo significa all'incirca «sovrano universale».",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Mongoli",
+        "url": "https://www.treccani.it/enciclopedia/mongoli/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La sovranità di Genghiz khan sulla Mongolia «fu riconosciuta nel 1206 da una dieta panmongola»."
+      }
+    },
+    {
+      "numero": 151,
+      "epoca": "Medioevo",
+      "titolo": "Morte di San Francesco d'Assisi",
+      "opzioni": [
+        "1181",
+        "1226",
+        "1285",
+        "1294"
+      ],
+      "corretta": "B",
+      "curiosita": "Francesco d'Assisi fu proclamato santo appena due anni dopo la morte, nel 1228.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Francésco d'Assisi, santo",
+        "url": "https://www.treccani.it/enciclopedia/santo-francesco-d-assisi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Assisi ca. 1182 – ivi 1226."
+      }
+    },
+    {
+      "numero": 152,
+      "epoca": "Medioevo",
+      "titolo": "Marco Polo parte per il viaggio in Asia verso la corte del Gran Khan",
+      "opzioni": [
+        "1239",
+        "1252",
+        "1259",
+        "1271"
+      ],
+      "corretta": "D",
+      "curiosita": "il viaggio verso la corte di Kublai Khan durò oltre tre anni attraverso deserti e catene montuose.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pòlo, Marco",
+        "url": "https://www.treccani.it/enciclopedia/marco-polo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Viaggio verso il gran khan Qūbīlāy «per incarico di Gregorio X»: «partito (1271) da Laiazzo»."
+      }
+    },
+    {
+      "numero": 153,
+      "epoca": "Medioevo",
+      "titolo": "Morte di Dante Alighieri a Ravenna",
+      "opzioni": [
+        "1321",
+        "1343",
+        "1394",
+        "1405"
+      ],
+      "corretta": "A",
+      "curiosita": "Dante è sepolto a Ravenna, non a Firenze, che lo aveva mandato in esilio.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Dante Alighièri",
+        "url": "https://www.treccani.it/enciclopedia/dante-alighieri/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morto a Ravenna «nella notte dal 13 al 14 settembre 1321»."
+      }
+    },
+    {
+      "numero": 154,
+      "epoca": "Medioevo",
+      "titolo": "Inizia la guerra dei Cent'anni",
+      "opzioni": [
+        "1337",
+        "1392",
+        "1399",
+        "1422"
+      ],
+      "corretta": "A",
+      "curiosita": "la guerra dei Cent'anni durò in realtà 116 anni, dal 1337 al 1453.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cent'anni, guerra dei",
+        "url": "https://www.treccani.it/enciclopedia/guerra-dei-cent-anni/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Conflitto che tra il 1337 e il 1453 impegnò Inghilterra e Francia.»"
+      }
+    },
+    {
+      "numero": 155,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Azincourt",
+      "opzioni": [
+        "1329",
+        "1415",
+        "1426",
+        "1461"
+      ],
+      "corretta": "B",
+      "curiosita": "ad Azincourt gli Inglesi vinsero pur essendo molto meno numerosi, grazie agli arcieri e al fango.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Azincourt",
+        "url": "https://www.treccani.it/enciclopedia/azincourt_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia combattuta «il 25 ottobre 1415» durante la guerra dei Cent'anni."
+      }
+    },
+    {
+      "numero": 156,
+      "epoca": "Medioevo",
+      "titolo": "Giovanna d'Arco guida l'esercito francese in soccorso di Orléans",
+      "opzioni": [
+        "1391",
+        "1419",
+        "1429",
+        "1446"
+      ],
+      "corretta": "C",
+      "curiosita": "la liberazione di Orléans permise a Carlo VII di essere incoronato re di Francia a Reims.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Giovanna d'Arco",
+        "url": "https://www.treccani.it/enciclopedia/giovanna-d-arco_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Abbandonata la casa paterna nel 1429» ottenne di guidare l'esercito «che andava a soccorrere Orléans»."
+      }
+    },
+    {
+      "numero": 157,
+      "epoca": "Medioevo",
+      "titolo": "Consacrazione della cupola di Brunelleschi a Santa Maria del Fiore",
+      "opzioni": [
+        "1436",
+        "1468",
+        "1490",
+        "1496"
+      ],
+      "corretta": "A",
+      "curiosita": "Filippo Brunelleschi costruì la grande cupola di Firenze senza armature di legno portanti da terra.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico degli Italiani",
+        "voce": "Brunelleschi, Filippo",
+        "url": "https://www.treccani.it/enciclopedia/filippo-brunelleschi_(Dizionario-Biografico)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La cupola fu terminata nel 1434 e consacrata nel 1436.»"
+      }
+    },
+    {
+      "numero": 158,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Bosworth: fine della guerra delle Due Rose",
+      "opzioni": [
+        "1410",
+        "1434",
+        "1471",
+        "1485"
+      ],
+      "corretta": "D",
+      "curiosita": "i resti di Riccardo III, morto a Bosworth, furono ritrovati nel 2012 sotto un parcheggio a Leicester.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Riccardo III",
+        "url": "https://www.treccani.it/enciclopedia/riccardo-iii_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Riccardo III morì a Bosworth nel 1485 (Fotheringhay Castle 1452 – Bosworth 1485)."
+      }
+    },
+    {
+      "numero": 159,
+      "epoca": "Età moderna",
+      "titolo": "Pedro Álvares Cabral approda sulle coste del Brasile",
+      "opzioni": [
+        "1455",
+        "1470",
+        "1485",
+        "1500"
+      ],
+      "corretta": "D",
+      "curiosita": "partito per l'India, Cabral toccò il Brasile, che rientrava nella zona portoghese fissata a Tordesillas.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Brasile",
+        "url": "https://www.treccani.it/enciclopedia/brasile_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Occupata in nome del re del Portogallo dal Cabral nel 1500.»"
+      }
+    },
+    {
+      "numero": 160,
+      "epoca": "Età moderna",
+      "titolo": "Michelangelo termina gli affreschi della volta della Cappella Sistina",
+      "opzioni": [
+        "1512",
+        "1541",
+        "1548",
+        "1552"
+      ],
+      "corretta": "A",
+      "curiosita": "Michelangelo non dipinse la Sistina sdraiato: lavorava in piedi, con la testa all'indietro.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Michelàngelo Buonarroti",
+        "url": "https://www.treccani.it/enciclopedia/michelangelo-buonarroti/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Iniziò gli affreschi della volta della Sistina nel maggio 1508 e li «completò nell'ottobre del 1512»."
+      }
+    },
+    {
+      "numero": 161,
+      "epoca": "Età moderna",
+      "titolo": "Morte di Leonardo da Vinci",
+      "opzioni": [
+        "1490",
+        "1505",
+        "1514",
+        "1519"
+      ],
+      "corretta": "D",
+      "curiosita": "Leonardo da Vinci morì in Francia, ad Amboise, ospite del re Francesco I.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Leonardo da Vinci",
+        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morto al castello di Cloux (Amboise) il 2 maggio 1519."
+      }
+    },
+    {
+      "numero": 162,
+      "epoca": "Età moderna",
+      "titolo": "Termina la prima circumnavigazione del globo (spedizione Magellano-Elcano)",
+      "opzioni": [
+        "1522",
+        "1546",
+        "1555",
+        "1567"
+      ],
+      "corretta": "A",
+      "curiosita": "della flotta di cinque navi partita con Magellano tornò in Spagna una sola nave, la Victoria.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Circumnavigazione",
+        "url": "https://www.treccani.it/enciclopedia/circumnavigazione_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La prima circumnavigazione della Terra fu compiuta da una delle navi della spedizione di Magellano (1519-1522).»"
+      }
+    },
+    {
+      "numero": 163,
+      "epoca": "Età moderna",
+      "titolo": "Atto di Supremazia: Enrico VIII capo della Chiesa d'Inghilterra",
+      "opzioni": [
+        "1490",
+        "1529",
+        "1534",
+        "1568"
+      ],
+      "corretta": "C",
+      "curiosita": "Enrico VIII ruppe con Roma anche perché il papa non gli concedeva l'annullamento del matrimonio con Caterina d'Aragona.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Enrico VIII re d'Inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/enrico-viii-re-d-inghilterra_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«L'atto di successione (1534)» e «l'atto di suprema[zia]»."
+      }
+    },
+    {
+      "numero": 164,
+      "epoca": "Età moderna",
+      "titolo": "Copernico pubblica De revolutionibus orbium coelestium",
+      "opzioni": [
+        "1510",
+        "1532",
+        "1539",
+        "1543"
+      ],
+      "corretta": "D",
+      "curiosita": "Copernico morì nello stesso anno in cui uscì la sua opera.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di filosofia",
+        "voce": "Copernicana, rivoluzione",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzione-copernicana_(Dizionario-di-filosofia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Titolo del libro: «De revolutionibus orbium caelestium libri VI (1543)»."
+      }
+    },
+    {
+      "numero": 165,
+      "epoca": "Età moderna",
+      "titolo": "Inizia il Concilio di Trento",
+      "opzioni": [
+        "1519",
+        "1545",
+        "1564",
+        "1577"
+      ],
+      "corretta": "B",
+      "curiosita": "il Concilio di Trento durò, a fasi alterne, fino al 1563.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Trento, Concilio di",
+        "url": "https://www.treccani.it/enciclopedia/concilio-di-trento/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«I lavori iniziarono nel dicembre 1545.»"
+      }
+    },
+    {
+      "numero": 166,
+      "epoca": "Età moderna",
+      "titolo": "Elisabetta I diventa regina d'Inghilterra",
+      "opzioni": [
+        "1523",
+        "1558",
+        "1580",
+        "1586"
+      ],
+      "corretta": "B",
+      "curiosita": "Elisabetta I regnò 44 anni e non si sposò mai, tanto da essere detta la «Regina Vergine».",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Elisabètta I regina d'Inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/elisabetta-i-regina-d-inghilterra/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Salita al trono nel 1558.»"
+      }
+    },
+    {
+      "numero": 167,
+      "epoca": "Età moderna",
+      "titolo": "Nasce William Shakespeare",
+      "opzioni": [
+        "1524",
+        "1548",
+        "1564",
+        "1570"
+      ],
+      "corretta": "C",
+      "curiosita": "Shakespeare scrisse quasi quaranta opere teatrali e molte sue frasi sono diventate modi di dire inglesi.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Shakespeare, William",
+        "url": "https://www.treccani.it/enciclopedia/william-shakespeare/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Stratford-upon-Avon 1564 – ivi 1616."
+      }
+    },
+    {
+      "numero": 168,
+      "epoca": "Età moderna",
+      "titolo": "Enrico IV promulga l'Editto di Nantes in Francia",
+      "opzioni": [
+        "1557",
+        "1587",
+        "1598",
+        "1628"
+      ],
+      "corretta": "C",
+      "curiosita": "l'editto concesse libertà di culto agli ugonotti francesi, ponendo fine alle guerre di religione.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Nantes, Editto di",
+        "url": "https://www.treccani.it/enciclopedia/editto-di-nantes_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Editto emanato il 13 aprile 1598 da Enrico IV di Francia.»"
+      }
+    },
+    {
+      "numero": 169,
+      "epoca": "Età moderna",
+      "titolo": "Esce la prima parte del Don Chisciotte di Cervantes",
+      "opzioni": [
+        "1591",
+        "1605",
+        "1624",
+        "1641"
+      ],
+      "corretta": "B",
+      "curiosita": "il «Don Chisciotte» è spesso indicato come il primo romanzo moderno.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Don Chisciotte",
+        "url": "https://www.treccani.it/enciclopedia/don-chisciotte/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Romanzo di Cervantes «pubblicato in due parti nel 1605 e nel 1615»."
+      }
+    },
+    {
+      "numero": 170,
+      "epoca": "Età moderna",
+      "titolo": "Inizia la guerra dei Trent'anni",
+      "opzioni": [
+        "1602",
+        "1618",
+        "1648",
+        "1653"
+      ],
+      "corretta": "B",
+      "curiosita": "la guerra dei Trent'anni iniziò con la defenestrazione di Praga: i rappresentanti imperiali gettati dalla finestra sopravvissero.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Trent'anni, guerra dei",
+        "url": "https://www.treccani.it/enciclopedia/guerra-dei-trent-anni/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Insieme di conflitti che si svolsero tra il 1618 e il 1648.»"
+      }
+    },
+    {
+      "numero": 171,
+      "epoca": "Età moderna",
+      "titolo": "Il Mayflower sbarca in Nord America",
+      "opzioni": [
+        "1584",
+        "1609",
+        "1620",
+        "1655"
+      ],
+      "corretta": "C",
+      "curiosita": "sul Mayflower viaggiavano circa 100 persone, tra cui molti puritani separatisti.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Padri pellegrini",
+        "url": "https://www.treccani.it/enciclopedia/padri-pellegrini_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Salpati «il 16 sett. 1620 da Plymouth (Inghilterra) sulla nave Mayflower», sbarcarono in America."
+      }
+    },
+    {
+      "numero": 172,
+      "epoca": "Età moderna",
+      "titolo": "Grande incendio di Londra",
+      "opzioni": [
+        "1631",
+        "1644",
+        "1649",
+        "1666"
+      ],
+      "corretta": "D",
+      "curiosita": "nel grande incendio di Londra andarono distrutte circa 13.000 case, ma le vittime accertate furono pochissime.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Londra",
+        "url": "https://www.treccani.it/enciclopedia/londra_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La città medievale «fu in gran parte distrutta nell'incendio del 1666»."
+      }
+    },
+    {
+      "numero": 173,
+      "epoca": "Età moderna",
+      "titolo": "La corte di Luigi XIV si trasferisce a Versailles",
+      "opzioni": [
+        "1682",
+        "1690",
+        "1708",
+        "1719"
+      ],
+      "corretta": "A",
+      "curiosita": "la Galleria degli Specchi di Versailles ha 357 specchi.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Versailles, Reggia di",
+        "url": "https://www.treccani.it/enciclopedia/reggia-di-versailles/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Versailles «divenuta residenza reale nel 1682 per volere di Luigi XIV»."
+      }
+    },
+    {
+      "numero": 174,
+      "epoca": "Età moderna",
+      "titolo": "Pietro il Grande fonda San Pietroburgo",
+      "opzioni": [
+        "1663",
+        "1679",
+        "1684",
+        "1703"
+      ],
+      "corretta": "D",
+      "curiosita": "San Pietroburgo fu costruita su terreno paludoso e restò capitale della Russia per oltre due secoli.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "San Pietroburgo",
+        "url": "https://www.treccani.it/enciclopedia/san-pietroburgo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Fondata nel 1703.»"
+      }
+    },
+    {
+      "numero": 175,
+      "epoca": "Età moderna",
+      "titolo": "Boston Tea Party",
+      "opzioni": [
+        "1740",
+        "1765",
+        "1773",
+        "1789"
+      ],
+      "corretta": "C",
+      "curiosita": "durante la Boston Tea Party furono gettate in mare 342 casse di tè.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Tea Party",
+        "url": "https://www.treccani.it/enciclopedia/tea-party/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Boston Tea Party (rivolta dei coloni americani […], 1773).»"
+      }
+    },
+    {
+      "numero": 176,
+      "epoca": "Età moderna",
+      "titolo": "Dichiarazione d'indipendenza degli Stati Uniti",
+      "opzioni": [
+        "1761",
+        "1776",
+        "1801",
+        "1818"
+      ],
+      "corretta": "B",
+      "curiosita": "la festa nazionale degli Stati Uniti si celebra il 4 luglio, giorno dell'approvazione della Dichiarazione.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Rivoluzione americana",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzione-americana/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Dichiarazione di indipendenza redatta da T. Jefferson» il 4 luglio 1776."
+      }
+    },
+    {
+      "numero": 177,
+      "epoca": "Età moderna",
+      "titolo": "Colpo di Stato del 18 brumaio con cui Napoleone Bonaparte prende il potere in Francia",
+      "opzioni": [
+        "1783",
+        "1793",
+        "1794",
+        "1799"
+      ],
+      "corretta": "D",
+      "curiosita": "l'evento pose fine al Direttorio e avviò l'ascesa politica di Napoleone.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Colpo di Stato",
+        "url": "https://www.treccani.it/enciclopedia/colpo-di-stato_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Il colpo di stato del 18 brumaio (1799), col quale Napoleone Bonaparte s'impadronì del potere.»"
+      }
+    },
+    {
+      "numero": 178,
+      "epoca": "Ottocento",
+      "titolo": "Giuseppe Piazzi scopre Cerere dall'Osservatorio di Palermo",
+      "opzioni": [
+        "1783",
+        "1789",
+        "1795",
+        "1801"
+      ],
+      "corretta": "D",
+      "curiosita": "Cerere fu il primo corpo scoperto nella fascia principale tra Marte e Giove ed è oggi classificato come pianeta nano.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Piazzi, Giuseppe",
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-piazzi_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Scoperta del pianeta poi chiamato Cerere «la sera del 1° gennaio 1801»."
+      }
+    },
+    {
+      "numero": 179,
+      "epoca": "Ottocento",
+      "titolo": "Napoleone Bonaparte viene incoronato imperatore dei Francesi a Parigi",
+      "opzioni": [
+        "1804",
+        "1809",
+        "1814",
+        "1815"
+      ],
+      "corretta": "A",
+      "curiosita": "la cerimonia si svolse nella cattedrale di Notre-Dame alla presenza di papa Pio VII.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Incoronazione",
+        "url": "https://www.treccani.it/enciclopedia/incoronazione_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Incoronazione di Napoleone e di Giuseppina da parte di Pio VII il 2 dicembre 1804."
+      }
+    },
+    {
+      "numero": 180,
+      "epoca": "Ottocento",
+      "titolo": "Morte di Napoleone a Sant'Elena",
+      "opzioni": [
+        "1807",
+        "1816",
+        "1821",
+        "1825"
+      ],
+      "corretta": "C",
+      "curiosita": "Napoleone morì sull'isola di Sant'Elena, nell'Atlantico meridionale, dove era in esilio dal 1815.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Sant'Elena",
+        "url": "https://www.treccani.it/enciclopedia/sant-elena_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Luogo d'esilio di Napoleone I «dal 1815 alla sua morte nel 1821»."
+      }
+    },
+    {
+      "numero": 181,
+      "epoca": "Ottocento",
+      "titolo": "Jean-François Champollion riesce a decifrare i geroglifici egizi",
+      "opzioni": [
+        "1822",
+        "1826",
+        "1832",
+        "1836"
+      ],
+      "corretta": "A",
+      "curiosita": "Champollion riuscì nell'impresa confrontando i nomi reali sulla Stele di Rosetta e su altri monumenti.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Champollion, Jean-François",
+        "url": "https://www.treccani.it/enciclopedia/jean-francois-champollion_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel 1822 […] Champollion riuscì a decifrare la scrittura» geroglifica."
+      }
+    },
+    {
+      "numero": 182,
+      "epoca": "Ottocento",
+      "titolo": "Inaugurazione della prima ferrovia passeggeri tra Liverpool e Manchester",
+      "opzioni": [
+        "1830",
+        "1845",
+        "1846",
+        "1859"
+      ],
+      "corretta": "A",
+      "curiosita": "la linea dimostrò l'efficacia della locomotiva a vapore per il trasporto regolare di persone e merci.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Ferrovia",
+        "url": "https://www.treccani.it/enciclopedia/ferrovia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Il primo servizio viaggiatori fu istituito sul tronco Liverpool-Manchester, nel 1830.»"
+      }
+    },
+    {
+      "numero": 183,
+      "epoca": "Ottocento",
+      "titolo": "Vittoria diventa regina del Regno Unito",
+      "opzioni": [
+        "1813",
+        "1831",
+        "1837",
+        "1848"
+      ],
+      "corretta": "C",
+      "curiosita": "Vittoria salì al trono a 18 anni e regnò per quasi 64 anni.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Vittòria regina d'Inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/vittoria-regina-d-inghilterra_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Il lungo regno, iniziato nel 1837.»"
+      }
+    },
+    {
+      "numero": 184,
+      "epoca": "Ottocento",
+      "titolo": "Nel Regno Unito viene emesso il Penny Black, il primo francobollo della storia",
+      "opzioni": [
+        "1818",
+        "1822",
+        "1829",
+        "1840"
+      ],
+      "corretta": "D",
+      "curiosita": "sul Penny Black era raffigurato il profilo della giovane regina Vittoria.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Scambiarsi informazioni",
+        "url": "https://www.treccani.it/enciclopedia/scambiarsi-informazioni_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Venne emesso nel 1840 il primo francobollo della storia, del valore di un penny.» La voce non dice «adesivo»."
+      }
+    },
+    {
+      "numero": 185,
+      "epoca": "Ottocento",
+      "titolo": "Debutta il Nabucco di Giuseppe Verdi",
+      "opzioni": [
+        "1818",
+        "1842",
+        "1858",
+        "1866"
+      ],
+      "corretta": "B",
+      "curiosita": "il coro «Va, pensiero» del «Nabucco» divenne un simbolo del Risorgimento.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Verdi, Giuseppe",
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-verdi_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nabucco (1842) – il cui coro Va', pensiero fu assunto dai patrioti a simbolo» del Risorgimento."
+      }
+    },
+    {
+      "numero": 186,
+      "epoca": "Ottocento",
+      "titolo": "Nasce la Repubblica Romana",
+      "opzioni": [
+        "1849",
+        "1856",
+        "1865",
+        "1870"
+      ],
+      "corretta": "A",
+      "curiosita": "Goffredo Mameli, autore dell'inno d'Italia, morì durante la difesa della Repubblica Romana.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Romana, Repubblica",
+        "url": "https://www.treccani.it/enciclopedia/repubblica-romana_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Delle repubbliche romane moderne «quella del 1849» è la più importante."
+      }
+    },
+    {
+      "numero": 187,
+      "epoca": "Ottocento",
+      "titolo": "Si apre a Londra la prima Esposizione universale",
+      "opzioni": [
+        "1843",
+        "1846",
+        "1851",
+        "1871"
+      ],
+      "corretta": "C",
+      "curiosita": "il Crystal Palace dell'Esposizione del 1851 fu costruito in ghisa e vetro in circa nove mesi.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Esposizioni universali",
+        "url": "https://www.treccani.it/enciclopedia/esposizioni-universali_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La Grande Esposizione di Londra del 1851.» La voce non nomina il Crystal Palace."
+      }
+    },
+    {
+      "numero": 188,
+      "epoca": "Ottocento",
+      "titolo": "Accordi di Plombières tra Cavour e Napoleone III",
+      "opzioni": [
+        "1836",
+        "1840",
+        "1843",
+        "1858"
+      ],
+      "corretta": "D",
+      "curiosita": "l'intesa segreta gettò le basi per l'alleanza franco-piemontese contro l'Austria nella seconda guerra d'indipendenza.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Plombières",
+        "url": "https://www.treccani.it/enciclopedia/plombieres_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Colloquio tra Napoleone III e Cavour «tra il 20 e il 21 luglio 1858»."
+      }
+    },
+    {
+      "numero": 189,
+      "epoca": "Ottocento",
+      "titolo": "Firma della prima Convenzione di Ginevra per i feriti in guerra",
+      "opzioni": [
+        "1846",
+        "1860",
+        "1864",
+        "1868"
+      ],
+      "corretta": "C",
+      "curiosita": "la Croce Rossa nacque e opera sotto gli auspici di questa convenzione, firmata il 22 agosto 1864.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Croce Rossa",
+        "url": "https://www.treccani.it/enciclopedia/croce-rossa_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "L'organizzazione nacque «sotto gli auspici della convenzione di Ginevra del 22 agosto 1864»."
+      }
+    },
+    {
+      "numero": 190,
+      "epoca": "Ottocento",
+      "titolo": "Restaurazione Meiji in Giappone",
+      "opzioni": [
+        "1868",
+        "1874",
+        "1877",
+        "1881"
+      ],
+      "corretta": "A",
+      "curiosita": "con la fine dello shogunato Tokugawa il Giappone avviò una rapida modernizzazione industriale e istituzionale.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Meiji",
+        "url": "https://www.treccani.it/enciclopedia/meiji_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Era Meiji «dalla restaurazione dell'autorità imperiale» (1868-1912)."
+      }
+    },
+    {
+      "numero": 191,
+      "epoca": "Ottocento",
+      "titolo": "Istituito negli Stati Uniti il Parco nazionale di Yellowstone",
+      "opzioni": [
+        "1857",
+        "1872",
+        "1878",
+        "1881"
+      ],
+      "corretta": "B",
+      "curiosita": "Yellowstone è considerato il primo parco nazionale moderno al mondo.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Parco",
+        "url": "https://www.treccani.it/enciclopedia/parco/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Solo nel 1872 sorge veramente un primo parco nazionale, quello di Yellowstone.»"
+      }
+    },
+    {
+      "numero": 192,
+      "epoca": "Ottocento",
+      "titolo": "Thomas Edison perfeziona la lampadina a incandescenza",
+      "opzioni": [
+        "1855",
+        "1871",
+        "1876",
+        "1879"
+      ],
+      "corretta": "D",
+      "curiosita": "Edison provò migliaia di materiali per il filamento della lampadina, compreso il bambù carbonizzato.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Edison, Thomas Alva",
+        "url": "https://www.treccani.it/enciclopedia/thomas-alva-edison_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Edison riuscì a ottenere un filamento incandescente senza bruciare «nell'ottobre del 1879», con un filo di cotone bruciato."
+      }
+    },
+    {
+      "numero": 193,
+      "epoca": "Ottocento",
+      "titolo": "Firma della Triplice Alleanza tra Germania, Austria-Ungheria e Italia",
+      "opzioni": [
+        "1882",
+        "1886",
+        "1890",
+        "1893"
+      ],
+      "corretta": "A",
+      "curiosita": "l'alleanza difensiva restò in vigore fino alla Prima guerra mondiale, quando l'Italia cambiò schieramento.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Triplice Alleanza",
+        "url": "https://www.treccani.it/enciclopedia/triplice-alleanza/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Patto difensivo segreto tra Germania, Austria e Italia «(20 maggio 1882)»."
+      }
+    },
+    {
+      "numero": 194,
+      "epoca": "Ottocento",
+      "titolo": "Inaugurazione della Torre Eiffel",
+      "opzioni": [
+        "1867",
+        "1879",
+        "1885",
+        "1889"
+      ],
+      "corretta": "D",
+      "curiosita": "la Torre Eiffel doveva restare in piedi solo vent'anni, ma fu salvata dalla sua utilità come antenna radio.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Torre",
+        "url": "https://www.treccani.it/enciclopedia/torre_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Torre di Parigi «inaugurata il 31 marzo 1889 su disegno dell'ing. Eiffel»."
+      }
+    },
+    {
+      "numero": 195,
+      "epoca": "Ottocento",
+      "titolo": "James Naismith inventa il gioco della pallacanestro",
+      "opzioni": [
+        "1870",
+        "1879",
+        "1891",
+        "1902"
+      ],
+      "corretta": "C",
+      "curiosita": "i primi canestri erano semplici cesti da pesche fissati alle balconate di una palestra.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pallacanestro",
+        "url": "https://www.treccani.it/enciclopedia/pallacanestro/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Ideata nel 1891 a Springfield nel Massachusetts da J.A. Naismith.»"
+      }
+    },
+    {
+      "numero": 196,
+      "epoca": "Novecento",
+      "titolo": "Roald Amundsen raggiunge il Polo Sud",
+      "opzioni": [
+        "1907",
+        "1909",
+        "1911",
+        "1921"
+      ],
+      "corretta": "C",
+      "curiosita": "Amundsen arrivò al Polo Sud poco più di un mese prima di Robert Scott, che morì sulla via del ritorno.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Amundsen, Roald Engelbert",
+        "url": "https://www.treccani.it/enciclopedia/roald-engelbert-amundsen/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Partito con la Fram verso l'Antartico (1911): «il 14 dic. 1911 raggiunse» il Polo Sud."
+      }
+    },
+    {
+      "numero": 197,
+      "epoca": "Novecento",
+      "titolo": "Armistizio di Villa Giusti: l'Austria-Ungheria cessa le ostilità",
+      "opzioni": [
+        "1911",
+        "1918",
+        "1920",
+        "1924"
+      ],
+      "corretta": "B",
+      "curiosita": "Villa Giusti si trova a circa 5 chilometri da Padova.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Villa Giusti",
+        "url": "https://www.treccani.it/enciclopedia/villa-giusti_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«A Villa Giusti, il 3 novembre 1918, fu firmato l'armistizio che pose fine alle ostilità fra l'Austria e gli Alleati.»"
+      }
+    },
+    {
+      "numero": 198,
+      "epoca": "Novecento",
+      "titolo": "Trattato di Versailles",
+      "opzioni": [
+        "1901",
+        "1908",
+        "1919",
+        "1925"
+      ],
+      "corretta": "C",
+      "curiosita": "il trattato di Versailles fu firmato il 28 giugno, cinque anni esatti dopo l'attentato di Sarajevo.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Versailles, Trattato di",
+        "url": "https://www.treccani.it/enciclopedia/trattato-di-versailles_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Sottoscritto il 28 giugno 1919 dalla Germania sconfitta e dalle potenze vincitrici.»"
+      }
+    },
+    {
+      "numero": 199,
+      "epoca": "Novecento",
+      "titolo": "Marcia su Roma",
+      "opzioni": [
+        "1922",
+        "1926",
+        "1933",
+        "1938"
+      ],
+      "corretta": "A",
+      "curiosita": "Mussolini non guidò la Marcia su Roma: arrivò in treno dopo che il re gli aveva affidato l'incarico.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Marcia su Roma",
+        "url": "https://www.treccani.it/enciclopedia/marcia-su-roma_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Manifestazione eversiva organizzata dal Partito nazionale fascista «il 28 ottobre 1922»."
+      }
+    },
+    {
+      "numero": 200,
+      "epoca": "Novecento",
+      "titolo": "Firma dei Patti Lateranensi",
+      "opzioni": [
+        "1929",
+        "1942",
+        "1945",
+        "1947"
+      ],
+      "corretta": "A",
+      "curiosita": "i Patti Lateranensi crearono lo Stato della Città del Vaticano, il più piccolo del mondo.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Patti lateranensi",
+        "url": "https://www.treccani.it/enciclopedia/patti-lateranensi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Accordi stipulati nel 1929 […] tra lo Stato italiano e la Santa Sede.»"
+      }
+    },
+    {
+      "numero": 201,
+      "epoca": "Novecento",
+      "titolo": "Disastro del dirigibile Hindenburg",
+      "opzioni": [
+        "1937",
+        "1945",
+        "1948",
+        "1951"
+      ],
+      "corretta": "A",
+      "curiosita": "l'Hindenburg era riempito di idrogeno, un gas infiammabile, invece che di elio.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Dirigibili, aerostati e mongolfiere",
+        "url": "https://www.treccani.it/enciclopedia/aerostati-e-mongolfiere-dirigibili_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel 1937 il gigantesco dirigibile tedesco Hindenburg […] prese fuoco durante l'atterraggio a Lakehurst, nel New Jersey.»"
+      }
+    },
+    {
+      "numero": 202,
+      "epoca": "Novecento",
+      "titolo": "Conferenza di Monaco: cessione dei Sudeti alla Germania nazista",
+      "opzioni": [
+        "1938",
+        "1944",
+        "1948",
+        "1951"
+      ],
+      "corretta": "A",
+      "curiosita": "Gran Bretagna e Francia speravano così di evitare una guerra europea, ma Hitler occupò il resto della Cecoslovacchia pochi mesi dopo.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Monaco, Conferenza e Patto di",
+        "url": "https://www.treccani.it/enciclopedia/conferenza-e-patto-di-monaco_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Incontro a Monaco (29 sett. 1938) e successivo accordo (30 sett. 1938)» tra Francia, Germania, Gran Bretagna (e Italia)."
+      }
+    },
+    {
+      "numero": 203,
+      "epoca": "Novecento",
+      "titolo": "Enrico Fermi realizza a Chicago la prima reazione nucleare a catena controllata",
+      "opzioni": [
+        "1942",
+        "1947",
+        "1951",
+        "1955"
+      ],
+      "corretta": "A",
+      "curiosita": "il reattore sperimentale Chicago Pile-1 fu costruito sotto le tribune di uno stadio universitario.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario delle Scienze Fisiche",
+        "voce": "Pila",
+        "url": "https://www.treccani.it/enciclopedia/pila_(Dizionario-delle-Scienze-Fisiche)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pila atomica: «primo reattore nucleare a fissione» realizzato da Fermi a Chicago nel 1942."
+      }
+    },
+    {
+      "numero": 204,
+      "epoca": "Novecento",
+      "titolo": "Sbarco in Normandia (D-Day)",
+      "opzioni": [
+        "1944",
+        "1947",
+        "1955",
+        "1958"
+      ],
+      "corretta": "A",
+      "curiosita": "il primo giorno dello sbarco in Normandia furono impiegati circa 156.000 soldati alleati.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Sbarco",
+        "url": "https://www.treccani.it/enciclopedia/sbarco_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Operazione degli Angloamericani «il 6 giugno 1944 sulle spiagge della Normandia»."
+      }
+    },
+    {
+      "numero": 205,
+      "epoca": "Novecento",
+      "titolo": "L'India ottiene l'indipendenza dal Regno Unito",
+      "opzioni": [
+        "1947",
+        "1955",
+        "1962",
+        "1965"
+      ],
+      "corretta": "A",
+      "curiosita": "l'indipendenza dell'India fu accompagnata dalla divisione del paese tra India e Pakistan.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "India",
+        "url": "https://www.treccani.it/enciclopedia/india/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Il 15 agosto 1947 l'ultimo viceré britannico, lord Mountbatten, trasferì i poteri.»"
+      }
+    },
+    {
+      "numero": 206,
+      "epoca": "Novecento",
+      "titolo": "Nasce la NATO",
+      "opzioni": [
+        "1934",
+        "1942",
+        "1949",
+        "1967"
+      ],
+      "corretta": "C",
+      "curiosita": "il trattato della NATO fu firmato a Washington da 12 paesi, tra cui l'Italia.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Atlantico, Patto",
+        "url": "https://www.treccani.it/enciclopedia/patto-atlantico_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Trattato stipulato a Washington il 4 apr. 1949» tra dodici paesi."
+      }
+    },
+    {
+      "numero": 207,
+      "epoca": "Novecento",
+      "titolo": "Inizia la guerra di Corea",
+      "opzioni": [
+        "1950",
+        "1953",
+        "1958",
+        "1964"
+      ],
+      "corretta": "A",
+      "curiosita": "la guerra di Corea finì nel 1953 con un armistizio e non con un trattato di pace.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Corea",
+        "url": "https://www.treccani.it/enciclopedia/corea_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La guerra di Corea (1950-1953).» La voce 'Corea' (cinema) data l'invasione del Sud al 25 giugno 1950."
+      }
+    },
+    {
+      "numero": 208,
+      "epoca": "Novecento",
+      "titolo": "Hillary e Tenzing raggiungono la vetta dell'Everest",
+      "opzioni": [
+        "1953",
+        "1959",
+        "1962",
+        "1965"
+      ],
+      "corretta": "A",
+      "curiosita": "la vetta dell'Everest fu raggiunta il 29 maggio 1953 e supera gli 8.800 metri.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Himalaya",
+        "url": "https://www.treccani.it/enciclopedia/himalaya_res-f64eb352-87e7-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Hillary e Tenzing «per primi raggiunsero il 29 maggio 1953 la vetta dell'Everest»."
+      }
+    },
+    {
+      "numero": 209,
+      "epoca": "Novecento",
+      "titolo": "Rosa Parks rifiuta di cedere il posto sull'autobus a Montgomery",
+      "opzioni": [
+        "1940",
+        "1947",
+        "1955",
+        "1960"
+      ],
+      "corretta": "C",
+      "curiosita": "dopo il gesto di Rosa Parks il boicottaggio degli autobus di Montgomery durò 381 giorni.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Parks, Rosa Louise",
+        "url": "https://www.treccani.it/enciclopedia/rosa-louise-parks/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel dicembre 1955 venne arrestata a Montgomery (Alabama)» per essersi rifiutata di cedere il posto."
+      }
+    },
+    {
+      "numero": 210,
+      "epoca": "Novecento",
+      "titolo": "Rivoluzione cubana: Fidel Castro prende il potere",
+      "opzioni": [
+        "1953",
+        "1955",
+        "1959",
+        "1961"
+      ],
+      "corretta": "C",
+      "curiosita": "Castro entrò all'Avana a gennaio, dopo la fuga del dittatore Batista.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Rivoluzione cubana",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzione-cubana_(Enciclopedia-dei-ragazzi)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Nel gennaio 1959 L'Avana insorse e Batista si diede alla fuga.»"
+      }
+    },
+    {
+      "numero": 211,
+      "epoca": "Novecento",
+      "titolo": "Yuri Gagarin è il primo uomo nello spazio",
+      "opzioni": [
+        "1958",
+        "1961",
+        "1966",
+        "1974"
+      ],
+      "corretta": "B",
+      "curiosita": "il volo di Gagarin durò 108 minuti.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Spazio, esplorazione dello",
+        "url": "https://www.treccani.it/enciclopedia/esplorazione-dello-spazio_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Il 12 apr. 1961, data del lancio della prima astronave in orbita terrestre, la [Vostok], astronauta J.A. Gagarin.»"
+      }
+    },
+    {
+      "numero": 212,
+      "epoca": "Novecento",
+      "titolo": "Crisi dei missili di Cuba",
+      "opzioni": [
+        "1956",
+        "1962",
+        "1966",
+        "1977"
+      ],
+      "corretta": "B",
+      "curiosita": "la crisi dei missili di Cuba durò tredici giorni.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cuba",
+        "url": "https://www.treccani.it/enciclopedia/cuba/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Superata la crisi internazionale del 1962 (all'installazione di missili sovietici a C. rispose il blocco navale).»"
+      }
+    },
+    {
+      "numero": 213,
+      "epoca": "Novecento",
+      "titolo": "Alluvione di Firenze",
+      "opzioni": [
+        "1964",
+        "1966",
+        "1972",
+        "1977"
+      ],
+      "corretta": "B",
+      "curiosita": "dopo l'alluvione di Firenze arrivarono migliaia di volontari da tutto il mondo, detti «angeli del fango».",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Firenze",
+        "url": "https://www.treccani.it/enciclopedia/firenze/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«La terribile alluvione del 4 novembre 1966.»"
+      }
+    },
+    {
+      "numero": 214,
+      "epoca": "Dal 2000",
+      "titolo": "La navetta spaziale Columbia si disintegra al rientro in atmosfera",
+      "opzioni": [
+        "2001",
+        "2003",
+        "2004",
+        "2011"
+      ],
+      "corretta": "B",
+      "curiosita": "il disastro, causato da un pezzo di schiuma staccatosi al lancio, contribuì alla decisione di ritirare le navette nel 2011.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Remembering the Columbia STS-107 Mission",
+        "url": "https://www.nasa.gov/remembering-columbia-sts-107/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«Upon reentering the atmosphere on February 1, 2003, the Columbia orbiter suffered a catastrophic failure.»"
+      }
+    },
+    {
+      "numero": 215,
+      "epoca": "Dal 2000",
+      "titolo": "L'OMS dichiara la pandemia di influenza H1N1, la «suina»",
+      "opzioni": [
+        "2007",
+        "2009",
+        "2010",
+        "2014"
+      ],
+      "corretta": "B",
+      "curiosita": "fu la prima pandemia dichiarata dall'OMS da oltre quarant'anni, ma risultò meno letale del temuto.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "OMS",
+        "voce": "DG Statement following the meeting of the Emergency Committee",
+        "url": "https://www.who.int/news/item/11-06-2009-dg-statement-following-the-meeting-of-the-emergency-committee",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "11 giugno 2009: il Comitato d'emergenza concluse che i criteri di pandemia erano soddisfatti e il Direttore generale portò il livello di allerta da fase 5 a fase 6. Il documento OMS del giugno 2009 parla di prima pandemia «in 41 anni»."
+      }
+    },
+    {
+      "numero": 216,
+      "epoca": "Dal 2000",
+      "titolo": "Si disputa in Sudafrica il primo Mondiale di calcio organizzato in Africa",
+      "opzioni": [
+        "2006",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "corretta": "D",
+      "curiosita": "la Spagna vinse il titolo grazie al gol di Andrés Iniesta nei tempi supplementari contro i Paesi Bassi.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "FIFA",
+        "voce": "2010 FIFA World Cup South Africa – Tournament review",
+        "url": "https://www.fifa.com/en/news/articles/south-africa-2010-tournament-review",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«This was Africa's first FIFA World Cup»; torneo dall'11 giugno all'11 luglio 2010, vinto dalla Spagna."
+      }
+    },
+    {
+      "numero": 217,
+      "epoca": "Dal 2000",
+      "titolo": "La sonda New Horizons compie il primo sorvolo ravvicinato di Plutone",
+      "opzioni": [
+        "2012",
+        "2015",
+        "2021",
+        "2024"
+      ],
+      "corretta": "B",
+      "curiosita": "la missione fornì le prime immagini dettagliate della superficie di Plutone e della sua luna Caronte.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "New Horizons",
+        "url": "https://www.nasa.gov/pluto/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pluto closest approach il 14 luglio 2015; comunicato NASA del 14 luglio 2015: «prima missione spaziale» a raggiungere Plutone."
+      }
+    },
+    {
+      "numero": 218,
+      "epoca": "Dal 2000",
+      "titolo": "Olimpiadi estive di Rio de Janeiro, le prime in Sud America",
+      "opzioni": [
+        "2011",
+        "2012",
+        "2016",
+        "2019"
+      ],
+      "corretta": "C",
+      "curiosita": "ai Giochi di Rio partecipò per la prima volta una squadra olimpica di atleti rifugiati.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO",
+        "voce": "Rio 2016",
+        "url": "https://www.olympics.com/en/sport-events/rio-2016",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«The first Games ever to be held in South America», dal 5 al 21 agosto 2016."
+      }
+    },
+    {
+      "numero": 219,
+      "epoca": "Dal 2000",
+      "titolo": "La sonda Cassini conclude la sua missione tuffandosi nell'atmosfera di Saturno",
+      "opzioni": [
+        "2014",
+        "2015",
+        "2017",
+        "2020"
+      ],
+      "corretta": "C",
+      "curiosita": "in tredici anni intorno a Saturno Cassini scoprì geyser d'acqua sulla luna Encelado e laghi di idrocarburi su Titano.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Cassini: End of Mission Timeline",
+        "url": "https://science.nasa.gov/mission/cassini/grand-finale/cassini-end-of-mission-timeline/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "«On Sept. 15, 2017, the Cassini spacecraft made a fateful plunge into Saturn's atmosphere.»"
+      }
+    },
+    {
+      "numero": 220,
+      "epoca": "Dal 2000",
+      "titolo": "Viene lanciato il telescopio spaziale Euclid dell'ESA per mappare l'universo oscuro",
+      "opzioni": [
+        "2018",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "corretta": "B",
+      "curiosita": "Euclid osserva miliardi di galassie per studiare materia oscura ed energia oscura.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "ESA",
+        "voce": "ESA’s Euclid lifts off on quest to unravel the cosmic mystery of dark matter and dark energy",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid/ESA_s_Euclid_lifts_off_on_quest_to_unravel_the_cosmic_mystery_of_dark_matter_and_dark_energy",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Lancio con SpaceX Falcon 9 da Cape Canaveral alle 17:12 CEST del 1° luglio 2023."
+      }
     }
   ]
 }
