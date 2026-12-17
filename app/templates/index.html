@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Millesimo · gestione carte</title>
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--navy:#1F2A44;--avorio:#F7F3EA;--linea:#E3DED2;--grigio:#6B6B6B;--rosso:#B23A2E;--ocra:#B7832F;--verde:#3E7C4F;--blu:#2F5D8A}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--navy);background:var(--avorio);height:100vh;display:flex;flex-direction:column}
+header{display:flex;gap:12px;align-items:center;padding:8px 14px;background:var(--navy);color:#fff;flex-wrap:wrap}
+header h1{font:600 16px Georgia,serif;margin:0 10px 0 0;letter-spacing:.5px}
+header select,header button{font:inherit}
+header select{padding:4px 6px;border-radius:4px;border:0;max-width:320px}
+button{border:1px solid var(--linea);background:#fff;color:var(--navy);padding:5px 10px;border-radius:5px;cursor:pointer}
+button:hover{border-color:var(--navy)}
+button.primario{background:var(--navy);color:#fff;border-color:var(--navy)}
+header button{background:transparent;color:#fff;border-color:#ffffff55}
+#stat{display:flex;gap:14px;font-size:12px;flex-wrap:wrap;margin-left:auto}
+#stat b{font-weight:600}
+main{flex:1;display:grid;grid-template-columns:minmax(380px,44%) 1fr;min-height:0}
+#sx{display:flex;flex-direction:column;border-right:1px solid var(--linea);min-height:0}
+#filtri{display:flex;gap:6px;padding:8px;flex-wrap:wrap;border-bottom:1px solid var(--linea);background:#fff}
+#filtri input,#filtri select{font:inherit;padding:4px 6px;border:1px solid var(--linea);border-radius:4px}
+#filtri input[type=search]{flex:1;min-width:140px}
+#lista{overflow:auto;flex:1}
+.riga{display:grid;grid-template-columns:44px 74px 1fr 22px;gap:6px;padding:6px 10px;border-bottom:1px solid var(--linea);cursor:pointer;align-items:center}
+.riga:hover{background:#fff}
+.riga.sel{background:#E8EDF5}
+.riga .n{color:var(--grigio);font-size:12px}
+.riga .a{font-variant-numeric:tabular-nums;font-weight:600}
+.riga .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.riga .e{font-size:11px;color:var(--grigio)}
+.pall{width:10px;height:10px;border-radius:50%;display:inline-block}
+.f-verificata{background:var(--verde)}.f-proposta{background:var(--ocra)}.f-mancante{background:#bbb}.f-errore{background:var(--rosso)}
+.segno-errore{color:var(--rosso)}.segno-avviso{color:var(--ocra)}
+#dx{overflow:auto;padding:14px 18px}
+#vuoto{color:var(--grigio);margin-top:40px;text-align:center}
+fieldset{border:1px solid var(--linea);border-radius:6px;background:#fff;margin:0 0 12px;padding:10px 12px}
+legend{font-weight:600;padding:0 4px}
+label{display:block;font-size:12px;color:var(--grigio);margin:6px 0 2px}
+#modulo input[type=text],#modulo input[type=number],#modulo input[type=url],#modulo input[type=date],#modulo textarea,#modulo select,dialog input[type=text]{width:100%;font:inherit;padding:5px 7px;border:1px solid var(--linea);border-radius:4px;background:#fff;color:var(--navy)}
+textarea{resize:vertical;min-height:52px}
+.griglia{display:grid;gap:8px}
+.g3{grid-template-columns:90px 1fr 90px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.opz{display:flex;gap:4px;align-items:center}
+.opz input[type=radio]{width:auto}
+.fonte{border-top:1px dashed var(--linea);padding-top:8px;margin-top:8px}
+.fonte:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.g2{grid-template-columns:1fr 1fr}
+#problemi{margin:0 0 12px;padding:0;list-style:none}
+#problemi li{padding:4px 8px;border-radius:4px;margin-bottom:4px;font-size:13px}
+#problemi li.errore{background:#F6DEDB;color:var(--rosso)}
+#problemi li.avviso{background:#F6ECD9;color:#7A5418}
+#problemi li.ok{background:#DEEDE2;color:var(--verde)}
+.azioni{display:flex;gap:8px;flex-wrap:wrap;position:sticky;bottom:0;background:var(--avorio);padding:10px 0}
+.azioni .destra{margin-left:auto;display:flex;gap:8px}
+#avviso{position:fixed;right:16px;bottom:16px;padding:10px 14px;border-radius:6px;background:var(--navy);color:#fff;display:none;max-width:420px;white-space:pre-wrap;z-index:9}
+#avviso.err{background:var(--rosso)}
+dialog{border:1px solid var(--linea);border-radius:8px;min-width:440px;max-width:640px}
+dialog pre{background:#f4f2ec;padding:8px;font-size:12px;max-height:220px;overflow:auto}
+.barre{display:flex;gap:10px}
+.barre span{font-variant-numeric:tabular-nums}
+a{color:var(--blu)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Millesimo · carte</h1>
+  <select id="file" title="File JSON"></select>
+  <button id="btnRicarica" title="Rileggi il file dal disco">Ricarica</button>
+  <button id="btnBilancia" title="Porta le lettere A–D al 25% (bilancia_lettere.py)">Bilancia lettere</button>
+  <button id="btnCommit">Commit…</button>
+  <div id="stat"></div>
+</header>
+<main>
+  <section id="sx">
+    <div id="filtri">
+      <input type="search" id="cerca" placeholder="Cerca titolo, anno, numero…">
+      <select id="fEpoca"><option value="">Tutte le epoche</option>{% for e in epoche %}<option>{{e}}</option>{% endfor %}</select>
+      <select id="fFonte"><option value="">Tutte le fonti</option><option value="verificata">Verificata</option><option value="proposta">Proposta</option><option value="mancante">Senza fonte</option><option value="errore">Con errori</option></select>
+      <select id="fLivello"><option value="">Tutti i livelli</option><option>1</option><option>2</option><option>3</option></select>
+      <select id="fProblemi"><option value="">Tutte</option><option value="errore">Con errori</option><option value="avviso">Con avvisi</option><option value="ok">Senza problemi</option></select>
+      <button id="btnNuova" class="primario">+ Nuova carta</button>
+    </div>
+    <div id="lista"></div>
+  </section>
+  <section id="dx">
+    <div id="vuoto">Scegli una carta dall'elenco o creane una nuova.</div>
+    <form id="modulo" hidden autocomplete="off">
+      <ul id="problemi"></ul>
+      <fieldset><legend>Carta</legend>
+        <div class="griglia g3">
+          <div><label>Numero</label><input type="number" name="numero"></div>
+          <div><label>Epoca</label><select name="epoca"><option value="">(dall'anno)</option>{% for e in epoche %}<option>{{e}}</option>{% endfor %}</select></div>
+          <div><label>Livello</label><select name="livello"><option value="">–</option><option>1</option><option>2</option><option>3</option></select></div>
+        </div>
+        <label>Fatto (fronte)</label><textarea name="titolo" rows="2"></textarea>
+        <label>Titolo breve per il retro (facoltativo)</label><input type="text" name="breve">
+        <label>Opzioni in ordine crescente · il pallino indica la risposta giusta</label>
+        <div class="griglia g4" id="opzioni"></div>
+        <label>Curiosità (retro)</label><textarea name="curiosita" rows="2"></textarea>
+        <label style="display:flex;gap:6px;align-items:center;color:var(--navy)"><input type="checkbox" name="delicato" style="width:auto"> Tema delicato</label>
+      </fieldset>
+      <fieldset><legend>Fonti</legend>
+        <div id="fonti"></div>
+        <button type="button" id="btnFonte">+ Aggiungi fonte</button>
+      </fieldset>
+      <div class="azioni">
+        <button type="submit" class="primario">Salva</button>
+        <button type="button" id="btnAnnulla">Annulla modifiche</button>
+        <div class="destra">
+          <button type="button" id="btnPdf">Anteprima PDF</button>
+          <button type="button" id="btnPdfC">Anteprima A–D</button>
+          <button type="button" id="btnElimina" style="color:var(--rosso)">Elimina</button>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+<dialog id="dlgCommit">
+  <form method="dialog" id="fCommit">
+    <h3 style="margin-top:0">Commit</h3>
+    <div id="gitInfo" style="font-size:12px;color:var(--grigio)"></div>
+    <label>File modificati da includere</label>
+    <div id="gitFile"></div>
+    <label>Messaggio</label><input type="text" id="gitMsg" placeholder="es. Carte 21-40: fonti verificate">
+    <label style="display:flex;gap:6px;align-items:center;color:var(--navy);margin-top:10px"><input type="checkbox" id="gitPush" checked style="width:auto"> Fai anche il push su GitHub</label>
+    <pre id="gitLog" hidden></pre>
+    <div class="azioni"><button value="annulla">Chiudi</button><div class="destra"><button id="btnFaiCommit" class="primario" value="">Commit</button></div></div>
+  </form>
+</dialog>
+<div id="avviso"></div>
+<script>
+const $ = s => document.querySelector(s);
+const S = {file:null, mtime:0, carte:[], i:null, originale:null, sporco:false};
+
+async function api(url, dati){
+  const r = await fetch(url, dati===undefined ? {} : {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(dati)});
+  const ct = r.headers.get('content-type')||'';
+  const corpo = ct.includes('json') ? await r.json() : await r.blob();
+  if(!r.ok) throw new Error(corpo.errore || ('errore ' + r.status));
+  return corpo;
+}
+function avviso(t, err){const a=$('#avviso');a.textContent=t;a.className=err?'err':'';a.style.display='block';clearTimeout(a._t);a._t=setTimeout(()=>a.style.display='none', err?7000:2500)}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+async function caricaFile(){
+  const r = await api('/api/file');
+  $('#file').innerHTML = r.file.map(f=>`<option>${esc(f)}</option>`).join('');
+  const ultimo = localStorage.getItem('millesimo.file');
+  if(ultimo && r.file.includes(ultimo)) $('#file').value = ultimo;
+  await caricaCarte();
+}
+async function caricaCarte(tieni){
+  S.file = $('#file').value;
+  try{localStorage.setItem('millesimo.file', S.file)}catch(e){}
+  const r = await api('/api/carte?f='+encodeURIComponent(S.file));
+  S.mtime = r.mtime; S.carte = r.carte;
+  mostraStat(r.stat); mostraLista();
+  if(tieni && S.i!==null && S.i < S.carte.length) apri(S.i, true); else if(!tieni){S.i=null; $('#modulo').hidden=true; $('#vuoto').hidden=false}
+}
+function mostraStat(s){
+  const L = s.lettere, tot = Object.values(L).reduce((a,b)=>a+b,0)||1;
+  const sb = Math.max(...Object.values(L).map(v=>Math.abs(100*v/tot-25)));
+  $('#stat').innerHTML = `<span><b>${s.totale}</b> carte</span>
+    <span>Fonti: <b>${s.fonti.verificata||0}</b> verif. · ${s.fonti.proposta||0} prop. · ${s.fonti.mancante||0} senza</span>
+    <span style="color:${sb>5?'#F2B8B0':'inherit'}">Lettere: ${'ABCD'.split('').map(k=>k+' '+Math.round(100*L[k]/tot)+'%').join(' · ')}</span>
+    <span>${s.errori?`<b style="color:#F2B8B0">${s.errori} con errori</b> · `:''}${s.avvisi} con avvisi</span>`;
+}
+function filtrate(){
+  const q = $('#cerca').value.trim().toLowerCase(), ep=$('#fEpoca').value, fo=$('#fFonte').value, lv=$('#fLivello').value, pr=$('#fProblemi').value;
+  return S.carte.filter(c=>{
+    if(q && !(`${c.numero} ${c.anno} ${c.titolo}`.toLowerCase().includes(q))) return false;
+    if(ep && (c.epoca||'').toLowerCase()!==ep.toLowerCase()) return false;
+    if(fo && c.fonte!==fo) return false;
+    if(lv && String(c.livello)!==lv) return false;
+    const err=c.problemi.some(p=>p.gravita==='errore'), avv=c.problemi.some(p=>p.gravita==='avviso');
+    if(pr==='errore'&&!err || pr==='avviso'&&!avv || pr==='ok'&&(err||avv)) return false;
+    return true;
+  });
+}
+function mostraLista(){
+  $('#lista').innerHTML = filtrate().map(c=>{
+    const err=c.problemi.some(p=>p.gravita==='errore'), avv=c.problemi.some(p=>p.gravita==='avviso');
+    return `<div class="riga ${c.i===S.i?'sel':''}" data-i="${c.i}" title="${esc(c.problemi.map(p=>p.testo).join('\n'))}">
+      <span class="n">#${esc(c.numero)}</span><span class="a">${esc(c.anno)}</span>
+      <span class="t">${esc(c.titolo)}<br><span class="e">${esc(c.epoca)}${c.livello?' · liv. '+c.livello:''}${c.delicato?' · delicato':''}</span></span>
+      <span><span class="pall f-${c.fonte}" title="fonte: ${c.fonte}"></span>${err?'<b class="segno-errore">!</b>':avv?'<span class="segno-avviso">•</span>':''}</span></div>`}).join('') || '<div id="vuoto">Nessuna carta con questi filtri.</div>';
+}
+
+function rigaFonte(f={}){
+  const d = document.createElement('div'); d.className='fonte';
+  d.innerHTML = `<div class="griglia g2">
+    <div><label>Opera</label><input type="text" data-k="opera" value="${esc(f.opera)}" placeholder="Treccani – Enciclopedia"></div>
+    <div><label>Voce</label><input type="text" data-k="voce" value="${esc(f.voce)}"></div></div>
+    <label>URL ${f.url?`· <a href="${esc(f.url)}" target="_blank" rel="noopener">apri</a>`:''}</label><input type="url" data-k="url" value="${esc(f.url)}">
+    <div class="griglia g2">
+      <div><label>Stato</label><select data-k="stato"><option value="proposta">proposta</option><option value="verificata">verificata</option></select></div>
+      <div><label>Verificata il</label><input type="date" data-k="verificata_il" value="${esc(f.verificata_il)}"></div></div>
+    <label>Nota</label><textarea data-k="nota" rows="2">${esc(f.nota)}</textarea>
+    <button type="button" class="togli" style="margin-top:6px;color:var(--rosso)">Togli questa fonte</button>`;
+  d.querySelector('[data-k=stato]').value = f.stato || 'proposta';
+  d.querySelector('[data-k=stato]').addEventListener('change', e=>{const v=d.querySelector('[data-k=verificata_il]'); if(e.target.value==='verificata'&&!v.value) v.value=new Date().toISOString().slice(0,10)});
+  d.querySelector('.togli').onclick = ()=>{d.remove(); cambiato()};
+  $('#fonti').appendChild(d);
+}
+function riempi(carta, fonti){
+  const m = $('#modulo');
+  m.numero.value = carta.numero ?? ''; m.epoca.value = carta.epoca || ''; m.livello.value = carta.livello ?? '';
+  m.titolo.value = carta.titolo || ''; m.breve.value = carta.breve || ''; m.curiosita.value = carta.curiosita || '';
+  m.delicato.checked = !!carta.delicato;
+  const o = carta.opzioni || ['','','',''];
+  $('#opzioni').innerHTML = 'ABCD'.split('').map((L,k)=>`<div class="opz"><input type="radio" name="corretta" value="${L}" ${String(carta.corretta).toUpperCase()===L?'checked':''} title="risposta giusta"><b>${L}</b><input type="text" data-o="${k}" value="${esc(o[k])}"></div>`).join('');
+  $('#fonti').innerHTML=''; (fonti||[]).forEach(rigaFonte);
+  m.hidden=false; $('#vuoto').hidden=true; S.sporco=false;
+}
+function leggiModulo(){
+  const m = $('#modulo');
+  return {numero:m.numero.value, epoca:m.epoca.value, livello:m.livello.value, titolo:m.titolo.value, breve:m.breve.value,
+    curiosita:m.curiosita.value, delicato:m.delicato.checked,
+    opzioni:[...document.querySelectorAll('[data-o]')].map(x=>x.value),
+    corretta:(m.querySelector('[name=corretta]:checked')||{}).value||'A',
+    fonti:[...document.querySelectorAll('#fonti .fonte')].map(d=>Object.fromEntries([...d.querySelectorAll('[data-k]')].map(x=>[x.dataset.k,x.value])))};
+}
+async function apri(i, senzaChiedere){
+  if(!senzaChiedere && S.sporco && !confirm('Ci sono modifiche non salvate. Le perdo?')) return;
+  const r = await api(`/api/carta?f=${encodeURIComponent(S.file)}&i=${i}`);
+  S.i=i; S.originale={carta:r.carta, fonti:r.fonti}; riempi(r.carta, r.fonti); mostraLista(); controlla();
+}
+async function nuova(){
+  if(S.sporco && !confirm('Ci sono modifiche non salvate. Le perdo?')) return;
+  const r = await api('/api/nuova?f='+encodeURIComponent(S.file));
+  S.i=null; S.originale=r; riempi(r.carta, r.fonti); mostraLista(); controlla(); $('#modulo').titolo.focus();
+}
+let tim;
+function cambiato(){S.sporco=true; clearTimeout(tim); tim=setTimeout(controlla, 350)}
+async function controlla(){
+  try{
+    const r = await api('/api/controlla', {file:S.file, i:S.i, carta:leggiModulo()});
+    $('#problemi').innerHTML = r.problemi.length ? r.problemi.map(p=>`<li class="${p.gravita}">${p.gravita==='errore'?'Errore':'Avviso'}: ${esc(p.testo)}</li>`).join('') : '<li class="ok">Nessun problema.</li>';
+  }catch(e){ $('#problemi').innerHTML = `<li class="errore">${esc(e.message)}</li>` }
+}
+async function salva(ev){
+  ev.preventDefault();
+  try{
+    const r = await api('/api/salva', {file:S.file, mtime:S.mtime, i:S.i, carta:leggiModulo()});
+    S.mtime=r.mtime; S.i=r.i; S.sporco=false; avviso('Salvata.');
+    await caricaCarte(true);
+  }catch(e){avviso(e.message, true)}
+}
+async function anteprima(modo){
+  try{
+    const b = await api('/api/anteprima', {file:S.file, i:S.i, carta:leggiModulo(), modo});
+    window.open(URL.createObjectURL(b), '_blank');
+  }catch(e){avviso(e.message, true)}
+}
+async function elimina(){
+  if(S.i===null){ $('#modulo').hidden=true; $('#vuoto').hidden=false; return }
+  const c = S.carte[S.i];
+  if(!confirm(`Eliminare la carta #${c.numero} «${c.titolo}»? Resta recuperabile da Git finché non fai commit.`)) return;
+  try{ const r = await api('/api/elimina', {file:S.file, mtime:S.mtime, i:S.i}); S.mtime=r.mtime; S.i=null; S.sporco=false; await caricaCarte(); avviso('Eliminata.') }catch(e){avviso(e.message,true)}
+}
+async function bilancia(){
+  if(S.sporco && !confirm('Ci sono modifiche non salvate nella carta aperta: verranno perse. Continuo?')) return;
+  try{
+    const r = await api('/api/bilancia', {file:S.file, mtime:S.mtime});
+    S.mtime=r.mtime; S.sporco=false;
+    const f = o=>'ABCD'.split('').map(k=>k+' '+o[k]).join(', ');
+    avviso(`Prima: ${f(r.prima)}\nDopo: ${f(r.dopo)}\nCarte spostate: ${r.spostate}${r.ferme.length?'\nNon spostabili: '+r.ferme.join(', '):''}`);
+    await caricaCarte(true);
+  }catch(e){avviso(e.message,true)}
+}
+async function apriCommit(){
+  const r = await api('/api/git');
+  $('#gitInfo').textContent = `Ramo ${r.ramo} · ultimo commit: ${r.ultimo}`;
+  const file = r.modificati.map(x=>x.slice(3).replace(/^"|"$/g,''));
+  $('#gitFile').innerHTML = file.length ? file.map(f=>`<label style="display:flex;gap:6px;color:var(--navy)"><input type="checkbox" value="${esc(f)}" ${f.endsWith('.json')?'checked':''} style="width:auto"> ${esc(f)}</label>`).join('') : '<p>Nessun file modificato.</p>';
+  $('#gitLog').hidden=true; $('#gitMsg').value=''; $('#dlgCommit').showModal();
+}
+async function faiCommit(ev){
+  ev.preventDefault();
+  const file=[...document.querySelectorAll('#gitFile input:checked')].map(x=>x.value);
+  try{
+    const r = await api('/api/commit', {messaggio:$('#gitMsg').value, file, push:$('#gitPush').checked});
+    $('#gitLog').textContent=r.log; $('#gitLog').hidden=false; avviso('Commit fatto.');
+    setTimeout(()=>$('#dlgCommit').close(), 1500);
+  }catch(e){ $('#gitLog').textContent=e.message; $('#gitLog').hidden=false }
+}
+
+$('#file').onchange = ()=>{ if(S.sporco && !confirm('Modifiche non salvate: le perdo?')) return; caricaCarte() };
+$('#btnRicarica').onclick = ()=>caricaCarte(true);
+['#cerca','#fEpoca','#fFonte','#fLivello','#fProblemi'].forEach(s=>$(s).addEventListener('input', mostraLista));
+$('#lista').onclick = e=>{const r=e.target.closest('.riga'); if(r) apri(+r.dataset.i)};
+$('#btnNuova').onclick = nuova;
+$('#modulo').addEventListener('input', cambiato);
+$('#modulo').addEventListener('change', cambiato);
+$('#modulo').onsubmit = salva;
+$('#btnFonte').onclick = ()=>{rigaFonte(); cambiato()};
+$('#btnAnnulla').onclick = ()=>{ if(S.originale){riempi(S.originale.carta, S.originale.fonti); controlla()} };
+$('#btnPdf').onclick = ()=>anteprima('finestra');
+$('#btnPdfC').onclick = ()=>anteprima('classico');
+$('#btnElimina').onclick = elimina;
+$('#btnBilancia').onclick = bilancia;
+$('#btnCommit').onclick = apriCommit;
+$('#btnFaiCommit').onclick = faiCommit;
+document.addEventListener('keydown', e=>{ if((e.ctrlKey||e.metaKey) && e.key==='s' && !$('#modulo').hidden){ e.preventDefault(); $('#modulo').requestSubmit() } });
+window.addEventListener('beforeunload', e=>{ if(S.sporco){ e.preventDefault(); e.returnValue='' } });
+caricaFile();
+</script>
+</body>
+</html>

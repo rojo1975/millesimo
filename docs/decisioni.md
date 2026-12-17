@@ -195,6 +195,16 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 
 **Limiti.** Alcune carte di anni vicini al 2025 non possono avere tutti gli errori dopo la risposta: lì si usano date sbagliate prima. Nei file restano anche alcune date sbagliate nel futuro (2026–2029) che c'erano già: sono solo date errate, non risposte.
 
+## D19 · App locale per gestire le carte
+
+**Decisione.**
+- Un'app web locale in Python (Flask), nella cartella `app/` del repository, si avvia con un comando e si apre nel browser su `localhost`. La usa solo Giovanni, sul suo PC.
+- I file JSON restano la fonte dei dati: l'app li legge e li riscrive nello stesso formato, senza database.
+- L'app importa le funzioni di `genera_carte.py` e `bilancia_lettere.py` (normalizzazione, fonti autorevoli, bilanciamento delle lettere, PDF), così app e generatore danno gli stessi risultati.
+- Funzioni: elenco carte con filtri e ricerca; scheda della carta con tutti i campi e le fonti; controlli (errori del generatore, fonte non autorevole, anni uguali, opzioni non in ordine, date nel futuro, titoli doppi, titolo lungo senza `breve`); pannello del mazzo con epoche, lettere A–D, livelli e fonti; pulsante «Bilancia lettere»; anteprima PDF della carta; commit (e push facoltativo) dall'app.
+
+**Perché.** Modificare a mano JSON da 120–300 carte è lento e facile da sbagliare, e i controlli oggi si vedono solo lanciando il generatore. Un database (SQLite, Datasette) avrebbe richiesto esportazioni a ogni modifica; un artifact su claude.ai non può scrivere nel repository. Giovanni ha chiesto i commit dall'app.
+
 ---
 
 ## Questioni aperte
