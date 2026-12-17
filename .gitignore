@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PDF generati durante le prove (quelli ufficiali stanno in stampa/ e originali/)
+generatore/*.pdf
+generatore/materiali/
+
+.DS_Store
+Thumbs.db

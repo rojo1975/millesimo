@@ -1,0 +1,758 @@
+[
+ {
+  "numero": 1,
+  "epoca": "Antichità",
+  "titolo": "Si svolgono le prime Olimpiadi dell'antica Grecia (data tradizionale)",
+  "anno": "776 a.C.",
+  "esito": "YEAR_MISSING",
+  "voce": "Giochi della XXIX Olimpiade",
+  "url": "https://it.wikipedia.org/wiki/Giochi_della_XXIX_Olimpiade"
+ },
+ {
+  "numero": 2,
+  "epoca": "Antichità",
+  "titolo": "Fondazione di Roma secondo la tradizione",
+  "anno": "753 a.C.",
+  "esito": "FOUND",
+  "voce": "Fondazione di Roma",
+  "url": "https://it.wikipedia.org/wiki/Fondazione_di_Roma"
+ },
+ {
+  "numero": 3,
+  "epoca": "Antichità",
+  "titolo": "Cacciata dell'ultimo re e nascita della Repubblica romana (data tradizionale)",
+  "anno": "509 a.C.",
+  "esito": "FOUND",
+  "voce": "Età regia di Roma",
+  "url": "https://it.wikipedia.org/wiki/Et%C3%A0_regia_di_Roma"
+ },
+ {
+  "numero": 4,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Maratona tra Ateniesi e Persiani",
+  "anno": "490 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia delle Termopili",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_delle_Termopili"
+ },
+ {
+  "numero": 5,
+  "epoca": "Antichità",
+  "titolo": "Battaglia delle Termopili",
+  "anno": "480 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia delle Termopili",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_delle_Termopili"
+ },
+ {
+  "numero": 6,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Platea",
+  "anno": "479 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia di Platea",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Platea"
+ },
+ {
+  "numero": 7,
+  "epoca": "Antichità",
+  "titolo": "Inizia la costruzione del Partenone ad Atene",
+  "anno": "447 a.C.",
+  "esito": "FOUND_FULL",
+  "voce": "Acropoli di Atene",
+  "url": "https://it.wikipedia.org/wiki/Acropoli_di_Atene"
+ },
+ {
+  "numero": 8,
+  "epoca": "Antichità",
+  "titolo": "Scoppia la guerra del Peloponneso",
+  "anno": "431 a.C.",
+  "esito": "FOUND",
+  "voce": "Guerra del Peloponneso",
+  "url": "https://it.wikipedia.org/wiki/Guerra_del_Peloponneso"
+ },
+ {
+  "numero": 62,
+  "epoca": "Medioevo",
+  "titolo": "Quarta crociata: saccheggio di Costantinopoli",
+  "anno": "1204",
+  "esito": "FOUND",
+  "voce": "Impero latino di Costantinopoli",
+  "url": "https://it.wikipedia.org/wiki/Impero_latino_di_Costantinopoli"
+ },
+ {
+  "numero": 63,
+  "epoca": "Medioevo",
+  "titolo": "Temüjin viene proclamato Gengis Khan",
+  "anno": "1206",
+  "esito": "FOUND",
+  "voce": "Mongolia",
+  "url": "https://it.wikipedia.org/wiki/Mongolia"
+ },
+ {
+  "numero": 64,
+  "epoca": "Medioevo",
+  "titolo": "Papa Innocenzo III approva la regola di San Francesco",
+  "anno": "1209",
+  "esito": "FOUND_FULL",
+  "voce": "Papa Innocenzo III",
+  "url": "https://it.wikipedia.org/wiki/Papa_Innocenzo_III"
+ },
+ {
+  "numero": 65,
+  "epoca": "Medioevo",
+  "titolo": "Re Giovanni d'Inghilterra firma la Magna Carta",
+  "anno": "1215",
+  "esito": "FOUND",
+  "voce": "Magna Carta",
+  "url": "https://it.wikipedia.org/wiki/Magna_Carta"
+ },
+ {
+  "numero": 66,
+  "epoca": "Medioevo",
+  "titolo": "Morte di San Francesco d'Assisi",
+  "anno": "1226",
+  "esito": "FOUND",
+  "voce": "Francesco d'Assisi",
+  "url": "https://it.wikipedia.org/wiki/Francesco_d%27Assisi"
+ },
+ {
+  "numero": 67,
+  "epoca": "Medioevo",
+  "titolo": "Morte di Federico II di Svevia",
+  "anno": "1250",
+  "esito": "FOUND",
+  "voce": "Federico II di Svevia",
+  "url": "https://it.wikipedia.org/wiki/Federico_II_di_Svevia"
+ },
+ {
+  "numero": 68,
+  "epoca": "Medioevo",
+  "titolo": "I Mongoli conquistano e distruggono Baghdad",
+  "anno": "1258",
+  "esito": "YEAR_MISSING",
+  "voce": "Storia del Bangladesh",
+  "url": "https://it.wikipedia.org/wiki/Storia_del_Bangladesh"
+ },
+ {
+  "numero": 69,
+  "epoca": "Medioevo",
+  "titolo": "Rivolta dei Vespri siciliani",
+  "anno": "1282",
+  "esito": "FOUND",
+  "voce": "Vespri siciliani",
+  "url": "https://it.wikipedia.org/wiki/Vespri_siciliani"
+ },
+ {
+  "numero": 224,
+  "epoca": "Novecento",
+  "titolo": "L'Italia entra nella Seconda guerra mondiale",
+  "anno": "1940",
+  "esito": "FOUND",
+  "voce": "Romania nella seconda guerra mondiale",
+  "url": "https://it.wikipedia.org/wiki/Romania_nella_seconda_guerra_mondiale"
+ },
+ {
+  "numero": 225,
+  "epoca": "Novecento",
+  "titolo": "Attacco giapponese a Pearl Harbor",
+  "anno": "1941",
+  "esito": "FOUND",
+  "voce": "Attacco di Pearl Harbor",
+  "url": "https://it.wikipedia.org/wiki/Attacco_di_Pearl_Harbor"
+ },
+ {
+  "numero": 226,
+  "epoca": "Novecento",
+  "titolo": "Sbarco alleato in Sicilia",
+  "anno": "1943",
+  "esito": "FOUND",
+  "voce": "Sbarco in Sicilia",
+  "url": "https://it.wikipedia.org/wiki/Sbarco_in_Sicilia"
+ },
+ {
+  "numero": 227,
+  "epoca": "Novecento",
+  "titolo": "Armistizio di Cassibile",
+  "anno": "1943",
+  "esito": "FOUND",
+  "voce": "Armistizio di Cassibile",
+  "url": "https://it.wikipedia.org/wiki/Armistizio_di_Cassibile"
+ },
+ {
+  "numero": 228,
+  "epoca": "Novecento",
+  "titolo": "Sbarco in Normandia (D-Day)",
+  "anno": "1944",
+  "esito": "FOUND",
+  "voce": "Sbarco in Normandia",
+  "url": "https://it.wikipedia.org/wiki/Sbarco_in_Normandia"
+ },
+ {
+  "numero": 229,
+  "epoca": "Novecento",
+  "titolo": "Liberazione dell'Italia dal nazifascismo",
+  "anno": "1945",
+  "esito": "FOUND",
+  "voce": "Nazifascismo",
+  "url": "https://it.wikipedia.org/wiki/Nazifascismo"
+ },
+ {
+  "numero": 230,
+  "epoca": "Novecento",
+  "titolo": "Bomba atomica su Hiroshima",
+  "anno": "1945",
+  "esito": "FOUND",
+  "voce": "Bombardamenti atomici di Hiroshima e Nagasaki",
+  "url": "https://it.wikipedia.org/wiki/Bombardamenti_atomici_di_Hiroshima_e_Nagasaki"
+ },
+ {
+  "numero": 231,
+  "epoca": "Novecento",
+  "titolo": "Referendum istituzionale: l'Italia diventa una Repubblica",
+  "anno": "1946",
+  "esito": "FOUND",
+  "voce": "Prima Repubblica (Italia)",
+  "url": "https://it.wikipedia.org/wiki/Prima_Repubblica_%28Italia%29"
+ },
+ {
+  "numero": 232,
+  "epoca": "Novecento",
+  "titolo": "L'India ottiene l'indipendenza dal Regno Unito",
+  "anno": "1947",
+  "esito": "YEAR_MISSING",
+  "voce": "Politica del Regno Unito",
+  "url": "https://it.wikipedia.org/wiki/Politica_del_Regno_Unito"
+ },
+ {
+  "numero": 9,
+  "epoca": "Antichità",
+  "titolo": "Morte di Socrate",
+  "anno": "399 a.C.",
+  "esito": "FOUND",
+  "voce": "Socrate",
+  "url": "https://it.wikipedia.org/wiki/Socrate"
+ },
+ {
+  "numero": 10,
+  "epoca": "Antichità",
+  "titolo": "I Galli saccheggiano Roma (data tradizionale)",
+  "anno": "390 a.C.",
+  "esito": "FOUND",
+  "voce": "Sacco di Roma (455)",
+  "url": "https://it.wikipedia.org/wiki/Sacco_di_Roma_%28455%29"
+ },
+ {
+  "numero": 11,
+  "epoca": "Antichità",
+  "titolo": "Nasce Alessandro Magno",
+  "anno": "356 a.C.",
+  "esito": "YEAR_MISSING",
+  "voce": "L'amazzone di Alessandro Magno",
+  "url": "https://it.wikipedia.org/wiki/L%27amazzone_di_Alessandro_Magno"
+ },
+ {
+  "numero": 12,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Isso",
+  "anno": "333 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia di Isso",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Isso"
+ },
+ {
+  "numero": 13,
+  "epoca": "Antichità",
+  "titolo": "Morte di Alessandro Magno a Babilonia",
+  "anno": "323 a.C.",
+  "esito": "FOUND",
+  "voce": "Alessandro Magno",
+  "url": "https://it.wikipedia.org/wiki/Alessandro_Magno"
+ },
+ {
+  "numero": 14,
+  "epoca": "Antichità",
+  "titolo": "Inizia la prima guerra punica",
+  "anno": "264 a.C.",
+  "esito": "FOUND",
+  "voce": "Prima guerra punica",
+  "url": "https://it.wikipedia.org/wiki/Prima_guerra_punica"
+ },
+ {
+  "numero": 15,
+  "epoca": "Antichità",
+  "titolo": "Qin Shi Huang unifica la Cina",
+  "anno": "221 a.C.",
+  "esito": "FOUND",
+  "voce": "Guerre di unificazione dello stato di Qin",
+  "url": "https://it.wikipedia.org/wiki/Guerre_di_unificazione_dello_stato_di_Qin"
+ },
+ {
+  "numero": 16,
+  "epoca": "Antichità",
+  "titolo": "Annibale attraversa le Alpi",
+  "anno": "218 a.C.",
+  "esito": "FOUND",
+  "voce": "Passaggio delle Alpi di Annibale",
+  "url": "https://it.wikipedia.org/wiki/Passaggio_delle_Alpi_di_Annibale"
+ },
+ {
+  "numero": 17,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Canne",
+  "anno": "216 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia di Canne",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Canne"
+ },
+ {
+  "numero": 18,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Zama: Scipione sconfigge Annibale",
+  "anno": "202 a.C.",
+  "esito": "YEAR_MISSING",
+  "voce": "Massinissa",
+  "url": "https://it.wikipedia.org/wiki/Massinissa"
+ },
+ {
+  "numero": 19,
+  "epoca": "Antichità",
+  "titolo": "Distruzione di Cartagine",
+  "anno": "146 a.C.",
+  "esito": "FOUND",
+  "voce": "Storia di Cartagine",
+  "url": "https://it.wikipedia.org/wiki/Storia_di_Cartagine"
+ },
+ {
+  "numero": 20,
+  "epoca": "Antichità",
+  "titolo": "Inizia la rivolta di Spartaco",
+  "anno": "73 a.C.",
+  "esito": "FOUND",
+  "voce": "Terza guerra servile",
+  "url": "https://it.wikipedia.org/wiki/Terza_guerra_servile"
+ },
+ {
+  "numero": 21,
+  "epoca": "Antichità",
+  "titolo": "Giulio Cesare attraversa il Rubicone",
+  "anno": "49 a.C.",
+  "esito": "FOUND",
+  "voce": "Rubicone",
+  "url": "https://it.wikipedia.org/wiki/Rubicone"
+ },
+ {
+  "numero": 22,
+  "epoca": "Antichità",
+  "titolo": "Assassinio di Giulio Cesare",
+  "anno": "44 a.C.",
+  "esito": "FOUND",
+  "voce": "Cesaricidio",
+  "url": "https://it.wikipedia.org/wiki/Cesaricidio"
+ },
+ {
+  "numero": 23,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Azio",
+  "anno": "31 a.C.",
+  "esito": "FOUND",
+  "voce": "Battaglia di Azio",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Azio"
+ },
+ {
+  "numero": 24,
+  "epoca": "Antichità",
+  "titolo": "Morte di Cleopatra e annessione dell'Egitto a Roma",
+  "anno": "30 a.C.",
+  "esito": "FOUND",
+  "voce": "Cleopatra",
+  "url": "https://it.wikipedia.org/wiki/Cleopatra"
+ },
+ {
+  "numero": 25,
+  "epoca": "Antichità",
+  "titolo": "Ottaviano riceve il titolo di Augusto",
+  "anno": "27 a.C.",
+  "esito": "FOUND",
+  "voce": "27 a.C.",
+  "url": "https://it.wikipedia.org/wiki/27_a.C."
+ },
+ {
+  "numero": 26,
+  "epoca": "Antichità",
+  "titolo": "Battaglia della foresta di Teutoburgo",
+  "anno": "9",
+  "esito": "FOUND",
+  "voce": "Battaglia della foresta di Teutoburgo",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_della_foresta_di_Teutoburgo"
+ },
+ {
+  "numero": 27,
+  "epoca": "Antichità",
+  "titolo": "Claudio avvia la conquista romana della Britannia",
+  "anno": "43",
+  "esito": "YEAR_MISSING",
+  "voce": "Invasioni barbariche del V secolo",
+  "url": "https://it.wikipedia.org/wiki/Invasioni_barbariche_del_V_secolo"
+ },
+ {
+  "numero": 28,
+  "epoca": "Antichità",
+  "titolo": "Grande incendio di Roma sotto Nerone",
+  "anno": "64",
+  "esito": "FOUND",
+  "voce": "Grande incendio di Roma",
+  "url": "https://it.wikipedia.org/wiki/Grande_incendio_di_Roma"
+ },
+ {
+  "numero": 29,
+  "epoca": "Antichità",
+  "titolo": "Distruzione del Tempio di Gerusalemme da parte dei Romani",
+  "anno": "70",
+  "esito": "FOUND",
+  "voce": "Assedio di Gerusalemme (70)",
+  "url": "https://it.wikipedia.org/wiki/Assedio_di_Gerusalemme_%2870%29"
+ },
+ {
+  "numero": 30,
+  "epoca": "Antichità",
+  "titolo": "Eruzione del Vesuvio che seppellisce Pompei",
+  "anno": "79",
+  "esito": "FOUND_FULL",
+  "voce": "Monte Nuovo",
+  "url": "https://it.wikipedia.org/wiki/Monte_Nuovo"
+ },
+ {
+  "numero": 31,
+  "epoca": "Antichità",
+  "titolo": "Inaugurazione del Colosseo",
+  "anno": "80",
+  "esito": "FOUND",
+  "voce": "Colosseo",
+  "url": "https://it.wikipedia.org/wiki/Colosseo"
+ },
+ {
+  "numero": 32,
+  "epoca": "Antichità",
+  "titolo": "Editto di Caracalla: cittadinanza romana a quasi tutti gli abitanti dell'Impero",
+  "anno": "212",
+  "esito": "FOUND",
+  "voce": "Cittadinanza romana",
+  "url": "https://it.wikipedia.org/wiki/Cittadinanza_romana"
+ },
+ {
+  "numero": 33,
+  "epoca": "Antichità",
+  "titolo": "Editto di Milano sulla libertà di culto",
+  "anno": "313",
+  "esito": "FOUND",
+  "voce": "Editto di Milano",
+  "url": "https://it.wikipedia.org/wiki/Editto_di_Milano"
+ },
+ {
+  "numero": 34,
+  "epoca": "Antichità",
+  "titolo": "Concilio di Nicea",
+  "anno": "325",
+  "esito": "FOUND",
+  "voce": "Concilio di Nicea I",
+  "url": "https://it.wikipedia.org/wiki/Concilio_di_Nicea_I"
+ },
+ {
+  "numero": 35,
+  "epoca": "Antichità",
+  "titolo": "Inaugurazione di Costantinopoli",
+  "anno": "330",
+  "esito": "YEAR_MISSING",
+  "voce": "Venerazione della Vergine Maria a Costantinopoli",
+  "url": "https://it.wikipedia.org/wiki/Venerazione_della_Vergine_Maria_a_Costantinopoli"
+ },
+ {
+  "numero": 36,
+  "epoca": "Antichità",
+  "titolo": "Battaglia di Adrianopoli tra Romani e Goti",
+  "anno": "378",
+  "esito": "FOUND",
+  "voce": "Battaglia di Adrianopoli (378)",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Adrianopoli_%28378%29"
+ },
+ {
+  "numero": 37,
+  "epoca": "Antichità",
+  "titolo": "Editto di Tessalonica: il cristianesimo diventa religione di Stato",
+  "anno": "380",
+  "esito": "FOUND",
+  "voce": "Teodosio",
+  "url": "https://it.wikipedia.org/wiki/Teodosio"
+ },
+ {
+  "numero": 38,
+  "epoca": "Antichità",
+  "titolo": "Alla morte di Teodosio l'Impero viene diviso tra Oriente e Occidente",
+  "anno": "395",
+  "esito": "FOUND",
+  "voce": "Impero bizantino",
+  "url": "https://it.wikipedia.org/wiki/Impero_bizantino"
+ },
+ {
+  "numero": 39,
+  "epoca": "Antichità",
+  "titolo": "I Visigoti di Alarico saccheggiano Roma",
+  "anno": "410",
+  "esito": "FOUND",
+  "voce": "Sacco di Roma (455)",
+  "url": "https://it.wikipedia.org/wiki/Sacco_di_Roma_%28455%29"
+ },
+ {
+  "numero": 40,
+  "epoca": "Antichità",
+  "titolo": "Battaglia dei Campi Catalaunici contro Attila",
+  "anno": "451",
+  "esito": "FOUND",
+  "voce": "Battaglia dei Campi Catalaunici",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_dei_Campi_Catalaunici"
+ },
+ {
+  "numero": 41,
+  "epoca": "Antichità",
+  "titolo": "Caduta dell'Impero romano d'Occidente",
+  "anno": "476",
+  "esito": "FOUND",
+  "voce": "Caduta dell'Impero romano d'Occidente",
+  "url": "https://it.wikipedia.org/wiki/Caduta_dell%27Impero_romano_d%27Occidente"
+ },
+ {
+  "numero": 42,
+  "epoca": "Medioevo",
+  "titolo": "Egira: Maometto lascia La Mecca per Medina",
+  "anno": "622",
+  "esito": "FOUND",
+  "voce": "ʿAlī ibn ʾAbī Ṭālib",
+  "url": "https://it.wikipedia.org/wiki/%CA%BFAl%C4%AB_ibn_%CA%BEAb%C4%AB_%E1%B9%AC%C4%81lib"
+ },
+ {
+  "numero": 43,
+  "epoca": "Medioevo",
+  "titolo": "Morte di Maometto",
+  "anno": "632",
+  "esito": "FOUND",
+  "voce": "Maometto",
+  "url": "https://it.wikipedia.org/wiki/Maometto"
+ },
+ {
+  "numero": 44,
+  "epoca": "Medioevo",
+  "titolo": "Le forze arabo-berbere iniziano la conquista della Spagna visigota",
+  "anno": "711",
+  "esito": "FOUND_FULL",
+  "voce": "Reconquista",
+  "url": "https://it.wikipedia.org/wiki/Reconquista"
+ },
+ {
+  "numero": 45,
+  "epoca": "Medioevo",
+  "titolo": "Battaglia di Poitiers: Carlo Martello ferma l'avanzata araba",
+  "anno": "732",
+  "esito": "FOUND_FULL",
+  "voce": "Storia dell'Islam",
+  "url": "https://it.wikipedia.org/wiki/Storia_dell%27Islam"
+ },
+ {
+  "numero": 46,
+  "epoca": "Medioevo",
+  "titolo": "I Vichinghi attaccano il monastero di Lindisfarne",
+  "anno": "793",
+  "esito": "FOUND_FULL",
+  "voce": "Pirateria",
+  "url": "https://it.wikipedia.org/wiki/Pirateria"
+ },
+ {
+  "numero": 47,
+  "epoca": "Medioevo",
+  "titolo": "Carlo Magno viene incoronato imperatore a Roma",
+  "anno": "800",
+  "esito": "FOUND",
+  "voce": "Carlo Magno",
+  "url": "https://it.wikipedia.org/wiki/Carlo_Magno"
+ },
+ {
+  "numero": 48,
+  "epoca": "Medioevo",
+  "titolo": "Gli Arabi conquistano Palermo",
+  "anno": "831",
+  "esito": "FOUND",
+  "voce": "831",
+  "url": "https://it.wikipedia.org/wiki/831"
+ },
+ {
+  "numero": 49,
+  "epoca": "Medioevo",
+  "titolo": "Trattato di Verdun: l'impero carolingio viene diviso",
+  "anno": "843",
+  "esito": "FOUND",
+  "voce": "Regno dei Franchi Orientali",
+  "url": "https://it.wikipedia.org/wiki/Regno_dei_Franchi_Orientali"
+ },
+ {
+  "numero": 50,
+  "epoca": "Medioevo",
+  "titolo": "Ottone I viene incoronato imperatore",
+  "anno": "962",
+  "esito": "YEAR_MISSING",
+  "voce": "Ottone II di Sassonia",
+  "url": "https://it.wikipedia.org/wiki/Ottone_II_di_Sassonia"
+ },
+ {
+  "numero": 51,
+  "epoca": "Medioevo",
+  "titolo": "Scisma d'Oriente tra Chiesa di Roma e di Costantinopoli",
+  "anno": "1054",
+  "esito": "FOUND",
+  "voce": "Chiesa ortodossa",
+  "url": "https://it.wikipedia.org/wiki/Chiesa_ortodossa"
+ },
+ {
+  "numero": 52,
+  "epoca": "Medioevo",
+  "titolo": "Battaglia di Hastings",
+  "anno": "1066",
+  "esito": "FOUND",
+  "voce": "Battaglia di Hastings",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Hastings"
+ },
+ {
+  "numero": 53,
+  "epoca": "Medioevo",
+  "titolo": "Battaglia di Manzikert: i Turchi selgiuchidi sconfiggono i Bizantini",
+  "anno": "1071",
+  "esito": "YEAR_MISSING",
+  "voce": "Peceneghi",
+  "url": "https://it.wikipedia.org/wiki/Peceneghi"
+ },
+ {
+  "numero": 54,
+  "epoca": "Medioevo",
+  "titolo": "I Normanni conquistano Palermo",
+  "anno": "1072",
+  "esito": "FOUND_FULL",
+  "voce": "Cattedrale di Palermo",
+  "url": "https://it.wikipedia.org/wiki/Cattedrale_di_Palermo"
+ },
+ {
+  "numero": 55,
+  "epoca": "Medioevo",
+  "titolo": "Umiliazione di Canossa di Enrico IV davanti a Gregorio VII",
+  "anno": "1077",
+  "esito": "FOUND",
+  "voce": "Umiliazione di Canossa",
+  "url": "https://it.wikipedia.org/wiki/Umiliazione_di_Canossa"
+ },
+ {
+  "numero": 56,
+  "epoca": "Medioevo",
+  "titolo": "Fondazione dell'Università di Bologna (data tradizionale)",
+  "anno": "1088",
+  "esito": "FOUND",
+  "voce": "Università più antiche in attività",
+  "url": "https://it.wikipedia.org/wiki/Universit%C3%A0_pi%C3%B9_antiche_in_attivit%C3%A0"
+ },
+ {
+  "numero": 57,
+  "epoca": "Medioevo",
+  "titolo": "Papa Urbano II bandisce la prima crociata a Clermont",
+  "anno": "1095",
+  "esito": "YEAR_MISSING",
+  "voce": "Concilio di Melfi III",
+  "url": "https://it.wikipedia.org/wiki/Concilio_di_Melfi_III"
+ },
+ {
+  "numero": 58,
+  "epoca": "Medioevo",
+  "titolo": "I crociati conquistano Gerusalemme",
+  "anno": "1099",
+  "esito": "FOUND",
+  "voce": "Prima crociata",
+  "url": "https://it.wikipedia.org/wiki/Prima_crociata"
+ },
+ {
+  "numero": 59,
+  "epoca": "Medioevo",
+  "titolo": "Ruggero II viene incoronato re di Sicilia",
+  "anno": "1130",
+  "esito": "FOUND",
+  "voce": "Ruggero II di Sicilia",
+  "url": "https://it.wikipedia.org/wiki/Ruggero_II_di_Sicilia"
+ },
+ {
+  "numero": 60,
+  "epoca": "Medioevo",
+  "titolo": "Battaglia di Legnano",
+  "anno": "1176",
+  "esito": "FOUND",
+  "voce": "Battaglia di Legnano",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Legnano"
+ },
+ {
+  "numero": 61,
+  "epoca": "Medioevo",
+  "titolo": "Saladino riconquista Gerusalemme",
+  "anno": "1187",
+  "esito": "FOUND",
+  "voce": "Battaglia di Hattin",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Hattin"
+ },
+ {
+  "numero": 70,
+  "epoca": "Medioevo",
+  "titolo": "Marco Polo ritorna a Venezia dal suo viaggio in Oriente",
+  "anno": "1295",
+  "esito": "FOUND",
+  "voce": "Il Milione",
+  "url": "https://it.wikipedia.org/wiki/Il_Milione"
+ },
+ {
+  "numero": 71,
+  "epoca": "Medioevo",
+  "titolo": "Papa Bonifacio VIII indice il primo Giubileo",
+  "anno": "1300",
+  "esito": "FOUND",
+  "voce": "Papa Bonifacio VIII",
+  "url": "https://it.wikipedia.org/wiki/Papa_Bonifacio_VIII"
+ },
+ {
+  "numero": 72,
+  "epoca": "Medioevo",
+  "titolo": "La sede papale si trasferisce ad Avignone",
+  "anno": "1309",
+  "esito": "FOUND",
+  "voce": "Cattività avignonese",
+  "url": "https://it.wikipedia.org/wiki/Cattivit%C3%A0_avignonese"
+ },
+ {
+  "numero": 73,
+  "epoca": "Medioevo",
+  "titolo": "Battaglia di Bannockburn tra Scozzesi e Inglesi",
+  "anno": "1314",
+  "esito": "FOUND",
+  "voce": "Battaglia di Bannockburn",
+  "url": "https://it.wikipedia.org/wiki/Battaglia_di_Bannockburn"
+ },
+ {
+  "numero": 74,
+  "epoca": "Medioevo",
+  "titolo": "Morte di Dante Alighieri a Ravenna",
+  "anno": "1321",
+  "esito": "FOUND",
+  "voce": "Dante Alighieri",
+  "url": "https://it.wikipedia.org/wiki/Dante_Alighieri"
+ },
+ {
+  "numero": 75,
+  "epoca": "Medioevo",
+  "titolo": "Inizia la guerra dei Cent'anni",
+  "anno": "1337",
+  "esito": "FOUND",
+  "voce": "Guerra dei cent'anni",
+  "url": "https://it.wikipedia.org/wiki/Guerra_dei_cent%27anni"
+ }
+]

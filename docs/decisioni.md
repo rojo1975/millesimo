@@ -1,0 +1,145 @@
+# Millesimo – Registro delle decisioni
+
+Ogni scelta importante sul gioco, con il motivo e le alternative scartate. Il file si aggiorna a ogni modifica importante: le decisioni nuove vanno in fondo, quelle superate restano con la nota «superata da».
+
+Ultimo aggiornamento: 16 dicembre 2026
+
+---
+
+## D1 · Meccanica: la Finestra al posto del quiz con quattro date
+
+**Decisione.** Sul tavolo ci sono sempre tre carte con l'anno scoperto, che creano quattro spazi A–D. Si legge un fatto e tutti scelgono in quale spazio cade.
+
+**Perché.**
+- Nel quiz con quattro date vicine (distanza mediana 7–11 anni) vinceva quasi sempre chi conosceva la storia e gli altri tiravano a caso.
+- I giochi di maggior successo del genere chiedono un ordine, non un numero (Timeline, Hitster), e fanno giocare tutti a ogni domanda (Wits & Wagers, Smart10). La Finestra unisce le due cose.
+- Le opzioni non sono stampate sulla carta: le crea il tavolo e cambiano a ogni turno.
+
+**Alternative scartate.**
+- Quiz A–D attuale: troppo «o lo sai o no».
+- «Prima o dopo» rispetto all'ultima carta: nella simulazione il 59% dei turni è banale (distanza oltre 300 anni).
+- Scrivere l'anno su una lavagnetta, come in Wits & Wagers: servono pennarelli e il gioco rallenta.
+
+**Dati.** Simulazione su 4.000 partite con i 900 anni reali del mazzo: con la Finestra la distanza mediana è di 122 anni, il 30% dei turni è facile, il 18% teso (entro 25 anni), e ogni lettera è giusta nel 25% dei casi. Script: `strumenti/simulazione_finestra.py`.
+
+## D2 · Un solo mazzo, carte a due facce
+
+**Decisione.** Le carte della finestra sono le stesse del mazzo. Davanti c'è il fatto senza date; dietro il titolo breve, l'anno e la curiosità.
+
+**Perché.** Così servono meno componenti e non c'è un mazzo separato di «anni». Il titolo sul retro è indispensabile: sul tavolo si deve capire a quale evento corrisponde ogni anno, altrimenti non si può ragionare su «prima o dopo».
+
+## D3 · Il turno in quattro passi
+
+**Decisione.** Leggi, scegli (10 secondi, tessere coperte, rivelazione insieme), gira, sposta.
+
+**Perché.** Il turno dura 30–45 secondi, nessuno aspetta e la rivelazione simultanea crea un momento di tensione a ogni carta. Il Lettore gioca anche lui, perché l'anno è sul retro.
+
+## D4 · Punteggio e fine partita
+
+**Decisione.** Chi indovina prende 1 moneta; se è l'unico, ne prende 2. Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori). Se ci arrivano in più nello stesso turno vince chi ne ha di più; se c'è ancora parità si gioca un altro turno.
+
+**Perché.**
+- Il bonus «unico» premia chi sa quando gli altri sbagliano e rende interessanti i turni difficili.
+- Una corsa a 7 monete chiude la partita in 12–15 turni, circa 15 minuti.
+- Le monete richiamano il nome: il millesimo è l'anno coniato su una moneta.
+
+**Alternativa scartata.** I punti 3/1 del vecchio gioco (esatta / più vicina): con la Finestra la risposta è giusta o sbagliata e non esiste una «più vicina».
+
+## D5 · Il Lettore toglie una carta a scelta
+
+**Decisione.** Dopo l'inserimento le carte sono quattro: il Lettore ne toglie una a sua scelta.
+
+**Perché.** È l'unica decisione tattica del gioco: stringere la finestra rende il turno successivo difficile, allargarla lo rende facile. Il ruolo di Lettore gira, quindi la scelta tocca a tutti a turno.
+
+**Rischio e regola di riserva.** Nella simulazione, stringere sempre la finestra rende paradossalmente il gioco più facile, perché i fatti finiscono quasi sempre in A o D (81% dei casi). Se nei playtest i Lettori lo fanno sempre, si passa alla regola «esce la carta che è nella finestra da più tempo», che nella simulazione dà gli stessi risultati della scelta casuale.
+
+## D6 · Anno uguale a una carta della finestra
+
+**Decisione.** Valgono entrambi gli spazi accanto a quella carta.
+
+**Perché.** È la regola più semplice da ricordare e non penalizza nessuno.
+
+## D7 · Cosa è stato tolto dalla scatola
+
+**Decisione.** Tolti carte azione, modalità cooperativa, collezione, solitario, secondo mazzo e i 100 gettoni separati. Resta un solo modulo facoltativo, la Puntata: prima della rivelazione si posano 1 o 2 monete sulla tessera, raddoppiate se si indovina e perse se si sbaglia.
+
+**Perché.** L'obiettivo è un gioco semplice, veloce e accattivante: regole su una pagina, scatola piccola, prezzo da regalo (15–20 €). La Puntata aggiunge rischio senza nuovi componenti. Solitario e cooperativa si potranno ripensare per la Finestra e pubblicare come regole gratuite.
+
+## D8 · Mazzo del prototipo
+
+**Decisione.** 120 carte, 20 per epoca, prima i livelli 1–2, senza temi delicati.
+
+**Perché.** I playtest devono coinvolgere anche famiglie e persone non appassionate; 20 carte per epoca bastano per partite variate.
+
+## D9 · Età in scatola: 10+ (provvisoria)
+
+**Decisione.** Sul regolamento c'è «da 10 anni».
+
+**Perché.** I materiali originali erano incoerenti (8+ in un documento, 12+ in un altro). Ragionare su «prima o dopo» è più facile che ricordare un anno, quindi 10+ è realistico. Da confermare nei playtest.
+
+## D10 · Grafica
+
+**Decisione.**
+- Fronte «etichetta»: fondo avorio, cornice sottile, il fatto in Cardo e il simbolo dell'epoca in trasparenza.
+- Retro «moneta»: anno al centro di una moneta coniata nel colore dell'epoca, titolo breve sopra, curiosità sotto.
+- Illustrazioni: sei incisioni, una per epoca, invece di 300 disegni.
+- Tessere A–D di sei colori, ognuna con un simbolo; monete con un anno coniato.
+- Palette e font dell'identità originale invariati.
+
+**Perché.** Sul tavolo le carte stanno quasi sempre sul lato dell'anno, quindi il retro è la faccia che si vede di più. Il nome suggerisce i due temi: l'anno su una moneta e sull'etichetta di un vino. Sei incisioni danno unità alla serie a un costo sostenibile.
+
+## D11 · Esempio del regolamento
+
+**Decisione.** Finestra 1492 – 1861 – 1969; fatto: Prima guerra mondiale (1914); un solo giocatore indovina e prende 2 monete; il Lettore toglie il 1492.
+
+**Perché.** Il primo esempio (Termopili, date avanti Cristo) era difficile da seguire. Quello nuovo usa anni che tutti conoscono e mostra in poche righe sia il bonus da 2 monete sia la scelta del Lettore.
+
+## D12 · Nome e sottotitolo: Millesimo – Ogni anno al suo posto
+
+**Decisione.** Il nome resta «Millesimo». Il sottotitolo è «Ogni anno al suo posto», proposto da Giovanni. «La Finestra» resta il nome della fila di carte nel regolamento, non è più il sottotitolo.
+
+**Perché.**
+- «Millesimo» è corto, italiano, ricercato e già disegnato; con le monete è diventato il tema stesso del gioco. Nella ricerca non sono emersi giochi pubblicati con lo stesso nome.
+- Il sottotitolo dice cosa si fa e richiama il modo di dire «ogni cosa al suo posto».
+- Il sottotitolo non nomina la storia di proposito: così vale anche per espansioni su altri temi (vedi D13).
+
+**Alternative scartate.**
+- «La Finestra» come sottotitolo: fa pensare a una casa, non dice cosa fa il gioco.
+- «Prima, dopo o in mezzo?»: troppo vicino a «Prima o Dopo» di Treccani.
+- «Interregno» come nome: esistono già più giochi di carte chiamati Interregnum, uno del 2026.
+- «Spartiacque» e «Nel mezzo»: validi ma meno immediati, o troppo generici per un marchio.
+
+## D13 · Linea di prodotto
+
+**Decisione.** La scatola base è «Millesimo · Storia». Le espansioni cambiano tema (Cinema, Musica, Invenzioni, Sport, Italia, Sicilia…) con lo stesso nome, sottotitolo e regole, in mazzi da circa 110 carte mescolabili con la base.
+
+**Perché.** Il meccanismo funziona con qualsiasi cosa abbia una data e gli anni sono confrontabili tra temi diversi. È il modello che fa vivere Timeline, Anno Domini e Smart10. Le espansioni dovranno avere molti anni che «si incastrano» con quelli della base, così mescolare due scatole produce turni tesi.
+
+## D14 · Generatore delle carte
+
+**Decisione.**
+- La modalità «finestra» è quella predefinita di `genera_carte.py`.
+- Nuovo campo facoltativo `breve` nel JSON, per i titoli lunghi sul retro.
+- Nella vecchia modalità A–D la risposta giusta viene spostata in una posizione casuale, mantenendo la distanza delle date sbagliate (si disattiva con `--senza-ribilancia`).
+- Nuovi script: `mazzo_prototipo.py` (scelta del mazzo) e `materiali_finestra.py` (plancia, tessere, monete, regolamento).
+
+**Perché.** Nel file 601–900 la risposta giusta era «B» in 293 carte su 300 e il generatore non rimescolava: «rispondi sempre B» diventava una strategia vincente. Dopo la correzione la distribuzione è 59/81/94/66.
+
+## D15 · Organizzazione del lavoro
+
+**Decisione.**
+- Repository GitHub `rojo1975/millesimo`, privato finché il gioco non è pubblicato o proposto a un editore; collegamento diretto a GitHub invece di scaricare archivi.
+- Niente file zip: i file aggiornati si inviano singolarmente.
+- Questo registro si aggiorna a ogni modifica importante.
+
+**Perché.** Il repository contiene idea, regole e contenuti del gioco. Un registro unico evita di dover ricostruire più avanti il motivo di ogni scelta.
+
+---
+
+## Questioni aperte
+
+- [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
+- [ ] Confermare l'età in scatola (D9).
+- [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
+- [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
+- [ ] Carte campione definitive e commissione delle sei incisioni.

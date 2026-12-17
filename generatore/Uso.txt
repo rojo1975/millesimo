@@ -1,0 +1,26 @@
+MILLESIMO · LA FINESTRA · come generare il prototipo
+====================================================
+
+0) Una sola volta
+   pip install reportlab
+
+1) Scegli il mazzo (120 carte: 20 per epoca, prima i livelli 1-2, senza temi delicati)
+   python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o prototipo_finestra.json
+   opzioni: --per-epoca 30   (più carte)   --seed 5   (un'altra estrazione)
+
+2) Stampa le carte (fronte = fatto, retro = anno coniato)
+   python genera_carte.py prototipo_finestra.json -o carte_finestra.pdf
+   Stampa fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m².
+   Il retro mostra il titolo del fatto: se è troppo lungo aggiungi nel JSON il campo
+   "breve", es. "breve": "Nasce Roma".
+
+3) Plancia, tessere, monete e regolamento
+   python materiali_finestra.py prototipo_finestra.json -o materiali
+   - plancia_A3.pdf       (oppure plancia_2xA4.pdf da incollare)
+   - tessere_monete.pdf   pagine 1-2 fronte/retro, pagina 3 solo fronte
+   - regolamento.pdf
+
+Il vecchio gioco con le date A-D funziona ancora:
+   python genera_carte.py millesimo_bilanciato_1_300.json -m classico
+   Ora la risposta giusta viene spostata in una posizione casuale (A, B, C o D)
+   mantenendo la difficoltà. Per lasciare le date come sono nel JSON: --senza-ribilancia
