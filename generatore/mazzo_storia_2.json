@@ -1,0 +1,3304 @@
+{
+  "carte": [
+    {
+      "numero": 221,
+      "epoca": "Antichità",
+      "titolo": "Inizio dell'antica civiltà egizia con l'unificazione dell'Alto e Basso Egitto (datazione tradizionale)",
+      "opzioni": [
+        "3450 a.C.",
+        "3100 a.C.",
+        "2890 a.C.",
+        "2680 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "la tradizione associa l'unificazione al sovrano Narmer, celebrato sulla celebre tavoletta omonima.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 222,
+      "epoca": "Antichità",
+      "titolo": "Costruzione della Grande Piramide di Cheope a Giza",
+      "opzioni": [
+        "2780 a.C.",
+        "2560 a.C.",
+        "2340 a.C.",
+        "2120 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "per oltre 3.800 anni la Grande Piramide è stata la struttura artificiale più alta del mondo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 223,
+      "epoca": "Antichità",
+      "titolo": "Regno del faraone Tutankhamon in Egitto",
+      "opzioni": [
+        "1510 a.C.",
+        "1410 a.C.",
+        "1332 a.C.",
+        "1250 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "la sua tomba nella Valle dei Re fu scoperta quasi intatta nel 1922 da Howard Carter.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 224,
+      "epoca": "Antichità",
+      "titolo": "Fondazione di Cartagine da parte dei Fenici di Tiro (datazione tradizionale)",
+      "opzioni": [
+        "910 a.C.",
+        "814 a.C.",
+        "740 a.C.",
+        "660 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "secondo la leggenda romana la città fu fondata dalla regina Didone.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 225,
+      "epoca": "Antichità",
+      "titolo": "Fondazione di Siracusa da parte di coloni greci guidati da Archia",
+      "opzioni": [
+        "812 a.C.",
+        "733 a.C.",
+        "685 a.C.",
+        "610 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "Siracusa divenne presto una delle poleis greche più ricche e potenti del Mediterraneo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 226,
+      "epoca": "Antichità",
+      "titolo": "Caduta di Ninive: Babilonesi e Medi distruggono la capitale dell'impero assiro",
+      "opzioni": [
+        "612 a.C.",
+        "589 a.C.",
+        "573 a.C.",
+        "539 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "con la caduta di Ninive l'impero assiro crollò in pochi anni: i suoi territori furono spartiti tra Babilonesi e Medi.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 227,
+      "epoca": "Antichità",
+      "titolo": "Tradizionale fondazione di Marsiglia (Massalia) da parte di coloni greci di Focea",
+      "opzioni": [
+        "653 a.C.",
+        "600 a.C.",
+        "561 a.C.",
+        "546 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "i Focesi erano navigatori celebri: da Massalia i Greci esplorarono la Gallia e le coste atlantiche.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 228,
+      "epoca": "Antichità",
+      "titolo": "Nabucodonosor II conquista Gerusalemme e distrugge il Primo Tempio",
+      "opzioni": [
+        "586 a.C.",
+        "571 a.C.",
+        "539 a.C.",
+        "532 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "molti abitanti di Giuda furono deportati a Babilonia, dando inizio al cosiddetto esilio babilonese.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 229,
+      "epoca": "Antichità",
+      "titolo": "Cacciata dell'ultimo re e nascita della Repubblica romana (data tradizionale)",
+      "opzioni": [
+        "569 a.C.",
+        "535 a.C.",
+        "526 a.C.",
+        "509 a.C."
+      ],
+      "corretta": "D",
+      "curiosita": "da allora Roma fu guidata da due consoli eletti ogni anno, perché nessuno tenesse il potere da solo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 230,
+      "epoca": "Antichità",
+      "titolo": "Redazione delle Leggi delle XII Tavole a Roma (data tradizionale)",
+      "opzioni": [
+        "516 a.C.",
+        "487 a.C.",
+        "451 a.C.",
+        "399 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "le XII Tavole furono le prime leggi scritte di Roma, esposte nel Foro perché tutti potessero leggerle.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 231,
+      "epoca": "Antichità",
+      "titolo": "Parte da Atene la disastrosa spedizione in Sicilia",
+      "opzioni": [
+        "415 a.C.",
+        "413 a.C.",
+        "411 a.C.",
+        "405 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "l'armata ateniese fu annientata a Siracusa: fu il colpo decisivo alla potenza di Atene nella guerra del Peloponneso.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 232,
+      "epoca": "Antichità",
+      "titolo": "Atene si arrende a Sparta: fine della guerra del Peloponneso",
+      "opzioni": [
+        "450 a.C.",
+        "418 a.C.",
+        "404 a.C.",
+        "348 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "Sparta impose ad Atene l'abbattimento delle Lunghe Mura e il regime oligarchico dei Trenta Tiranni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 233,
+      "epoca": "Antichità",
+      "titolo": "I Galli saccheggiano Roma (data tradizionale)",
+      "opzioni": [
+        "448 a.C.",
+        "390 a.C.",
+        "373 a.C.",
+        "355 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "secondo la leggenda le oche del Campidoglio svegliarono i Romani e salvarono la rocca dall'assalto notturno dei Galli.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 234,
+      "epoca": "Antichità",
+      "titolo": "Aristotele fonda il Liceo ad Atene",
+      "opzioni": [
+        "384 a.C.",
+        "335 a.C.",
+        "305 a.C.",
+        "272 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "i suoi allievi erano detti «peripatetici» perché usavano discutere passeggiando sotto i portici.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 235,
+      "epoca": "Antichità",
+      "titolo": "Pubblicazione degli Elementi di Euclide",
+      "opzioni": [
+        "360 a.C.",
+        "300 a.C.",
+        "230 a.C.",
+        "160 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "gli «Elementi» sono rimasti per oltre due millenni il testo fondamentale per lo studio della geometria.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 236,
+      "epoca": "Antichità",
+      "titolo": "Abolizione del nexum a Roma con la legge Petelia Papiria",
+      "opzioni": [
+        "368 a.C.",
+        "326 a.C.",
+        "287 a.C.",
+        "241 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "la legge vietò di ridurre in schiavitù per debiti i cittadini romani liberi.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 237,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Eraclea: prima vittoria di Pirro contro i Romani",
+      "opzioni": [
+        "295 a.C.",
+        "280 a.C.",
+        "246 a.C.",
+        "229 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "da queste vittorie costose deriva l'espressione «vittoria di Pirro», per indicare un successo pagato a caro prezzo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 238,
+      "epoca": "Antichità",
+      "titolo": "Battaglia del Lago Trasimeno",
+      "opzioni": [
+        "217 a.C.",
+        "193 a.C.",
+        "184 a.C.",
+        "172 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "Annibale tese un'imboscata alle legioni romane lungo le rive nebbiose del lago Trasimeno.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 239,
+      "epoca": "Antichità",
+      "titolo": "I Romani conquistano Siracusa; muore Archimede",
+      "opzioni": [
+        "258 a.C.",
+        "212 a.C.",
+        "193 a.C.",
+        "174 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "secondo il racconto antico Archimede fu ucciso da un soldato romano mentre era assorto nei suoi calcoli geometrici.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 240,
+      "epoca": "Antichità",
+      "titolo": "Battaglia del Metauro: i Romani sconfiggono Asdrubale, fratello di Annibale",
+      "opzioni": [
+        "216 a.C.",
+        "207 a.C.",
+        "202 a.C.",
+        "197 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "Asdrubale portava in Italia i rinforzi per Annibale: la sua sconfitta chiuse ogni speranza dei Cartaginesi di vincere la guerra.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 241,
+      "epoca": "Antichità",
+      "titolo": "Gaio Mario sconfigge i Teutoni ad Aquae Sextiae",
+      "opzioni": [
+        "133 a.C.",
+        "126 a.C.",
+        "102 a.C.",
+        "70 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "Gaio Mario riformò l'esercito romano aprendolo anche ai nullatenenti, che ricevevano paga ed equipaggiamento dallo Stato.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 242,
+      "epoca": "Antichità",
+      "titolo": "Battaglia di Vercellae: Mario distrugge i Cimbri",
+      "opzioni": [
+        "113 a.C.",
+        "105 a.C.",
+        "101 a.C.",
+        "90 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "insieme alla vittoria di Aquae Sextiae dell'anno prima, chiuse definitivamente la minaccia di Cimbri e Teutoni sull'Italia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 243,
+      "epoca": "Antichità",
+      "titolo": "Congiura di Catilina scoperta e repressa a Roma",
+      "opzioni": [
+        "66 a.C.",
+        "65 a.C.",
+        "63 a.C.",
+        "60 a.C."
+      ],
+      "corretta": "C",
+      "curiosita": "Cicerone la sventò con le sue Catilinarie: i cospiratori furono giustiziati senza processo e quel gesto gli costò poi l'esilio.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 244,
+      "epoca": "Antichità",
+      "titolo": "Nasce il primo triumvirato tra Cesare, Pompeo e Crasso",
+      "opzioni": [
+        "99 a.C.",
+        "60 a.C.",
+        "49 a.C.",
+        "28 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "il primo triumvirato non era una magistratura ufficiale, ma un accordo privato tra i tre uomini più potenti di Roma.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 245,
+      "epoca": "Antichità",
+      "titolo": "Incendio della Biblioteca di Alessandria durante la guerra di Cesare in Egitto",
+      "opzioni": [
+        "55 a.C.",
+        "48 a.C.",
+        "44 a.C.",
+        "30 a.C."
+      ],
+      "corretta": "B",
+      "curiosita": "le cause e l'entità della distruzione sono ancora discusse: la biblioteca fu danneggiata più volte nel corso dei secoli.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 246,
+      "epoca": "Antichità",
+      "titolo": "Ottaviano riceve il titolo di Augusto",
+      "opzioni": [
+        "27 a.C.",
+        "22 a.C.",
+        "13 a.C.",
+        "2 a.C."
+      ],
+      "corretta": "A",
+      "curiosita": "il mese di agosto prende il nome da Augusto.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 247,
+      "epoca": "Antichità",
+      "titolo": "Battaglia della foresta di Teutoburgo",
+      "opzioni": [
+        "9",
+        "30",
+        "68",
+        "88"
+      ],
+      "corretta": "A",
+      "curiosita": "dopo Teutoburgo Roma rinunciò a conquistare la Germania oltre il fiume Reno.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 248,
+      "epoca": "Antichità",
+      "titolo": "Morte del filosofo Seneca, costretto al suicidio da Nerone",
+      "opzioni": [
+        "65",
+        "68",
+        "79",
+        "81"
+      ],
+      "corretta": "A",
+      "curiosita": "accusato di aver partecipato alla congiura Pisoniana, morì aprendosi le vene secondo il modello di Socrate, come narra Tacito.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 249,
+      "epoca": "Antichità",
+      "titolo": "Morte di Nerone: finisce la dinastia giulio-claudia",
+      "opzioni": [
+        "68",
+        "91",
+        "125",
+        "138"
+      ],
+      "corretta": "A",
+      "curiosita": "dopo la morte di Nerone seguì il 69 d.C., noto come «l'anno dei quattro imperatori».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 250,
+      "epoca": "Antichità",
+      "titolo": "Traiano conquista la Dacia",
+      "opzioni": [
+        "48",
+        "106",
+        "145",
+        "159"
+      ],
+      "corretta": "B",
+      "curiosita": "sotto Traiano l'Impero romano raggiunse la sua massima estensione territoriale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 251,
+      "epoca": "Antichità",
+      "titolo": "Inaugurazione del Pantheon di Adriano a Roma (ricostruzione)",
+      "opzioni": [
+        "92",
+        "125",
+        "158",
+        "184"
+      ],
+      "corretta": "B",
+      "curiosita": "la cupola in calcestruzzo non armato del Pantheon resta la più grande del mondo nel suo genere.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 252,
+      "epoca": "Antichità",
+      "titolo": "Morte dell'imperatore filosofo Marco Aurelio",
+      "opzioni": [
+        "180",
+        "213",
+        "228",
+        "246"
+      ],
+      "corretta": "A",
+      "curiosita": "durante le campagne militari sul Danubio Marco Aurelio scrisse i «Colloqui con se stesso», capolavoro dello stoicismo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 253,
+      "epoca": "Antichità",
+      "titolo": "Assassinio dell'imperatore Commodo",
+      "opzioni": [
+        "180",
+        "184",
+        "192",
+        "193"
+      ],
+      "corretta": "C",
+      "curiosita": "strangolato durante una congiura di palazzo, Commodo si era fatto celebrare come gladiatore ed «Ercole romano»; dopo di lui nel 193 si susseguirono cinque imperatori.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 254,
+      "epoca": "Antichità",
+      "titolo": "Diocleziano diventa imperatore romano",
+      "opzioni": [
+        "241",
+        "250",
+        "284",
+        "324"
+      ],
+      "corretta": "C",
+      "curiosita": "Diocleziano riorganizzò l'Impero introducendo la tetrarchia, il governo diviso tra due Augusti e due Cesari.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 255,
+      "epoca": "Antichità",
+      "titolo": "Inaugurazione di Costantinopoli",
+      "opzioni": [
+        "330",
+        "354",
+        "387",
+        "415"
+      ],
+      "corretta": "A",
+      "curiosita": "Costantinopoli oggi si chiama Istanbul e un tempo si chiamava Bisanzio.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 256,
+      "epoca": "Antichità",
+      "titolo": "Alla morte di Teodosio l'Impero viene diviso tra Oriente e Occidente",
+      "opzioni": [
+        "289",
+        "386",
+        "395",
+        "481"
+      ],
+      "corretta": "C",
+      "curiosita": "Teodosio, morendo, lasciò l'Impero ai due figli: Arcadio in Oriente e Onorio in Occidente.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 257,
+      "epoca": "Antichità",
+      "titolo": "Morte di sant'Agostino durante l'assedio vandalico di Ippona",
+      "opzioni": [
+        "410",
+        "419",
+        "430",
+        "439"
+      ],
+      "corretta": "C",
+      "curiosita": "morì mentre i Vandali assediavano la città: la sua opera «La città di Dio» era nata come risposta al sacco di Roma del 410.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 258,
+      "epoca": "Antichità",
+      "titolo": "Battaglia dei Campi Catalaunici contro Attila",
+      "opzioni": [
+        "377",
+        "399",
+        "451",
+        "549"
+      ],
+      "corretta": "C",
+      "curiosita": "a fermare Attila ai Campi Catalaunici fu una coalizione guidata dal generale romano Ezio.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 259,
+      "epoca": "Antichità",
+      "titolo": "Attila invade l'Italia e distrugge Aquileia",
+      "opzioni": [
+        "397",
+        "418",
+        "426",
+        "452"
+      ],
+      "corretta": "D",
+      "curiosita": "secondo la tradizione gli abitanti in fuga dalle invasioni diedero impulso ai primi insediamenti nella laguna di Venezia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 260,
+      "epoca": "Antichità",
+      "titolo": "I Vandali di Genserico saccheggiano Roma",
+      "opzioni": [
+        "392",
+        "399",
+        "429",
+        "455"
+      ],
+      "corretta": "D",
+      "curiosita": "dal comportamento dei Vandali nel 455 è derivato, secoli dopo, il termine «vandalismo».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 261,
+      "epoca": "Medioevo",
+      "titolo": "Teodorico uccide Odoacre e fonda il regno ostrogoto in Italia",
+      "opzioni": [
+        "493",
+        "519",
+        "534",
+        "541"
+      ],
+      "corretta": "A",
+      "curiosita": "Teodorico scelse Ravenna come capitale del suo regno, arricchendola di celebri monumenti e mosaici.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 262,
+      "epoca": "Medioevo",
+      "titolo": "Pubblicazione definitiva del Corpus Iuris Civilis di Giustiniano",
+      "opzioni": [
+        "487",
+        "493",
+        "520",
+        "534"
+      ],
+      "corretta": "D",
+      "curiosita": "la raccolta giuridica voluta da Giustiniano è alla base del diritto civile di gran parte dell'Europa moderna.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 263,
+      "epoca": "Medioevo",
+      "titolo": "Inaugurazione della basilica di Santa Sofia a Costantinopoli",
+      "opzioni": [
+        "516",
+        "537",
+        "560",
+        "568"
+      ],
+      "corretta": "B",
+      "curiosita": "la grande cupola di Santa Sofia, alta oltre 55 metri, fu un capolavoro dell'ingegneria bizantina.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 264,
+      "epoca": "Medioevo",
+      "titolo": "L'imperatore Leone III Isaurico avvia l'iconoclastia a Bisanzio",
+      "opzioni": [
+        "697",
+        "708",
+        "718",
+        "726"
+      ],
+      "corretta": "D",
+      "curiosita": "la lotta contro il culto delle immagini sacre provocò gravi tensioni tra Costantinopoli e il papato di Roma.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 265,
+      "epoca": "Medioevo",
+      "titolo": "Pipino il Breve depone l'ultimo re merovingio e diventa re dei Franchi",
+      "opzioni": [
+        "698",
+        "712",
+        "742",
+        "751"
+      ],
+      "corretta": "D",
+      "curiosita": "con Pipino il Breve iniziò la dinastia carolingia, che prese il nome dal figlio Carlo Magno.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 266,
+      "epoca": "Medioevo",
+      "titolo": "Gli Arabi conquistano Palermo",
+      "opzioni": [
+        "822",
+        "831",
+        "910",
+        "919"
+      ],
+      "corretta": "B",
+      "curiosita": "sotto gli Arabi Palermo divenne una delle città più grandi e ricche del Mediterraneo.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 267,
+      "epoca": "Medioevo",
+      "titolo": "Gli Arabi conquistano Siracusa dopo un lungo assedio",
+      "opzioni": [
+        "861",
+        "878",
+        "889",
+        "896"
+      ],
+      "corretta": "B",
+      "curiosita": "con la caduta di Siracusa l'Emirato di Sicilia consolidò il controllo sull'isola, spostando il baricentro a Palermo.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 268,
+      "epoca": "Medioevo",
+      "titolo": "Fondazione dell'abbazia benedettina di Cluny",
+      "opzioni": [
+        "910",
+        "925",
+        "956",
+        "964"
+      ],
+      "corretta": "A",
+      "curiosita": "Cluny divenne il centro di una vasta rete di monasteri riformati che dipendevano direttamente dal papa.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 269,
+      "epoca": "Medioevo",
+      "titolo": "Ugo Capeto diventa re di Francia",
+      "opzioni": [
+        "943",
+        "958",
+        "973",
+        "987"
+      ],
+      "corretta": "D",
+      "curiosita": "con Ugo Capeto iniziò la dinastia capetingia, che regnò in Francia in linea diretta o collaterale fino al 1848.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 270,
+      "epoca": "Medioevo",
+      "titolo": "Guido d'Arezzo inventa la notazione musicale moderna (do, re, mi...)",
+      "opzioni": [
+        "1025",
+        "1034",
+        "1041",
+        "1069"
+      ],
+      "corretta": "A",
+      "curiosita": "i nomi delle note derivano dalle sillabe iniziali dei versi di un inno a San Giovanni Battista.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 271,
+      "epoca": "Medioevo",
+      "titolo": "I Normanni conquistano Palermo",
+      "opzioni": [
+        "986",
+        "1021",
+        "1068",
+        "1072"
+      ],
+      "corretta": "D",
+      "curiosita": "la conquista normanna di Palermo fu guidata da Roberto il Guiscardo e dal fratello Ruggero.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 272,
+      "epoca": "Medioevo",
+      "titolo": "Completato in Inghilterra il Domesday Book",
+      "opzioni": [
+        "1045",
+        "1052",
+        "1086",
+        "1119"
+      ],
+      "corretta": "C",
+      "curiosita": "il Domesday Book fu un grande censimento delle terre e dei beni del regno ordinato da Guglielmo il Conquistatore.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 273,
+      "epoca": "Medioevo",
+      "titolo": "Data convenzionale della fondazione dell'Università di Bologna",
+      "opzioni": [
+        "1020",
+        "1088",
+        "1155",
+        "1224"
+      ],
+      "corretta": "B",
+      "curiosita": "l'Alma Mater Studiorum è considerata la più antica università del mondo occidentale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 274,
+      "epoca": "Medioevo",
+      "titolo": "Inizia la seconda crociata",
+      "opzioni": [
+        "1113",
+        "1147",
+        "1169",
+        "1178"
+      ],
+      "corretta": "B",
+      "curiosita": "alla seconda crociata parteciparono per la prima volta due sovrani europei, Luigi VII di Francia e Corrado III di Germania.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 275,
+      "epoca": "Medioevo",
+      "titolo": "Pace di Costanza tra Federico Barbarossa e i Comuni italiani",
+      "opzioni": [
+        "1143",
+        "1175",
+        "1183",
+        "1207"
+      ],
+      "corretta": "C",
+      "curiosita": "con la Pace di Costanza l'imperatore riconobbe formalmente l'autonomia dei Comuni della Lega Lombarda.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 276,
+      "epoca": "Medioevo",
+      "titolo": "Fibonacci pubblica il Liber Abaci",
+      "opzioni": [
+        "1132",
+        "1146",
+        "1189",
+        "1202"
+      ],
+      "corretta": "D",
+      "curiosita": "il «Liber Abaci» diffuse in Europa le cifre indo-arabe e lo zero, sostituendo progressivamente i numeri romani nei calcoli.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 277,
+      "epoca": "Medioevo",
+      "titolo": "San Francesco d'Assisi riceve l'approvazione orale della sua regola da Innocenzo III",
+      "opzioni": [
+        "1182",
+        "1209",
+        "1223",
+        "1226"
+      ],
+      "corretta": "B",
+      "curiosita": "il movimento francescano portò un profondo rinnovamento spirituale legato alla povertà e alla predicazione.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 278,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Las Navas de Tolosa nella Reconquista spagnola",
+      "opzioni": [
+        "1212",
+        "1231",
+        "1237",
+        "1251"
+      ],
+      "corretta": "A",
+      "curiosita": "la vittoria cristiana a Las Navas de Tolosa segnò una svolta decisiva nel declino del dominio almohade in Spagna.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 279,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia della Kalka: i Mongoli sconfiggono per la prima volta i principi russi",
+      "opzioni": [
+        "1206",
+        "1209",
+        "1219",
+        "1223"
+      ],
+      "corretta": "D",
+      "curiosita": "i principi russi, divisi dalle loro rivalità, furono travolti dall'esercito mongolo guidato da Jebe e Subedei.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 280,
+      "epoca": "Medioevo",
+      "titolo": "Fondazione dell'Università di Napoli Federico II",
+      "opzioni": [
+        "1194",
+        "1224",
+        "1250",
+        "1266"
+      ],
+      "corretta": "B",
+      "curiosita": "fu la prima università statale e laica d'Europa, voluta dall'imperatore per formare funzionari e giuristi.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 281,
+      "epoca": "Medioevo",
+      "titolo": "Morte di Gengis Khan e divisione dell'Impero mongolo tra gli eredi",
+      "opzioni": [
+        "1206",
+        "1215",
+        "1227",
+        "1241"
+      ],
+      "corretta": "C",
+      "curiosita": "l'impero lasciato dai suoi discendenti divenne il più vasto impero contiguo della storia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 282,
+      "epoca": "Medioevo",
+      "titolo": "Inizio della costruzione della Alhambra di Granada sotto i Nasridi",
+      "opzioni": [
+        "1150",
+        "1238",
+        "1333",
+        "1408"
+      ],
+      "corretta": "B",
+      "curiosita": "il complesso palaziale è celebre per le sue corti, i giochi d'acqua e le decorazioni geometriche.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 283,
+      "epoca": "Medioevo",
+      "titolo": "I Mongoli conquistano e distruggono Baghdad",
+      "opzioni": [
+        "1214",
+        "1232",
+        "1258",
+        "1287"
+      ],
+      "corretta": "C",
+      "curiosita": "le cronache raccontano che il Tigri si tinse con l'inchiostro dei libri gettati nel fiume dai Mongoli.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 284,
+      "epoca": "Medioevo",
+      "titolo": "Simone de Montfort convoca il primo Parlamento inglese con i rappresentanti delle città",
+      "opzioni": [
+        "1265",
+        "1295",
+        "1305",
+        "1327"
+      ],
+      "corretta": "A",
+      "curiosita": "nel 1295 il «Parlamento modello» di Edoardo I consolidò la formula con due rappresentanti per ogni borgo.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 285,
+      "epoca": "Medioevo",
+      "titolo": "Morte di San Tommaso d'Aquino",
+      "opzioni": [
+        "1233",
+        "1242",
+        "1266",
+        "1274"
+      ],
+      "corretta": "D",
+      "curiosita": "Tommaso d'Aquino conciliò la filosofia di Aristotele con la teologia cristiana nella sua «Summa Theologiae».",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 286,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia navale della Meloria tra Genova e Pisa",
+      "opzioni": [
+        "1256",
+        "1276",
+        "1284",
+        "1311"
+      ],
+      "corretta": "C",
+      "curiosita": "la sconfitta della Meloria segnò l'inizio del declino marittimo della Repubblica di Pisa.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 287,
+      "epoca": "Medioevo",
+      "titolo": "Marco Polo ritorna a Venezia dal suo viaggio in Oriente",
+      "opzioni": [
+        "1247",
+        "1295",
+        "1351",
+        "1374"
+      ],
+      "corretta": "B",
+      "curiosita": "il «Milione» di Marco Polo fu dettato a Rustichello da Pisa mentre erano prigionieri a Genova.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 288,
+      "epoca": "Medioevo",
+      "titolo": "Marco Polo detta il Milione a Rustichello da Pisa",
+      "opzioni": [
+        "1271",
+        "1298",
+        "1310",
+        "1324"
+      ],
+      "corretta": "B",
+      "curiosita": "il racconto dei viaggi in Asia affascinò i lettori europei per secoli, pur mescolando dati reali e leggende.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 289,
+      "epoca": "Medioevo",
+      "titolo": "Giotto affresca la Cappella degli Scrovegni a Padova",
+      "opzioni": [
+        "1267",
+        "1305",
+        "1325",
+        "1337"
+      ],
+      "corretta": "B",
+      "curiosita": "il ciclo di affreschi di Giotto segnò una svolta decisiva nella pittura europea per spazio, espressività e naturalezza.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 290,
+      "epoca": "Medioevo",
+      "titolo": "Filippo IV il Bello fa arrestare i Cavalieri Templari in Francia",
+      "opzioni": [
+        "1248",
+        "1272",
+        "1307",
+        "1325"
+      ],
+      "corretta": "C",
+      "curiosita": "l'ordine dei Templari fu poi sciolto ufficialmente nel 1312 da papa Clemente V.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 291,
+      "epoca": "Medioevo",
+      "titolo": "La sede papale si trasferisce ad Avignone",
+      "opzioni": [
+        "1233",
+        "1249",
+        "1309",
+        "1397"
+      ],
+      "corretta": "C",
+      "curiosita": "il papato rimase ad Avignone per quasi settant'anni.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 292,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Morgarten: i cantoni svizzeri sconfiggono gli Asburgo",
+      "opzioni": [
+        "1315",
+        "1323",
+        "1352",
+        "1359"
+      ],
+      "corretta": "A",
+      "curiosita": "la vittoria di Morgarten consolidò la Confederazione elvetica nata nel 1291.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 293,
+      "epoca": "Medioevo",
+      "titolo": "Mansa Musa, sovrano dell'Impero del Mali, compie il pellegrinaggio alla Mecca",
+      "opzioni": [
+        "1253",
+        "1324",
+        "1352",
+        "1375"
+      ],
+      "corretta": "B",
+      "curiosita": "il suo passaggio al Cairo ebbe risonanza leggendaria per la grande quantità d'oro distribuita lungo il percorso.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 294,
+      "epoca": "Medioevo",
+      "titolo": "Petrarca viene incoronato poeta laureato sul Campidoglio a Roma",
+      "opzioni": [
+        "1321",
+        "1341",
+        "1355",
+        "1374"
+      ],
+      "corretta": "B",
+      "curiosita": "l'incoronazione poetica celebrò l'umanesimo e il rinnovato interesse per la cultura classica.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 295,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Crécy",
+      "opzioni": [
+        "1291",
+        "1340",
+        "1346",
+        "1420"
+      ],
+      "corretta": "C",
+      "curiosita": "a Crécy gli arcieri inglesi con l'arco lungo decimarono i cavalieri francesi.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 296,
+      "epoca": "Medioevo",
+      "titolo": "Scoppio della rivolta dei Giacquerie in Francia durante la guerra dei Cent'anni",
+      "opzioni": [
+        "1328",
+        "1358",
+        "1381",
+        "1413"
+      ],
+      "corretta": "B",
+      "curiosita": "fu una violenta insurrezione contadina scoppiata nel nord della Francia.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 297,
+      "epoca": "Medioevo",
+      "titolo": "Inizia lo Scisma d'Occidente",
+      "opzioni": [
+        "1331",
+        "1378",
+        "1394",
+        "1468"
+      ],
+      "corretta": "B",
+      "curiosita": "durante lo Scisma d'Occidente a un certo punto ci furono tre papi contemporaneamente.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 298,
+      "epoca": "Medioevo",
+      "titolo": "Rivolta dei contadini in Inghilterra guidata da Wat Tyler",
+      "opzioni": [
+        "1381",
+        "1403",
+        "1409",
+        "1422"
+      ],
+      "corretta": "A",
+      "curiosita": "la rivolta scoppiò contro una tassa personale imposta per finanziare la guerra con la Francia.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 299,
+      "epoca": "Medioevo",
+      "titolo": "Battaglia di Grunwald",
+      "opzioni": [
+        "1410",
+        "1440",
+        "1459",
+        "1468"
+      ],
+      "corretta": "A",
+      "curiosita": "a Grunwald vinsero Polonia e Lituania alleate contro i Cavalieri Teutonici.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 300,
+      "epoca": "Medioevo",
+      "titolo": "Cosimo de' Medici torna a Firenze e avvia la signoria medicea",
+      "opzioni": [
+        "1390",
+        "1401",
+        "1434",
+        "1486"
+      ],
+      "corretta": "C",
+      "curiosita": "pur mantenendo formalmente le istituzioni repubblicane, Cosimo controllò la politica fiorentina per trent'anni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 301,
+      "epoca": "Età moderna",
+      "titolo": "Pace di Lodi tra gli Stati italiani",
+      "opzioni": [
+        "1409",
+        "1416",
+        "1448",
+        "1454"
+      ],
+      "corretta": "D",
+      "curiosita": "la pace di Lodi garantì all'Italia circa quarant'anni di equilibrio, fino alla discesa di Carlo VIII nel 1494.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 302,
+      "epoca": "Età moderna",
+      "titolo": "Invenzione della stampa a caratteri mobili in Europa da parte di Gutenberg",
+      "opzioni": [
+        "1415",
+        "1455",
+        "1476",
+        "1492"
+      ],
+      "corretta": "B",
+      "curiosita": "la Bibbia a 42 linee stampata a Magonza aprì la strada alla diffusione rapida dei libri e della cultura.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 303,
+      "epoca": "Età moderna",
+      "titolo": "Riconquista di Granada da parte dei Re Cattolici che chiude la Reconquista iberica",
+      "opzioni": [
+        "1469",
+        "1492",
+        "1499",
+        "1512"
+      ],
+      "corretta": "B",
+      "curiosita": "la caduta dell'ultimo emirato musulmano della penisola iberica avvenne nello stesso anno del viaggio di Colombo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 304,
+      "epoca": "Età moderna",
+      "titolo": "Carlo VIII di Francia scende in Italia: iniziano le guerre d'Italia",
+      "opzioni": [
+        "1494",
+        "1511",
+        "1526",
+        "1532"
+      ],
+      "corretta": "A",
+      "curiosita": "la discesa di Carlo VIII ruppe l'equilibrio creato dalla Pace di Lodi del 1454.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 305,
+      "epoca": "Età moderna",
+      "titolo": "Leonardo da Vinci inizia a dipingere la Gioconda (data tradizionale)",
+      "opzioni": [
+        "1488",
+        "1494",
+        "1503",
+        "1515"
+      ],
+      "corretta": "C",
+      "curiosita": "Leonardo portò con sé la Gioconda fino in Francia, dove fu acquistata dal re Francesco I.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 306,
+      "epoca": "Età moderna",
+      "titolo": "Michelangelo completa il David",
+      "opzioni": [
+        "1482",
+        "1504",
+        "1512",
+        "1543"
+      ],
+      "corretta": "B",
+      "curiosita": "il David è alto circa 5 metri e fu scolpito da un unico blocco di marmo che altri scultori avevano abbandonato.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 307,
+      "epoca": "Età moderna",
+      "titolo": "Niccolò Machiavelli scrive Il Principe",
+      "opzioni": [
+        "1513",
+        "1525",
+        "1531",
+        "1538"
+      ],
+      "corretta": "A",
+      "curiosita": "«Il Principe» fu composto durante l'esilio di Machiavelli all'Albergaccio, vicino a San Casciano.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 308,
+      "epoca": "Età moderna",
+      "titolo": "Battaglia di Marignano: Francesco I conquista il Ducato di Milano",
+      "opzioni": [
+        "1500",
+        "1507",
+        "1515",
+        "1526"
+      ],
+      "corretta": "C",
+      "curiosita": "a Marignano i fanti svizzeri subirono una sconfitta che pose fine al loro espansionismo in Italia.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 309,
+      "epoca": "Età moderna",
+      "titolo": "Ludovico Ariosto pubblica la prima edizione dell'Orlando furioso",
+      "opzioni": [
+        "1489",
+        "1498",
+        "1516",
+        "1529"
+      ],
+      "corretta": "C",
+      "curiosita": "Ariosto continuò a rivedere il poema fino all'edizione definitiva del 1532.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 310,
+      "epoca": "Età moderna",
+      "titolo": "Hernán Cortés conquista Tenochtitlan",
+      "opzioni": [
+        "1483",
+        "1521",
+        "1538",
+        "1556"
+      ],
+      "corretta": "B",
+      "curiosita": "dove sorgeva Tenochtitlan, su un'isola in un lago, oggi c'è Città del Messico.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 311,
+      "epoca": "Età moderna",
+      "titolo": "Francisco Pizarro conquista l'Impero inca in Perù",
+      "opzioni": [
+        "1492",
+        "1519",
+        "1532",
+        "1545"
+      ],
+      "corretta": "C",
+      "curiosita": "la cattura dell'imperatore Atahualpa aprì la strada al dominio spagnolo sulle Ande.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 312,
+      "epoca": "Età moderna",
+      "titolo": "Pace di Augusta",
+      "opzioni": [
+        "1529",
+        "1540",
+        "1555",
+        "1575"
+      ],
+      "corretta": "C",
+      "curiosita": "la pace di Augusta stabilì che ogni principe tedesco scegliesse la religione del proprio territorio.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 313,
+      "epoca": "Età moderna",
+      "titolo": "Torquato Tasso pubblica la prima edizione completa della Gerusalemme liberata",
+      "opzioni": [
+        "1581",
+        "1593",
+        "1601",
+        "1607"
+      ],
+      "corretta": "A",
+      "curiosita": "il poema epico racconta la conquista cristiana di Gerusalemme durante la prima crociata.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 314,
+      "epoca": "Età moderna",
+      "titolo": "Fondazione di Jamestown, primo insediamento inglese stabile in Nord America",
+      "opzioni": [
+        "1571",
+        "1580",
+        "1607",
+        "1650"
+      ],
+      "corretta": "C",
+      "curiosita": "nell'inverno 1609-1610 la fame uccise la maggior parte dei coloni di Jamestown.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 315,
+      "epoca": "Età moderna",
+      "titolo": "Il cardinale Richelieu diventa primo ministro di Luigi XIII",
+      "opzioni": [
+        "1591",
+        "1609",
+        "1615",
+        "1624"
+      ],
+      "corretta": "D",
+      "curiosita": "Richelieu rafforzò l'assolutismo monarchico in Francia e contrastò la potenza degli Asburgo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 316,
+      "epoca": "Età moderna",
+      "titolo": "Inizia in India la costruzione del Taj Mahal",
+      "opzioni": [
+        "1632",
+        "1651",
+        "1661",
+        "1674"
+      ],
+      "corretta": "A",
+      "curiosita": "l'imperatore mughal Shah Jahan fece erigere il mausoleo in marmo bianco per la moglie Mumtaz Mahal.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 317,
+      "epoca": "Età moderna",
+      "titolo": "Luigi XIV diventa re di Francia a soli quattro anni",
+      "opzioni": [
+        "1605",
+        "1620",
+        "1632",
+        "1643"
+      ],
+      "corretta": "D",
+      "curiosita": "Luigi XIV regnò 72 anni, il regno più lungo di un sovrano europeo.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 318,
+      "epoca": "Età moderna",
+      "titolo": "Rivolta di Masaniello a Napoli contro il governo spagnolo",
+      "opzioni": [
+        "1604",
+        "1611",
+        "1647",
+        "1691"
+      ],
+      "corretta": "C",
+      "curiosita": "Masaniello guidò l'insurrezione popolare per dieci giorni prima di essere ucciso.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 319,
+      "epoca": "Età moderna",
+      "titolo": "Gian Lorenzo Bernini inizia il colonnato di Piazza San Pietro",
+      "opzioni": [
+        "1628",
+        "1647",
+        "1656",
+        "1683"
+      ],
+      "corretta": "C",
+      "curiosita": "il colonnato è formato da 284 colonne disposte su quattro file per simboleggiare l'abbraccio della Chiesa.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 320,
+      "epoca": "Età moderna",
+      "titolo": "Inizia la costruzione della Reggia di Versailles per volere di Luigi XIV",
+      "opzioni": [
+        "1661",
+        "1679",
+        "1682",
+        "1715"
+      ],
+      "corretta": "A",
+      "curiosita": "il palazzo divenne il centro del potere assoluto del Re Sole e dell'etichetta di corte.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 321,
+      "epoca": "Età moderna",
+      "titolo": "Ole Rømer dimostra per la prima volta che la luce ha una velocità finita",
+      "opzioni": [
+        "1650",
+        "1660",
+        "1668",
+        "1676"
+      ],
+      "corretta": "D",
+      "curiosita": "Rømer giunse a questa scoperta osservando le eclissi di Io, una delle lune di Giove.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 322,
+      "epoca": "Età moderna",
+      "titolo": "Nascono Johann Sebastian Bach e Georg Friedrich Händel",
+      "opzioni": [
+        "1673",
+        "1685",
+        "1703",
+        "1713"
+      ],
+      "corretta": "B",
+      "curiosita": "i due grandi compositori barocchi nacquero a meno di un mese e a circa 130 chilometri di distanza in Germania.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 323,
+      "epoca": "Età moderna",
+      "titolo": "Gloriosa Rivoluzione in Inghilterra",
+      "opzioni": [
+        "1655",
+        "1661",
+        "1668",
+        "1688"
+      ],
+      "corretta": "D",
+      "curiosita": "Guglielmo d'Orange e Maria salirono al trono inglese senza spargimenti di sangue, sostituendo Giacomo II.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 324,
+      "epoca": "Età moderna",
+      "titolo": "Atto di Unione tra Inghilterra e Scozia",
+      "opzioni": [
+        "1707",
+        "1711",
+        "1720",
+        "1742"
+      ],
+      "corretta": "A",
+      "curiosita": "con l'Atto di Unione nacque il Regno di Gran Bretagna.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 325,
+      "epoca": "Età moderna",
+      "titolo": "Bartolomeo Cristofori costruisce a Firenze il primo pianoforte",
+      "opzioni": [
+        "1676",
+        "1695",
+        "1709",
+        "1747"
+      ],
+      "corretta": "C",
+      "curiosita": "Cristofori lo chiamò «gravicembalo col piano e forte» perché poteva suonare sia piano che forte.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 326,
+      "epoca": "Età moderna",
+      "titolo": "Daniel Defoe pubblica Robinson Crusoe",
+      "opzioni": [
+        "1719",
+        "1728",
+        "1743",
+        "1759"
+      ],
+      "corretta": "A",
+      "curiosita": "il romanzo fu ispirato anche alla vera vicenda del marinaio scozzese Alexander Selkirk.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 327,
+      "epoca": "Età moderna",
+      "titolo": "Antonio Vivaldi pubblica Le quattro stagioni",
+      "opzioni": [
+        "1725",
+        "1734",
+        "1745",
+        "1752"
+      ],
+      "corretta": "A",
+      "curiosita": "i quattro concerti per violino erano accompagnati da sonetti esplicativi, forse scritti dallo stesso Vivaldi.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 328,
+      "epoca": "Età moderna",
+      "titolo": "Jonathan Swift pubblica I viaggi di Gulliver",
+      "opzioni": [
+        "1726",
+        "1740",
+        "1746",
+        "1768"
+      ],
+      "corretta": "A",
+      "curiosita": "dietro l'aspetto di racconto fantastico, il libro è una feroce satira della società e della politica inglese.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 329,
+      "epoca": "Età moderna",
+      "titolo": "Carlo Linneo pubblica il Systema Naturae",
+      "opzioni": [
+        "1708",
+        "1717",
+        "1726",
+        "1735"
+      ],
+      "corretta": "D",
+      "curiosita": "Linneo introdusse la nomenclatura binomia in latino ancora usata per classificare piante e animali.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 330,
+      "epoca": "Età moderna",
+      "titolo": "Esce il primo volume dell'Encyclopédie di Diderot e d'Alembert",
+      "opzioni": [
+        "1706",
+        "1751",
+        "1766",
+        "1781"
+      ],
+      "corretta": "B",
+      "curiosita": "l'«Encyclopédie» arrivò a contenere oltre 70.000 voci.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 331,
+      "epoca": "Età moderna",
+      "titolo": "Benjamin Franklin compie il celebre esperimento sull'elettricità dei fulmini",
+      "opzioni": [
+        "1711",
+        "1727",
+        "1742",
+        "1752"
+      ],
+      "corretta": "D",
+      "curiosita": "dai suoi studi sull'elettricità atmosferica Franklin sviluppò il parafulmine.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 332,
+      "epoca": "Età moderna",
+      "titolo": "Inizia la guerra dei Sette anni",
+      "opzioni": [
+        "1722",
+        "1736",
+        "1742",
+        "1756"
+      ],
+      "corretta": "D",
+      "curiosita": "combattuta in Europa, America e Asia, è spesso definita dagli storici una sorta di prima guerra su scala mondiale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 333,
+      "epoca": "Età moderna",
+      "titolo": "Caterina II diventa imperatrice di Russia",
+      "opzioni": [
+        "1730",
+        "1740",
+        "1762",
+        "1803"
+      ],
+      "corretta": "C",
+      "curiosita": "Caterina la Grande regnò per 34 anni, ampliando l'Impero russo e intrattenendo rapporti con i filosofi illuministi.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 334,
+      "epoca": "Età moderna",
+      "titolo": "Cesare Beccaria pubblica Dei delitti e delle pene",
+      "opzioni": [
+        "1764",
+        "1776",
+        "1798",
+        "1804"
+      ],
+      "corretta": "A",
+      "curiosita": "nel suo trattato Beccaria condannò la tortura e la pena di morte, influenzando le riforme penali europee.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 335,
+      "epoca": "Età moderna",
+      "titolo": "James Watt brevetta la macchina a vapore con condensatore separato",
+      "opzioni": [
+        "1737",
+        "1769",
+        "1785",
+        "1795"
+      ],
+      "corretta": "B",
+      "curiosita": "l'unità di misura della potenza, il watt, prende il nome da James Watt.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 336,
+      "epoca": "Età moderna",
+      "titolo": "James Cook raggiunge la costa orientale dell'Australia",
+      "opzioni": [
+        "1770",
+        "1792",
+        "1801",
+        "1813"
+      ],
+      "corretta": "A",
+      "curiosita": "Cook chiamò Botany Bay il luogo del suo sbarco per l'abbondanza di piante nuove per i botanici.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 337,
+      "epoca": "Età moderna",
+      "titolo": "Goethe pubblica I dolori del giovane Werther",
+      "opzioni": [
+        "1743",
+        "1756",
+        "1759",
+        "1774"
+      ],
+      "corretta": "D",
+      "curiosita": "il romanzo ebbe un successo fulmineo in tutta Europa e lanciò perfino la moda di vestirsi come il protagonista.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 338,
+      "epoca": "Età moderna",
+      "titolo": "Primo volo in mongolfiera con uomini a bordo dei fratelli Montgolfier",
+      "opzioni": [
+        "1753",
+        "1768",
+        "1779",
+        "1783"
+      ],
+      "corretta": "D",
+      "curiosita": "i primi passeggeri di una mongolfiera furono una pecora, un'anatra e un gallo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 339,
+      "epoca": "Età moderna",
+      "titolo": "Wolfgang Amadeus Mozart compone Le nozze di Figaro a Vienna",
+      "opzioni": [
+        "1772",
+        "1777",
+        "1781",
+        "1786"
+      ],
+      "corretta": "D",
+      "curiosita": "l'opera lirica su libretto di Lorenzo Da Ponte ebbe grande successo per la vivacità teatrale e musicale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 340,
+      "epoca": "Età moderna",
+      "titolo": "Dichiarazione dei diritti dell'uomo e del cittadino in Francia",
+      "opzioni": [
+        "1776",
+        "1785",
+        "1787",
+        "1789"
+      ],
+      "corretta": "D",
+      "curiosita": "il documento proclamò i diritti naturali di libertà, proprietà, sicurezza e uguaglianza davanti alla legge.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 341,
+      "epoca": "Ottocento",
+      "titolo": "Promulgazione del Codice civile napoleonico",
+      "opzioni": [
+        "1786",
+        "1792",
+        "1798",
+        "1804"
+      ],
+      "corretta": "D",
+      "curiosita": "il Codice napoleonico abolì i privilegi feudali e influenzò i codici civili di molti Paesi europei, inclusa l'Italia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 342,
+      "epoca": "Ottocento",
+      "titolo": "Robert Fulton inaugura il primo servizio commerciale con battello a vapore",
+      "opzioni": [
+        "1796",
+        "1800",
+        "1803",
+        "1807"
+      ],
+      "corretta": "D",
+      "curiosita": "il battello «Clermont» navigò sul fiume Hudson tra New York e Albany.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 343,
+      "epoca": "Ottocento",
+      "titolo": "Campagna di Russia di Napoleone",
+      "opzioni": [
+        "1792",
+        "1812",
+        "1828",
+        "1833"
+      ],
+      "corretta": "B",
+      "curiosita": "la Grande Armata entrò in Russia con centinaia di migliaia di uomini e ne tornò una piccola parte.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 344,
+      "epoca": "Ottocento",
+      "titolo": "Giacomo Leopardi compone L'infinito",
+      "opzioni": [
+        "1807",
+        "1812",
+        "1815",
+        "1819"
+      ],
+      "corretta": "D",
+      "curiosita": "Leopardi scrisse «L'infinito» a Recanati a soli 21 anni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 345,
+      "epoca": "Ottocento",
+      "titolo": "Inizia la guerra d'indipendenza greca contro l'Impero ottomano",
+      "opzioni": [
+        "1804",
+        "1807",
+        "1821",
+        "1836"
+      ],
+      "corretta": "C",
+      "curiosita": "alla causa greca parteciparono molti volontari europei, tra cui il poeta inglese Lord Byron.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 346,
+      "epoca": "Ottocento",
+      "titolo": "Prima esecuzione della Nona Sinfonia di Beethoven a Vienna",
+      "opzioni": [
+        "1804",
+        "1807",
+        "1818",
+        "1824"
+      ],
+      "corretta": "D",
+      "curiosita": "ormai completamente sordo, Beethoven non sentì gli applausi del pubblico finché non fu voltato verso la platea.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 347,
+      "epoca": "Ottocento",
+      "titolo": "Nicéphore Niépce realizza la prima fotografia permanente conservata",
+      "opzioni": [
+        "1805",
+        "1811",
+        "1820",
+        "1826"
+      ],
+      "corretta": "D",
+      "curiosita": "per impressionare la lastra di peltro dalla finestra di casa sua occorse un'esposizione di molte ore.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 348,
+      "epoca": "Ottocento",
+      "titolo": "Prima edizione dei Promessi sposi di Manzoni",
+      "opzioni": [
+        "1806",
+        "1809",
+        "1823",
+        "1827"
+      ],
+      "corretta": "D",
+      "curiosita": "Manzoni riscrisse i «Promessi sposi» nel 1840 per avvicinarne la lingua al fiorentino colto.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 349,
+      "epoca": "Ottocento",
+      "titolo": "Giuseppe Mazzini fonda a Marsiglia la Giovine Italia",
+      "opzioni": [
+        "1810",
+        "1820",
+        "1826",
+        "1831"
+      ],
+      "corretta": "D",
+      "curiosita": "il programma della Giovine Italia puntava a un'Italia unita, indipendente e repubblicana.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 350,
+      "epoca": "Ottocento",
+      "titolo": "Hans Christian Andersen pubblica le sue prime fiabe",
+      "opzioni": [
+        "1828",
+        "1835",
+        "1841",
+        "1855"
+      ],
+      "corretta": "B",
+      "curiosita": "tra le fiabe più celebri di Andersen ci sono «La sirenetta», «Il brutto anatroccolo» e «La regina delle nevi».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 351,
+      "epoca": "Ottocento",
+      "titolo": "Samuel Morse trasmette il primo messaggio telegrafico tra Washington e Baltimora",
+      "opzioni": [
+        "1835",
+        "1844",
+        "1853",
+        "1858"
+      ],
+      "corretta": "B",
+      "curiosita": "il primo messaggio inviato col telegrafo di Morse fu «What hath God wrought».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 352,
+      "epoca": "Ottocento",
+      "titolo": "Scoperta del pianeta Nettuno",
+      "opzioni": [
+        "1835",
+        "1846",
+        "1852",
+        "1857"
+      ],
+      "corretta": "B",
+      "curiosita": "Nettuno fu il primo pianeta individuato grazie a calcoli matematici prima ancora di essere osservato al telescopio.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 353,
+      "epoca": "Ottocento",
+      "titolo": "Il «Quarantotto»: rivoluzioni liberali e nazionali in tutta Europa",
+      "opzioni": [
+        "1830",
+        "1835",
+        "1848",
+        "1870"
+      ],
+      "corretta": "C",
+      "curiosita": "le insurrezioni coinvolsero Parigi, Vienna, Berlino, Budapest e molte città italiane.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 354,
+      "epoca": "Ottocento",
+      "titolo": "Corsa all'oro in California",
+      "opzioni": [
+        "1833",
+        "1839",
+        "1849",
+        "1860"
+      ],
+      "corretta": "C",
+      "curiosita": "decine di migliaia di cercatori d'oro, chiamati «forty-niners», raggiunsero la California nel 1849.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 355,
+      "epoca": "Ottocento",
+      "titolo": "Herman Melville pubblica Moby Dick",
+      "opzioni": [
+        "1835",
+        "1840",
+        "1851",
+        "1859"
+      ],
+      "corretta": "C",
+      "curiosita": "al momento della pubblicazione «Moby Dick» fu un insuccesso commerciale e venne rivalutato solo nel Novecento.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 356,
+      "epoca": "Ottocento",
+      "titolo": "Battaglia di Solferino e San Martino",
+      "opzioni": [
+        "1846",
+        "1859",
+        "1868",
+        "1874"
+      ],
+      "corretta": "B",
+      "curiosita": "impressionato dai feriti abbandonati dopo la battaglia di Solferino, Henry Dunant ebbe l'idea della Croce Rossa.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 357,
+      "epoca": "Ottocento",
+      "titolo": "Inizia la guerra civile americana",
+      "opzioni": [
+        "1836",
+        "1846",
+        "1851",
+        "1861"
+      ],
+      "corretta": "D",
+      "curiosita": "la guerra civile americana fece circa 620.000 morti: fu la più sanguinosa della storia degli Stati Uniti.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 358,
+      "epoca": "Ottocento",
+      "titolo": "Victor Hugo pubblica I miserabili",
+      "opzioni": [
+        "1862",
+        "1868",
+        "1874",
+        "1881"
+      ],
+      "corretta": "A",
+      "curiosita": "l'uscita del romanzo era così attesa che gli operai parigini si tassavano per comprarne insieme una copia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 359,
+      "epoca": "Ottocento",
+      "titolo": "Inaugurata a Londra la prima linea metropolitana sotterranea del mondo",
+      "opzioni": [
+        "1841",
+        "1848",
+        "1854",
+        "1863"
+      ],
+      "corretta": "D",
+      "curiosita": "i primi convogli della metropolitana di Londra erano trainati da locomotive a vapore.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 360,
+      "epoca": "Ottocento",
+      "titolo": "Lewis Carroll pubblica Le avventure di Alice nel Paese delle Meraviglie",
+      "opzioni": [
+        "1865",
+        "1869",
+        "1876",
+        "1885"
+      ],
+      "corretta": "A",
+      "curiosita": "l'autore, Charles Dodgson, era un matematico di Oxford e inventò la storia per la piccola Alice Liddell.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 361,
+      "epoca": "Ottocento",
+      "titolo": "Terza guerra d'indipendenza: il Veneto passa all'Italia",
+      "opzioni": [
+        "1866",
+        "1873",
+        "1884",
+        "1887"
+      ],
+      "corretta": "A",
+      "curiosita": "il Veneto fu ceduto dall'Austria alla Francia, che lo consegnò all'Italia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 362,
+      "epoca": "Ottocento",
+      "titolo": "Karl Marx pubblica Il Capitale",
+      "opzioni": [
+        "1849",
+        "1867",
+        "1872",
+        "1887"
+      ],
+      "corretta": "B",
+      "curiosita": "dopo la morte di Marx, i volumi successivi del «Capitale» furono pubblicati da Friedrich Engels.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 363,
+      "epoca": "Ottocento",
+      "titolo": "Mendeleev presenta la tavola periodica degli elementi",
+      "opzioni": [
+        "1865",
+        "1869",
+        "1876",
+        "1888"
+      ],
+      "corretta": "B",
+      "curiosita": "Mendeleev lasciò caselle vuote nella tavola periodica per elementi ancora sconosciuti, e li previde correttamente.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 364,
+      "epoca": "Ottocento",
+      "titolo": "Giuseppe Verdi compone l'Aida per il teatro d'opera del Cairo",
+      "opzioni": [
+        "1849",
+        "1853",
+        "1855",
+        "1871"
+      ],
+      "corretta": "D",
+      "curiosita": "l'opera debuttò al Cairo nel dicembre 1871 con scenografie e costumi di grande fasto.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 365,
+      "epoca": "Ottocento",
+      "titolo": "Prima mostra degli Impressionisti a Parigi nello studio di Nadar",
+      "opzioni": [
+        "1860",
+        "1874",
+        "1886",
+        "1892"
+      ],
+      "corretta": "B",
+      "curiosita": "il nome «Impressionismo» nacque da una critica ironica al dipinto di Monet «Impressione, levar del sole».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 366,
+      "epoca": "Ottocento",
+      "titolo": "Battaglia di Little Bighorn",
+      "opzioni": [
+        "1866",
+        "1872",
+        "1876",
+        "1883"
+      ],
+      "corretta": "C",
+      "curiosita": "a Little Bighorn il generale Custer morì insieme a circa 200 soldati.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 367,
+      "epoca": "Ottocento",
+      "titolo": "Esce Le avventure di Pinocchio di Collodi (a puntate)",
+      "opzioni": [
+        "1862",
+        "1865",
+        "1876",
+        "1881"
+      ],
+      "corretta": "D",
+      "curiosita": "nella prima versione di Collodi Pinocchio moriva impiccato: il finale fu poi cambiato.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 368,
+      "epoca": "Ottocento",
+      "titolo": "inizio dei lavori di costruzione della Sagrada Família a Barcellona",
+      "opzioni": [
+        "1838",
+        "1865",
+        "1868",
+        "1882"
+      ],
+      "corretta": "D",
+      "curiosita": "Antoni Gaudí assunse la guida del cantiere l'anno successivo trasformandolo nell'opera della sua vita.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 369,
+      "epoca": "Ottocento",
+      "titolo": "Inaugurato a New York il Ponte di Brooklyn",
+      "opzioni": [
+        "1883",
+        "1887",
+        "1894",
+        "1903"
+      ],
+      "corretta": "A",
+      "curiosita": "al momento dell'apertura era il ponte sospeso più lungo del mondo e il primo con cavi d'acciaio.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 370,
+      "epoca": "Ottocento",
+      "titolo": "Louis Pasteur sperimenta con successo il vaccino contro la rabbia",
+      "opzioni": [
+        "1873",
+        "1876",
+        "1885",
+        "1891"
+      ],
+      "corretta": "C",
+      "curiosita": "il primo paziente salvato fu il giovane Joseph Meister, morso da un cane rabbioso.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 371,
+      "epoca": "Ottocento",
+      "titolo": "Inaugurazione della Statua della Libertà",
+      "opzioni": [
+        "1886",
+        "1889",
+        "1903",
+        "1908"
+      ],
+      "corretta": "A",
+      "curiosita": "la Statua della Libertà, dono della Francia, è alta circa 93 metri compreso il piedistallo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 372,
+      "epoca": "Ottocento",
+      "titolo": "Vincent van Gogh dipinge La notte stellata",
+      "opzioni": [
+        "1871",
+        "1889",
+        "1903",
+        "1911"
+      ],
+      "corretta": "B",
+      "curiosita": "van Gogh dipinse il quadro dalla finestra della sua stanza nell'ospedale di Saint-Rémy-de-Provence.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 373,
+      "epoca": "Ottocento",
+      "titolo": "Oscar Wilde pubblica Il ritratto di Dorian Gray",
+      "opzioni": [
+        "1890",
+        "1895",
+        "1898",
+        "1902"
+      ],
+      "corretta": "A",
+      "curiosita": "il romanzo divenne uno dei testi più rappresentativi dell'estetismo tardo-ottocentesco.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 374,
+      "epoca": "Ottocento",
+      "titolo": "La Nuova Zelanda introduce il suffragio universale femminile",
+      "opzioni": [
+        "1885",
+        "1893",
+        "1905",
+        "1910"
+      ],
+      "corretta": "B",
+      "curiosita": "fu il primo Paese al mondo a riconoscere a tutte le donne il diritto di voto nelle elezioni nazionali.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 375,
+      "epoca": "Ottocento",
+      "titolo": "Wilhelm Röntgen scopre i raggi X",
+      "opzioni": [
+        "1873",
+        "1876",
+        "1888",
+        "1895"
+      ],
+      "corretta": "D",
+      "curiosita": "la prima radiografia di Röntgen fu quella della mano di sua moglie, con l'anello.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 376,
+      "epoca": "Ottocento",
+      "titolo": "Battaglia di Adua",
+      "opzioni": [
+        "1877",
+        "1887",
+        "1896",
+        "1913"
+      ],
+      "corretta": "C",
+      "curiosita": "dopo Adua l'Etiopia restò indipendente per quarant'anni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 377,
+      "epoca": "Ottocento",
+      "titolo": "Pierre e Marie Curie annunciano la scoperta del radio",
+      "opzioni": [
+        "1882",
+        "1889",
+        "1894",
+        "1898"
+      ],
+      "corretta": "D",
+      "curiosita": "Marie Curie è l'unica persona ad aver vinto il Nobel in due scienze diverse: fisica e chimica.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 378,
+      "epoca": "Ottocento",
+      "titolo": "Sigmund Freud pubblica L'interpretazione dei sogni (edizione datata 1900)",
+      "opzioni": [
+        "1879",
+        "1882",
+        "1890",
+        "1900"
+      ],
+      "corretta": "D",
+      "curiosita": "il libro uscì in realtà nel novembre 1899 ma l'editore stampò sul frontespizio la data del nuovo secolo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 379,
+      "epoca": "Novecento",
+      "titolo": "Assegnati per la prima volta i Premi Nobel",
+      "opzioni": [
+        "1883",
+        "1889",
+        "1895",
+        "1901"
+      ],
+      "corretta": "D",
+      "curiosita": "i primi premi furono consegnati a Stoccolma e Oslo il 10 dicembre, anniversario della morte di Alfred Nobel.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 380,
+      "epoca": "Novecento",
+      "titolo": "Georges Méliès realizza il film Viaggio nella Luna",
+      "opzioni": [
+        "1884",
+        "1890",
+        "1896",
+        "1902"
+      ],
+      "corretta": "D",
+      "curiosita": "la celebre scena del razzo nell'occhio della Luna è una delle immagini più iconiche del cinema muto.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 381,
+      "epoca": "Novecento",
+      "titolo": "Einstein pubblica la teoria della relatività ristretta",
+      "opzioni": [
+        "1890",
+        "1896",
+        "1899",
+        "1905"
+      ],
+      "corretta": "D",
+      "curiosita": "nel 1905 Einstein pubblicò anche i lavori sull'effetto fotoelettrico e sul moto browniano.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 382,
+      "epoca": "Novecento",
+      "titolo": "Pablo Picasso dipinge Les Demoiselles d'Avignon",
+      "opzioni": [
+        "1907",
+        "1913",
+        "1916",
+        "1919"
+      ],
+      "corretta": "A",
+      "curiosita": "il quadro è considerato l'opera che aprì la strada al Cubismo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 383,
+      "epoca": "Novecento",
+      "titolo": "Si corre il primo Giro d'Italia",
+      "opzioni": [
+        "1892",
+        "1894",
+        "1897",
+        "1909"
+      ],
+      "corretta": "D",
+      "curiosita": "la prima edizione del Giro d'Italia fu vinta da Luigi Ganna.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 384,
+      "epoca": "Novecento",
+      "titolo": "Guerra italo-turca: l'Italia conquista la Tripolitania e la Cirenaica",
+      "opzioni": [
+        "1900",
+        "1906",
+        "1911",
+        "1923"
+      ],
+      "corretta": "C",
+      "curiosita": "durante questo conflitto l'esercito italiano effettuò il primo bombardamento aereo della storia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 385,
+      "epoca": "Novecento",
+      "titolo": "Rivoluzione Xinhai: nasce la Repubblica di Cina e cade l'Impero",
+      "opzioni": [
+        "1901",
+        "1904",
+        "1912",
+        "1921"
+      ],
+      "corretta": "C",
+      "curiosita": "l'ultimo imperatore Pu Yi abdicò a soli sei anni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 386,
+      "epoca": "Novecento",
+      "titolo": "L'Italia entra nella Prima guerra mondiale",
+      "opzioni": [
+        "1913",
+        "1915",
+        "1917",
+        "1927"
+      ],
+      "corretta": "B",
+      "curiosita": "l'Italia entrò in guerra il 24 maggio 1915, dopo il Patto di Londra firmato in segreto.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 387,
+      "epoca": "Novecento",
+      "titolo": "Battaglia di Verdun nella Prima guerra mondiale",
+      "opzioni": [
+        "1902",
+        "1906",
+        "1909",
+        "1916"
+      ],
+      "corretta": "D",
+      "curiosita": "durata circa dieci mesi, Verdun fu una delle battaglie più lunghe e sanguinose del fronte occidentale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 388,
+      "epoca": "Novecento",
+      "titolo": "Rivoluzione d'ottobre in Russia e presa del potere dei bolscevichi",
+      "opzioni": [
+        "1917",
+        "1921",
+        "1924",
+        "1929"
+      ],
+      "corretta": "A",
+      "curiosita": "guidati da Lenin, i bolscevichi rovesciarono il governo provvisorio e avviarono la nascita dello Stato sovietico.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 389,
+      "epoca": "Novecento",
+      "titolo": "Walter Gropius fonda la scuola del Bauhaus a Weimar",
+      "opzioni": [
+        "1906",
+        "1909",
+        "1912",
+        "1919"
+      ],
+      "corretta": "D",
+      "curiosita": "il Bauhaus rivoluzionò il design, l'architettura e le arti applicate del Novecento.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 390,
+      "epoca": "Novecento",
+      "titolo": "Morte di Vladimir Lenin",
+      "opzioni": [
+        "1924",
+        "1929",
+        "1932",
+        "1935"
+      ],
+      "corretta": "A",
+      "curiosita": "dopo la morte di Lenin si aprì nella dirigenza sovietica lo scontro per la successione tra Stalin e Trockij.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 391,
+      "epoca": "Novecento",
+      "titolo": "Discorso di Mussolini del 3 gennaio: inizio della dittatura fascista a viso aperto",
+      "opzioni": [
+        "1911",
+        "1916",
+        "1919",
+        "1925"
+      ],
+      "corretta": "D",
+      "curiosita": "con quel discorso Mussolini si assunse la responsabilità politica e morale del delitto Matteotti.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 392,
+      "epoca": "Novecento",
+      "titolo": "Grazia Deledda vince il Premio Nobel per la letteratura",
+      "opzioni": [
+        "1926",
+        "1931",
+        "1932",
+        "1936"
+      ],
+      "corretta": "A",
+      "curiosita": "la scrittrice sarda fu la prima donna italiana a ricevere il Premio Nobel.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 393,
+      "epoca": "Novecento",
+      "titolo": "Alexander Fleming scopre la penicillina",
+      "opzioni": [
+        "1928",
+        "1932",
+        "1934",
+        "1942"
+      ],
+      "corretta": "A",
+      "curiosita": "Fleming scoprì la penicillina per caso, da una muffa che aveva contaminato una piastra di batteri.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 394,
+      "epoca": "Novecento",
+      "titolo": "Crollo della Borsa di Wall Street",
+      "opzioni": [
+        "1912",
+        "1914",
+        "1923",
+        "1929"
+      ],
+      "corretta": "D",
+      "curiosita": "il crollo di Wall Street iniziò il «giovedì nero», il 24 ottobre 1929.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 395,
+      "epoca": "Novecento",
+      "titolo": "Clyde Tombaugh scopre Plutone",
+      "opzioni": [
+        "1917",
+        "1925",
+        "1930",
+        "1936"
+      ],
+      "corretta": "C",
+      "curiosita": "classificato per 76 anni come nono pianeta del Sistema Solare, Plutone è stato riclassificato pianeta nano nel 2006.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 396,
+      "epoca": "Novecento",
+      "titolo": "Adolf Hitler diventa cancelliere della Germania",
+      "opzioni": [
+        "1925",
+        "1928",
+        "1931",
+        "1933"
+      ],
+      "corretta": "D",
+      "curiosita": "Hitler fu nominato cancelliere legalmente dal presidente Hindenburg.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 397,
+      "epoca": "Novecento",
+      "titolo": "L'Italia vince il suo primo Mondiale di calcio",
+      "opzioni": [
+        "1920",
+        "1923",
+        "1934",
+        "1943"
+      ],
+      "corretta": "C",
+      "curiosita": "ai Mondiali del 1934, giocati in Italia, la finale con la Cecoslovacchia fu decisa ai tempi supplementari.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 398,
+      "epoca": "Novecento",
+      "titolo": "L'Italia fascista invade l'Etiopia",
+      "opzioni": [
+        "1923",
+        "1927",
+        "1930",
+        "1935"
+      ],
+      "corretta": "D",
+      "curiosita": "in risposta all'aggressione, la Società delle Nazioni impose sanzioni economiche all'Italia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 399,
+      "epoca": "Novecento",
+      "titolo": "Olimpiadi di Berlino",
+      "opzioni": [
+        "1936",
+        "1942",
+        "1948",
+        "1953"
+      ],
+      "corretta": "A",
+      "curiosita": "alle Olimpiadi di Berlino Jesse Owens vinse quattro medaglie d'oro.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 400,
+      "epoca": "Novecento",
+      "titolo": "Attacco giapponese a Pearl Harbor",
+      "opzioni": [
+        "1930",
+        "1933",
+        "1941",
+        "1948"
+      ],
+      "corretta": "C",
+      "curiosita": "gli Stati Uniti dichiararono guerra al Giappone il giorno dopo l'attacco a Pearl Harbor.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 401,
+      "epoca": "Novecento",
+      "titolo": "Resa delle forze tedesche a Stalingrado",
+      "opzioni": [
+        "1932",
+        "1935",
+        "1938",
+        "1943"
+      ],
+      "corretta": "D",
+      "curiosita": "la battaglia di Stalingrado segnò la svolta decisiva della Seconda guerra mondiale sul fronte orientale.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 402,
+      "epoca": "Novecento",
+      "titolo": "Liberazione dell'Italia dal nazifascismo",
+      "opzioni": [
+        "1927",
+        "1933",
+        "1935",
+        "1945"
+      ],
+      "corretta": "D",
+      "curiosita": "il 25 aprile è festa nazionale in Italia e ricorda l'insurrezione generale nel Nord.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 403,
+      "epoca": "Novecento",
+      "titolo": "Pubblicato per la prima volta Il diario di Anna Frank",
+      "opzioni": [
+        "1934",
+        "1937",
+        "1941",
+        "1947"
+      ],
+      "corretta": "D",
+      "curiosita": "il diario fu curato e pubblicato dal padre Otto Frank, unico sopravvissuto della famiglia.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 404,
+      "epoca": "Novecento",
+      "titolo": "Proclamazione dello Stato di Israele",
+      "opzioni": [
+        "1935",
+        "1948",
+        "1957",
+        "1962"
+      ],
+      "corretta": "B",
+      "curiosita": "lo Stato di Israele fu proclamato a Tel Aviv da David Ben-Gurion il 14 maggio.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 405,
+      "epoca": "Novecento",
+      "titolo": "Mao Zedong proclama la Repubblica Popolare Cinese",
+      "opzioni": [
+        "1936",
+        "1941",
+        "1949",
+        "1951"
+      ],
+      "corretta": "C",
+      "curiosita": "Mao proclamò la Repubblica Popolare Cinese dalla Porta della Pace Celeste, a Pechino, il 1° ottobre.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 406,
+      "epoca": "Novecento",
+      "titolo": "Elisabetta II diventa regina del Regno Unito",
+      "opzioni": [
+        "1938",
+        "1947",
+        "1952",
+        "1959"
+      ],
+      "corretta": "C",
+      "curiosita": "Elisabetta apprese della morte del padre re Giorgio VI mentre si trovava in viaggio in Kenya.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 407,
+      "epoca": "Novecento",
+      "titolo": "Watson e Crick descrivono la struttura a doppia elica del DNA",
+      "opzioni": [
+        "1935",
+        "1945",
+        "1948",
+        "1953"
+      ],
+      "corretta": "D",
+      "curiosita": "alla scoperta del DNA contribuì anche la «fotografia 51» di Rosalind Franklin.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 408,
+      "epoca": "Novecento",
+      "titolo": "Nasce il Patto di Varsavia",
+      "opzioni": [
+        "1943",
+        "1950",
+        "1955",
+        "1964"
+      ],
+      "corretta": "C",
+      "curiosita": "l'alleanza militare tra l'Unione Sovietica e i Paesi dell'Europa orientale fu creata in risposta all'ingresso della Germania Ovest nella NATO.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 409,
+      "epoca": "Novecento",
+      "titolo": "Trattati di Roma: nasce la Comunità economica europea",
+      "opzioni": [
+        "1939",
+        "1948",
+        "1951",
+        "1957"
+      ],
+      "corretta": "D",
+      "curiosita": "i Trattati di Roma furono firmati in Campidoglio il 25 marzo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 410,
+      "epoca": "Novecento",
+      "titolo": "Debutta la bambola Barbie alla Fiera del Giocattolo di New York",
+      "opzioni": [
+        "1948",
+        "1952",
+        "1955",
+        "1959"
+      ],
+      "corretta": "D",
+      "curiosita": "Barbie fu ideata da Ruth Handler prendendo il nome dalla figlia Barbara.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 411,
+      "epoca": "Novecento",
+      "titolo": "Olimpiadi di Roma",
+      "opzioni": [
+        "1944",
+        "1956",
+        "1960",
+        "1977"
+      ],
+      "corretta": "C",
+      "curiosita": "alle Olimpiadi di Roma il maratoneta etiope Abebe Bikila vinse correndo a piedi nudi.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 412,
+      "epoca": "Novecento",
+      "titolo": "Costruzione del Muro di Berlino",
+      "opzioni": [
+        "1958",
+        "1961",
+        "1968",
+        "1976"
+      ],
+      "corretta": "B",
+      "curiosita": "il Muro di Berlino fu costruito nella notte tra il 12 e il 13 agosto.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 413,
+      "epoca": "Novecento",
+      "titolo": "Martin Luther King pronuncia il discorso «I Have a Dream» a Washington",
+      "opzioni": [
+        "1963",
+        "1967",
+        "1971",
+        "1977"
+      ],
+      "corretta": "A",
+      "curiosita": "il discorso fu tenuto sui gradini del Lincoln Memorial davanti a circa 250.000 persone.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 414,
+      "epoca": "Novecento",
+      "titolo": "Inizia in Cina la Rivoluzione culturale lanciata da Mao Zedong",
+      "opzioni": [
+        "1952",
+        "1959",
+        "1966",
+        "1970"
+      ],
+      "corretta": "C",
+      "curiosita": "il movimento mobilitò le Guardie Rosse e sconvolse per dieci anni la società e la cultura cinese.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 415,
+      "epoca": "Novecento",
+      "titolo": "Christiaan Barnard esegue il primo trapianto di cuore",
+      "opzioni": [
+        "1957",
+        "1967",
+        "1972",
+        "1982"
+      ],
+      "corretta": "B",
+      "curiosita": "il primo paziente a ricevere un trapianto di cuore sopravvisse 18 giorni.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 416,
+      "epoca": "Dal 2000",
+      "titolo": "Nasce Wikipedia",
+      "opzioni": [
+        "1999",
+        "2001",
+        "2003",
+        "2006"
+      ],
+      "corretta": "B",
+      "curiosita": "lanciata il 15 gennaio 2001 da Jimmy Wales e Larry Sanger, divenne rapidamente la più grande enciclopedia collaborativa online.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 417,
+      "epoca": "Dal 2000",
+      "titolo": "Viene inaugurata la Biblioteca Alessandrina in Egitto, erede ideale dell'antica biblioteca di Alessandria",
+      "opzioni": [
+        "1993",
+        "1995",
+        "1998",
+        "2002"
+      ],
+      "corretta": "D",
+      "curiosita": "il moderno complesso culturale e bibliotecario si affaccia sul porto orientale della città.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 418,
+      "epoca": "Dal 2000",
+      "titolo": "Inizia l'invasione dell'Iraq guidata dagli Stati Uniti",
+      "opzioni": [
+        "2003",
+        "2004",
+        "2008",
+        "2009"
+      ],
+      "corretta": "A",
+      "curiosita": "l'invasione dell'Iraq iniziò il 20 marzo.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 419,
+      "epoca": "Dal 2000",
+      "titolo": "Olimpiadi estive di Atene riportano i Giochi in Grecia",
+      "opzioni": [
+        "1996",
+        "2000",
+        "2004",
+        "2008"
+      ],
+      "corretta": "C",
+      "curiosita": "i Giochi tornarono ad Atene a oltre un secolo dalla prima edizione moderna del 1896.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 420,
+      "epoca": "Dal 2000",
+      "titolo": "Nasce YouTube",
+      "opzioni": [
+        "2005",
+        "2007",
+        "2008",
+        "2010"
+      ],
+      "corretta": "A",
+      "curiosita": "il primo video caricato su YouTube, intitolato «Me at the zoo», durava appena 19 secondi.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 421,
+      "epoca": "Dal 2000",
+      "titolo": "Si svolgono i Giochi olimpici invernali di Torino",
+      "opzioni": [
+        "2001",
+        "2004",
+        "2006",
+        "2010"
+      ],
+      "corretta": "C",
+      "curiosita": "fu la seconda volta che l'Italia ospitò le Olimpiadi invernali dopo Cortina d'Ampezzo nel 1956.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 422,
+      "epoca": "Dal 2000",
+      "titolo": "Bulgaria e Romania entrano nell'Unione europea",
+      "opzioni": [
+        "2007",
+        "2009",
+        "2011",
+        "2013"
+      ],
+      "corretta": "A",
+      "curiosita": "con il loro ingresso l'Unione europea salì a 27 Stati membri.",
+      "livello": 3,
+      "delicato": false
+    },
+    {
+      "numero": 423,
+      "epoca": "Dal 2000",
+      "titolo": "Barack Obama viene eletto presidente degli Stati Uniti",
+      "opzioni": [
+        "2003",
+        "2008",
+        "2012",
+        "2014"
+      ],
+      "corretta": "B",
+      "curiosita": "Obama è stato il primo presidente afroamericano degli Stati Uniti.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 424,
+      "epoca": "Dal 2000",
+      "titolo": "Viene lanciato il servizio di messaggistica istantanea WhatsApp",
+      "opzioni": [
+        "2009",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "corretta": "A",
+      "curiosita": "il servizio ha contribuito a sostituire gli SMS tradizionali con la messaggistica su dati mobili.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 425,
+      "epoca": "Dal 2000",
+      "titolo": "L'eruzione del vulcano islandese Eyjafjallajökull blocca i voli in gran parte d'Europa",
+      "opzioni": [
+        "2010",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "corretta": "A",
+      "curiosita": "la nube di cenere vulcanica causò la più grande chiusura dello spazio aereo europeo dalla Seconda guerra mondiale.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 426,
+      "epoca": "Dal 2000",
+      "titolo": "Matrimonio tra il principe William e Kate Middleton a Londra",
+      "opzioni": [
+        "2005",
+        "2010",
+        "2011",
+        "2018"
+      ],
+      "corretta": "C",
+      "curiosita": "la cerimonia fu trasmessa in diretta da centinaia di milioni di spettatori e dichiarata giorno festivo nel Regno Unito.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 427,
+      "epoca": "Dal 2000",
+      "titolo": "Il rover Curiosity della NASA atterra su Marte",
+      "opzioni": [
+        "2009",
+        "2010",
+        "2012",
+        "2015"
+      ],
+      "corretta": "C",
+      "curiosita": "Curiosity fu calato sulla superficie marziana con un'inedita manovra tramite «gru volante».",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 428,
+      "epoca": "Dal 2000",
+      "titolo": "Muore Nelson Mandela, simbolo della lotta all'apartheid",
+      "opzioni": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "corretta": "A",
+      "curiosita": "primo presidente nero del Sudafrica, dopo 27 anni di prigionia scelse la riconciliazione nazionale invece della vendetta.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 429,
+      "epoca": "Dal 2000",
+      "titolo": "Il Brasile perde 1-7 contro la Germania nella semifinale del Mondiale di casa",
+      "opzioni": [
+        "2014",
+        "2016",
+        "2018",
+        "2022"
+      ],
+      "corretta": "A",
+      "curiosita": "la «Mineirazo» restò la peggior sconfitta casalinga della storia dei Mondiali: la Germania vinse poi il titolo al Maracanã.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 430,
+      "epoca": "Dal 2000",
+      "titolo": "Firma dell'Accordo di Parigi sul clima",
+      "opzioni": [
+        "2015",
+        "2017",
+        "2019",
+        "2020"
+      ],
+      "corretta": "A",
+      "curiosita": "quasi 200 Paesi si impegnarono a limitare il riscaldamento globale ben al di sotto dei 2 °C.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 431,
+      "epoca": "Dal 2000",
+      "titolo": "Referendum sulla Brexit nel Regno Unito",
+      "opzioni": [
+        "2016",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "corretta": "A",
+      "curiosita": "al referendum sulla Brexit vinse «Leave» con circa il 52% dei voti.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 432,
+      "epoca": "Dal 2000",
+      "titolo": "Muore Stephen Hawking, celebre cosmologo britannico",
+      "opzioni": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "corretta": "A",
+      "curiosita": "alla SLA era stata diagnosticata a 21 anni dandogli pochi anni di vita: studiò i buchi neri fino a 76 anni.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 433,
+      "epoca": "Dal 2000",
+      "titolo": "Pubblicata la prima immagine diretta dell'ombra di un buco nero (Event Horizon Telescope)",
+      "opzioni": [
+        "2016",
+        "2019",
+        "2021",
+        "2023"
+      ],
+      "corretta": "B",
+      "curiosita": "l'immagine ritraeva il buco nero supermassiccio al centro della galassia M87.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 434,
+      "epoca": "Dal 2000",
+      "titolo": "La SpaceX porta per la prima volta astronauti sulla ISS con una capsula privata (missione Demo-2)",
+      "opzioni": [
+        "2018",
+        "2019",
+        "2020",
+        "2022"
+      ],
+      "corretta": "C",
+      "curiosita": "fu il primo lancio spaziale con equipaggio dagli Stati Uniti dal ritiro delle navette, avvenuto nel 2011.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 435,
+      "epoca": "Dal 2000",
+      "titolo": "L'Italia vince il Campionato europeo di calcio a Wembley",
+      "opzioni": [
+        "2017",
+        "2021",
+        "2025",
+        "2026"
+      ],
+      "corretta": "B",
+      "curiosita": "la nazionale guidata da Roberto Mancini batté l'Inghilterra ai calci di rigore nella finale di Londra.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 436,
+      "epoca": "Dal 2000",
+      "titolo": "Morte della regina Elisabetta II",
+      "opzioni": [
+        "2022",
+        "2023",
+        "2025",
+        "2026"
+      ],
+      "corretta": "A",
+      "curiosita": "Elisabetta II regnò per 70 anni, più di ogni altro monarca britannico.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 437,
+      "epoca": "Dal 2000",
+      "titolo": "Violentissimo terremoto colpisce la Turchia e la Siria",
+      "opzioni": [
+        "2020",
+        "2021",
+        "2023",
+        "2024"
+      ],
+      "corretta": "C",
+      "curiosita": "il sisma di magnitudo 7,8 causò oltre 50 000 vittime: la zona si trova all'incrocio tra le placche anatolica, arabica e africana.",
+      "livello": 2,
+      "delicato": false
+    },
+    {
+      "numero": 438,
+      "epoca": "Dal 2000",
+      "titolo": "Olimpiadi estive di Parigi",
+      "opzioni": [
+        "2019",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "corretta": "C",
+      "curiosita": "la cerimonia di apertura delle Olimpiadi di Parigi 2024 si svolse lungo la Senna anziché in uno stadio.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 439,
+      "epoca": "Dal 2000",
+      "titolo": "Ha inizio il Giubileo ordinario della Chiesa cattolica a Roma",
+      "opzioni": [
+        "2021",
+        "2022",
+        "2024",
+        "2025"
+      ],
+      "corretta": "D",
+      "curiosita": "la Porta Santa di San Pietro fu aperta la sera di Natale 2024, ma l'Anno Santo si svolge per tutto il 2025: primo Giubileo ordinario dal Grande Giubileo del 2000.",
+      "livello": 1,
+      "delicato": false
+    },
+    {
+      "numero": 440,
+      "epoca": "Dal 2000",
+      "titolo": "L'Italia ospita i Giochi olimpici e paralimpici invernali di Milano-Cortina",
+      "opzioni": [
+        "2022",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "corretta": "D",
+      "curiosita": "i Giochi invernali si svolgono tra Milano e Cortina d'Ampezzo nel febbraio-marzo 2026.",
+      "livello": 1,
+      "delicato": false
+    }
+  ]
+}

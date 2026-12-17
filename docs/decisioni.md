@@ -111,7 +111,7 @@ Ultimo aggiornamento: 17 dicembre 2026
 
 ## D13 · Linea di prodotto
 
-**Decisione.** La scatola base è «Millesimo · Storia». Le espansioni cambiano tema (Cinema, Musica, Invenzioni, Sport, Italia, Sicilia…) con lo stesso nome, sottotitolo e regole, in mazzi da circa 110 carte mescolabili con la base.
+**Decisione.** La scatola base è «Millesimo · Storia». Le espansioni cambiano tema (Cinema, Musica, Invenzioni, Sport, Italia, Sicilia…) con lo stesso nome, sottotitolo e regole, in mazzi da circa 110 carte mescolabili con la base (superato da D24: nuove scatole autonome da 220 carte).
 
 **Perché.** Il meccanismo funziona con qualsiasi cosa abbia una data e gli anni sono confrontabili tra temi diversi. È il modello che fa vivere Timeline, Anno Domini e Smart10. Le espansioni dovranno avere molti anni che «si incastrano» con quelli della base, così mescolare due scatole produce turni tesi.
 
@@ -267,6 +267,22 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 **Limite.** Nel file 601-900 la D resta a 77 su 300 invece di 75: le carte 899 e 900 hanno la risposta nel 2025 e senza date future non possono stare in A.
 
+## D24 · Nuove scatole: mazzi autonomi da 220 carte, non espansioni da 110
+
+**Decisione.** Le nuove scatole «Millesimo · …» sono mazzi autonomi da 220 carte, con anni tutti diversi al suo interno, giocabili da soli. Non devono più evitare gli anni della scatola base. Sostituisce l'idea di tre espansioni da circa 110 carte mescolabili con la base (D13). Proposto da Giovanni il 17 dicembre 2026, quando per fare tre espansioni da 110 dal primo file da 300 è emerso il problema della sovrapposizione degli anni.
+
+**Perché.**
+- Una espansione da mescolare con la base dovrebbe usare anni diversi dai 220 della base. Con quella regola, dei 900 fatti solo 292 hanno un anno libero e l'epoca «Dal 2000» è già piena (26 anni, tutti usati). Tre espansioni da 110 sarebbero state impossibili senza ripetere anni.
+- Un mazzo separato si gioca da solo: dentro la scatola gli anni sono tutti diversi, come nella base (D16), e può avere la stessa distribuzione per epoche. Se qualcuno mescola due scatole, un anno uguale a una carta della finestra vale già con la regola D6.
+- Resta il vantaggio commerciale di D13: stesso nome, sottotitolo e regole, un'altra scatola da regalare.
+
+**Controllo del primo file da 300 (`millesimo_bilanciato_1_300.json`).** 300 carte, nessuna con fonte; 92 hanno lo stesso titolo di carte già nel mazzo base; 45 ripetono un anno già presente nel file (il 2004 compare 4 volte); 30 hanno un tema delicato. Nel file 601-900 otto carte (681, 683, 685, 687, 777, 789, 792, 793) hanno un titolo di lavoro non finito, con «?» o «No:»: escluse da ogni mazzo.
+
+**Quanti mazzi si possono fare con i 900 fatti.** Tolti gli eventi già nella base, i doppioni tra i file, i titoli non finiti e le carte con tema delicato, restano 455 eventi con 349 anni diversi. Un secondo mazzo da 220 si fa; un terzo no: con anni tutti diversi in ogni mazzo, due mazzi nuovi possono avere al massimo circa 412 carte contro le 440 necessarie, anche prima di contare che «Dal 2000» ha solo 26 anni per mazzo. Per un terzo mazzo servono almeno circa 30 fatti nuovi, soprattutto per «Dal 2000», o si accettano temi delicati.
+
+**Stato al 17 dicembre 2026.** Creato `generatore/mazzo_storia_2.json` (nome provvisorio): 220 carte numerate 221–440, costruite dai 900 fatti con questi criteri: eventi non già nella base, senza temi delicati, titolo completo, per ogni anno la carta più accessibile, scelta distribuita nel tempo dentro l'epoca. Distribuzione: Antichità 40, Medioevo 40, Età moderna 40, Ottocento 38, Novecento 37, Dal 2000 25 (mancano il 2000 e il 2017). Livelli: 27 di livello 1, 142 di livello 2, 51 di livello 3. 220 anni tutti diversi; 66 coincidono con anni della base. Epoche coerenti con la regola di D23, nessuna data nel futuro, nessun titolo ripetuto. Lettere A–D: A 53, B 55, C 55, D 57 (24–26%): le carte 439 e 440, con risposta nel 2025–2026, non possono stare in A.
+**Da fare prima di stampare:** nessuna carta ha una fonte verificata (0 su 220): vanno verificate con le regole di D16, come per la base. La carta 439 (Giubileo «ha inizio» nel 2025) va controllata: l'apertura è del 24 dicembre 2024. Le curiosità non sono controllate.
+
 ---
 
 ## Questioni aperte
@@ -274,6 +290,8 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
 - [ ] Confermare l'età in scatola (D9).
 - [x] Portare il mazzo del prototipo a 220 carte (D21): fatto il 17 dicembre 2026, 100 carte nuove con fonte verificata, anni tutti diversi e lettere A–D bilanciate.
+- [ ] Verificare le fonti delle 220 carte di `mazzo_storia_2.json` (D24, regole di D16) e controllare la carta 439 (Giubileo).
+- [ ] Scegliere il nome del secondo mazzo (ora provvisorio «Storia 2») e decidere se fare un terzo mazzo da 220: servono circa 30 fatti nuovi (D24).
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO (D22): prima ricerca fatta su TMview il 17 dicembre 2026, restano da confermare sui registri ufficiali i due marchi italiani identici (classi 9/36 del 2019 e 16/35/36/38/41/42 del 1993).
 - [x] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento: risolta il 17 dicembre 2026 con la regola delle epoche di D23 (il 2000 sta in «Dal 2000»); corrette anche altre 4 epoche sbagliate nel prototipo.
 - [x] Date sbagliate nel futuro nelle opzioni (carta 107 e altre 3 nei file da 300): tolte il 17 dicembre 2026 (D23).
