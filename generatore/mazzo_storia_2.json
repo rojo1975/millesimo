@@ -3,47 +3,71 @@
     {
       "numero": 221,
       "epoca": "Antichità",
-      "titolo": "Inizio dell'antica civiltà egizia con l'unificazione dell'Alto e Basso Egitto (datazione tradizionale)",
+      "titolo": "Il faraone Menes unifica l'Alto e il Basso Egitto (data convenzionale)",
       "opzioni": [
-        "3450 a.C.",
-        "3100 a.C.",
-        "2890 a.C.",
-        "2680 a.C."
+        "3350 a.C.",
+        "3000 a.C.",
+        "2790 a.C.",
+        "2580 a.C."
       ],
       "corretta": "B",
       "curiosita": "la tradizione associa l'unificazione al sovrano Narmer, celebrato sulla celebre tavoletta omonima.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Menes",
+        "url": "https://www.treccani.it/enciclopedia/menes_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Menes viene collocato intorno al 3000 a.C.: data convenzionale, non documentata con precisione."
+      }
     },
     {
       "numero": 222,
       "epoca": "Antichità",
-      "titolo": "Costruzione della Grande Piramide di Cheope a Giza",
+      "titolo": "Fine del regno di Cheope, costruttore della Grande Piramide di Giza",
       "opzioni": [
-        "2780 a.C.",
-        "2560 a.C.",
-        "2340 a.C.",
-        "2120 a.C."
+        "2786 a.C.",
+        "2566 a.C.",
+        "2346 a.C.",
+        "2126 a.C."
       ],
       "corretta": "B",
       "curiosita": "per oltre 3.800 anni la Grande Piramide è stata la struttura artificiale più alta del mondo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Cheope",
+        "url": "https://www.treccani.it/enciclopedia/cheope_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Regno di Cheope circa 2589-2566 a.C.: date approssimate."
+      }
     },
     {
       "numero": 223,
       "epoca": "Antichità",
-      "titolo": "Regno del faraone Tutankhamon in Egitto",
+      "titolo": "Fine del regno del faraone Tutankhamon",
       "opzioni": [
-        "1510 a.C.",
-        "1410 a.C.",
-        "1332 a.C.",
-        "1250 a.C."
+        "1505 a.C.",
+        "1405 a.C.",
+        "1327 a.C.",
+        "1245 a.C."
       ],
       "corretta": "C",
       "curiosita": "la sua tomba nella Valle dei Re fu scoperta quasi intatta nel 1922 da Howard Carter.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Tutankhamon",
+        "url": "https://www.treccani.it/enciclopedia/tutankhamon_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Regno di Tutankhamon 1336-1327 a.C. circa."
+      }
     },
     {
       "numero": 224,
@@ -58,22 +82,38 @@
       "corretta": "B",
       "curiosita": "secondo la leggenda romana la città fu fondata dalla regina Didone.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Cartagine",
+        "url": "https://www.treccani.it/enciclopedia/cartagine_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 814 a.C.."
+      }
     },
     {
       "numero": 225,
       "epoca": "Antichità",
-      "titolo": "Fondazione di Siracusa da parte di coloni greci guidati da Archia",
+      "titolo": "Fondazione di Siracusa da parte di coloni greci guidati da Archia (data tradizionale)",
       "opzioni": [
-        "812 a.C.",
-        "733 a.C.",
-        "685 a.C.",
-        "610 a.C."
+        "814 a.C.",
+        "735 a.C.",
+        "687 a.C.",
+        "612 a.C."
       ],
       "corretta": "B",
       "curiosita": "Siracusa divenne presto una delle poleis greche più ricche e potenti del Mediterraneo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Siracusa",
+        "url": "https://www.treccani.it/enciclopedia/siracusa_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta la data tradizionale del 735 a.C."
+      }
     },
     {
       "numero": 226,
@@ -88,12 +128,20 @@
       "corretta": "A",
       "curiosita": "con la caduta di Ninive l'impero assiro crollò in pochi anni: i suoi territori furono spartiti tra Babilonesi e Medi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Assiria",
+        "url": "https://www.treccani.it/enciclopedia/assiria_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 612 a.C.."
+      }
     },
     {
       "numero": 227,
       "epoca": "Antichità",
-      "titolo": "Tradizionale fondazione di Marsiglia (Massalia) da parte di coloni greci di Focea",
+      "titolo": "Fondazione di Marsiglia (Massalia) da parte di coloni greci di Focea",
       "opzioni": [
         "653 a.C.",
         "600 a.C.",
@@ -103,7 +151,15 @@
       "corretta": "B",
       "curiosita": "i Focesi erano navigatori celebri: da Massalia i Greci esplorarono la Gallia e le coste atlantiche.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Marsiglia",
+        "url": "https://www.treccani.it/enciclopedia/marsiglia_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca la fondazione intorno al 600 a.C."
+      }
     },
     {
       "numero": 228,
@@ -118,7 +174,15 @@
       "corretta": "A",
       "curiosita": "molti abitanti di Giuda furono deportati a Babilonia, dando inizio al cosiddetto esilio babilonese.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Tempio",
+        "url": "https://www.treccani.it/enciclopedia/tempio_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Distruzione di Gerusalemme e del tempio nel 586 a.C."
+      }
     },
     {
       "numero": 229,
@@ -133,7 +197,15 @@
       "corretta": "D",
       "curiosita": "da allora Roma fu guidata da due consoli eletti ogni anno, perché nessuno tenesse il potere da solo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Tarquinio il superbo",
+        "url": "https://www.treccani.it/enciclopedia/tarquinio-il-superbo",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Ultimo re di Roma, Tarquinio il Superbo (534-509 a.C. secondo la tradizione)."
+      }
     },
     {
       "numero": 230,
@@ -148,7 +220,15 @@
       "corretta": "C",
       "curiosita": "le XII Tavole furono le prime leggi scritte di Roma, esposte nel Foro perché tutti potessero leggerle.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Dodici tavole",
+        "url": "https://www.treccani.it/enciclopedia/dodici-tavole_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Data tradizionale: 451/450 a.C. (la voce riporta entrambe)."
+      }
     },
     {
       "numero": 231,
@@ -163,7 +243,15 @@
       "corretta": "A",
       "curiosita": "l'armata ateniese fu annientata a Siracusa: fu il colpo decisivo alla potenza di Atene nella guerra del Peloponneso.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La guerra del peloponneso",
+        "url": "https://www.treccani.it/enciclopedia/la-guerra-del-peloponneso_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 415 a.C.."
+      }
     },
     {
       "numero": 232,
@@ -178,7 +266,15 @@
       "corretta": "C",
       "curiosita": "Sparta impose ad Atene l'abbattimento delle Lunghe Mura e il regime oligarchico dei Trenta Tiranni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Il modello anomalo atene e la polis democratica",
+        "url": "https://www.treccani.it/enciclopedia/il-modello-anomalo-atene-e-la-polis-democratica_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 404 a.C.."
+      }
     },
     {
       "numero": 233,
@@ -193,7 +289,15 @@
       "corretta": "B",
       "curiosita": "secondo la leggenda le oche del Campidoglio svegliarono i Romani e salvarono la rocca dall'assalto notturno dei Galli.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Brenno",
+        "url": "https://www.treccani.it/enciclopedia/brenno_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 390 a.C.."
+      }
     },
     {
       "numero": 234,
@@ -208,12 +312,20 @@
       "corretta": "B",
       "curiosita": "i suoi allievi erano detti «peripatetici» perché usavano discutere passeggiando sotto i portici.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Il liceo storia di un luogo del sapere",
+        "url": "https://www.treccani.it/enciclopedia/il-liceo-storia-di-un-luogo-del-sapere_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 335 a.C.."
+      }
     },
     {
       "numero": 235,
       "epoca": "Antichità",
-      "titolo": "Pubblicazione degli Elementi di Euclide",
+      "titolo": "Euclide, attivo ad Alessandria intorno al 300 a.C., compone gli Elementi",
       "opzioni": [
         "360 a.C.",
         "300 a.C.",
@@ -223,12 +335,20 @@
       "corretta": "B",
       "curiosita": "gli «Elementi» sono rimasti per oltre due millenni il testo fondamentale per lo studio della geometria.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Euclide",
+        "url": "https://www.treccani.it/enciclopedia/euclide",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca Euclide ad Alessandria intorno al 300 a.C.; la data della composizione è approssimata."
+      }
     },
     {
       "numero": 236,
       "epoca": "Antichità",
-      "titolo": "Abolizione del nexum a Roma con la legge Petelia Papiria",
+      "titolo": "La legge Ortensia equipara i plebisciti alle leggi dello Stato",
       "opzioni": [
         "368 a.C.",
         "326 a.C.",
@@ -238,7 +358,15 @@
       "corretta": "C",
       "curiosita": "la legge vietò di ridurre in schiavitù per debiti i cittadini romani liberi.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L espansione della repubblica",
+        "url": "https://www.treccani.it/enciclopedia/l-espansione-della-repubblica_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Legge Ortensia varata nel 287 a.C. dopo un'altra secessione della plebe. (Corretta la carta precedente sul nexum: la voce data la legge Poetelia tra il 326 e il 313 a.C.)"
+      }
     },
     {
       "numero": 237,
@@ -253,7 +381,15 @@
       "corretta": "B",
       "curiosita": "da queste vittorie costose deriva l'espressione «vittoria di Pirro», per indicare un successo pagato a caro prezzo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L espansione della repubblica",
+        "url": "https://www.treccani.it/enciclopedia/l-espansione-della-repubblica_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 280 a.C.."
+      }
     },
     {
       "numero": 238,
@@ -268,7 +404,15 @@
       "corretta": "A",
       "curiosita": "Annibale tese un'imboscata alle legioni romane lungo le rive nebbiose del lago Trasimeno.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Lago trasimeno",
+        "url": "https://www.treccani.it/enciclopedia/lago-trasimeno_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 217 a.C.."
+      }
     },
     {
       "numero": 239,
@@ -283,7 +427,15 @@
       "corretta": "B",
       "curiosita": "secondo il racconto antico Archimede fu ucciso da un soldato romano mentre era assorto nei suoi calcoli geometrici.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Archimede",
+        "url": "https://www.treccani.it/enciclopedia/archimede",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 212 a.C.."
+      }
     },
     {
       "numero": 240,
@@ -298,7 +450,15 @@
       "corretta": "B",
       "curiosita": "Asdrubale portava in Italia i rinforzi per Annibale: la sua sconfitta chiuse ogni speranza dei Cartaginesi di vincere la guerra.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Metauro",
+        "url": "https://www.treccani.it/enciclopedia/metauro_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 207 a.C.."
+      }
     },
     {
       "numero": 241,
@@ -313,7 +473,15 @@
       "corretta": "C",
       "curiosita": "Gaio Mario riformò l'esercito romano aprendolo anche ai nullatenenti, che ricevevano paga ed equipaggiamento dallo Stato.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Teutoni",
+        "url": "https://www.treccani.it/enciclopedia/teutoni",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 102 a.C.."
+      }
     },
     {
       "numero": 242,
@@ -328,7 +496,15 @@
       "corretta": "C",
       "curiosita": "insieme alla vittoria di Aquae Sextiae dell'anno prima, chiuse definitivamente la minaccia di Cimbri e Teutoni sull'Italia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cimbri",
+        "url": "https://www.treccani.it/enciclopedia/cimbri",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia di Vercellae (Campi Raudi) del 101 a.C."
+      }
     },
     {
       "numero": 243,
@@ -343,7 +519,15 @@
       "corretta": "C",
       "curiosita": "Cicerone la sventò con le sue Catilinarie: i cospiratori furono giustiziati senza processo e quel gesto gli costò poi l'esilio.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Lucio sergio catilina",
+        "url": "https://www.treccani.it/enciclopedia/lucio-sergio-catilina_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Congiura di Catilina nel 63 a.C."
+      }
     },
     {
       "numero": 244,
@@ -358,12 +542,20 @@
       "corretta": "B",
       "curiosita": "il primo triumvirato non era una magistratura ufficiale, ma un accordo privato tra i tre uomini più potenti di Roma.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Gaio giulio cesare",
+        "url": "https://www.treccani.it/enciclopedia/gaio-giulio-cesare_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 60 a.C.."
+      }
     },
     {
       "numero": 245,
       "epoca": "Antichità",
-      "titolo": "Incendio della Biblioteca di Alessandria durante la guerra di Cesare in Egitto",
+      "titolo": "Incendio della Biblioteca di Alessandria durante la guerra di Cesare in Egitto (secondo la tradizione)",
       "opzioni": [
         "55 a.C.",
         "48 a.C.",
@@ -373,7 +565,15 @@
       "corretta": "B",
       "curiosita": "le cause e l'entità della distruzione sono ancora discusse: la biblioteca fu danneggiata più volte nel corso dei secoli.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dell' Arte Antica",
+        "voce": "Biblioteca",
+        "url": "https://www.treccani.it/enciclopedia/biblioteca_(Enciclopedia-dell'-Arte-Antica)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce afferma che la biblioteca deve essere andata distrutta nel 48 a.C.; l'entità della distruzione è discussa."
+      }
     },
     {
       "numero": 246,
@@ -388,7 +588,15 @@
       "corretta": "A",
       "curiosita": "il mese di agosto prende il nome da Augusto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Augusto il fondatore dell impero",
+        "url": "https://www.treccani.it/enciclopedia/augusto-il-fondatore-dell-impero_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 27 a.C.."
+      }
     },
     {
       "numero": 247,
@@ -403,7 +611,15 @@
       "corretta": "A",
       "curiosita": "dopo Teutoburgo Roma rinunciò a conquistare la Germania oltre il fiume Reno.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Selva di teutoburgo",
+        "url": "https://www.treccani.it/enciclopedia/selva-di-teutoburgo_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 9."
+      }
     },
     {
       "numero": 248,
@@ -418,7 +634,15 @@
       "corretta": "A",
       "curiosita": "accusato di aver partecipato alla congiura Pisoniana, morì aprendosi le vene secondo il modello di Socrate, come narra Tacito.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Lucio anneo seneca",
+        "url": "https://www.treccani.it/enciclopedia/lucio-anneo-seneca",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 65."
+      }
     },
     {
       "numero": 249,
@@ -433,12 +657,20 @@
       "corretta": "A",
       "curiosita": "dopo la morte di Nerone seguì il 69 d.C., noto come «l'anno dei quattro imperatori».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Nerone imperatore",
+        "url": "https://www.treccani.it/enciclopedia/nerone-imperatore_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 68."
+      }
     },
     {
       "numero": 250,
       "epoca": "Antichità",
-      "titolo": "Traiano conquista la Dacia",
+      "titolo": "Traiano riduce la Dacia a provincia romana",
       "opzioni": [
         "48",
         "106",
@@ -448,22 +680,38 @@
       "corretta": "B",
       "curiosita": "sotto Traiano l'Impero romano raggiunse la sua massima estensione territoriale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dell' Arte Antica",
+        "voce": "Dacia",
+        "url": "https://www.treccani.it/enciclopedia/dacia_(Enciclopedia-dell'-Arte-Antica)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce data la riduzione della Dacia a provincia al 106."
+      }
     },
     {
       "numero": 251,
-      "epoca": "Antichità",
-      "titolo": "Inaugurazione del Pantheon di Adriano a Roma (ricostruzione)",
+      "epoca": "Medioevo",
+      "titolo": "Il Pantheon di Roma viene trasformato in chiesa cristiana",
       "opzioni": [
-        "92",
-        "125",
-        "158",
-        "184"
+        "576",
+        "609",
+        "642",
+        "668"
       ],
       "corretta": "B",
       "curiosita": "la cupola in calcestruzzo non armato del Pantheon resta la più grande del mondo nel suo genere.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Pantheon",
+        "url": "https://www.treccani.it/enciclopedia/pantheon_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il Pantheon è consacrato come chiesa nel 609. (Carta precedente sull'edificio di Adriano sostituita: la voce non dà l'anno della ricostruzione.)"
+      }
     },
     {
       "numero": 252,
@@ -478,7 +726,15 @@
       "corretta": "A",
       "curiosita": "durante le campagne militari sul Danubio Marco Aurelio scrisse i «Colloqui con se stesso», capolavoro dello stoicismo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di filosofia",
+        "voce": "Marco aurelio",
+        "url": "https://www.treccani.it/enciclopedia/marco-aurelio_(Dizionario-di-filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 180."
+      }
     },
     {
       "numero": 253,
@@ -493,7 +749,15 @@
       "corretta": "C",
       "curiosita": "strangolato durante una congiura di palazzo, Commodo si era fatto celebrare come gladiatore ed «Ercole romano»; dopo di lui nel 193 si susseguirono cinque imperatori.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Publio elvio pertinace",
+        "url": "https://www.treccani.it/enciclopedia/publio-elvio-pertinace",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 192."
+      }
     },
     {
       "numero": 254,
@@ -508,7 +772,15 @@
       "corretta": "C",
       "curiosita": "Diocleziano riorganizzò l'Impero introducendo la tetrarchia, il governo diviso tra due Augusti e due Cesari.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Diocleziano",
+        "url": "https://www.treccani.it/enciclopedia/diocleziano_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 284."
+      }
     },
     {
       "numero": 255,
@@ -523,7 +795,15 @@
       "corretta": "A",
       "curiosita": "Costantinopoli oggi si chiama Istanbul e un tempo si chiamava Bisanzio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Costantinopoli",
+        "url": "https://www.treccani.it/enciclopedia/costantinopoli_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Inaugurazione di Costantinopoli l'11 maggio 330."
+      }
     },
     {
       "numero": 256,
@@ -538,7 +818,15 @@
       "corretta": "C",
       "curiosita": "Teodosio, morendo, lasciò l'Impero ai due figli: Arcadio in Oriente e Onorio in Occidente.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Impero bizantino",
+        "url": "https://www.treccani.it/enciclopedia/impero-bizantino_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 395."
+      }
     },
     {
       "numero": 257,
@@ -553,7 +841,15 @@
       "corretta": "C",
       "curiosita": "morì mentre i Vandali assediavano la città: la sua opera «La città di Dio» era nata come risposta al sacco di Roma del 410.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dell' Arte Medievale",
+        "voce": "Agostino di ippona santo",
+        "url": "https://www.treccani.it/enciclopedia/agostino-di-ippona-santo_(Enciclopedia-dell'-Arte-Medievale)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 430."
+      }
     },
     {
       "numero": 258,
@@ -568,7 +864,15 @@
       "corretta": "C",
       "curiosita": "a fermare Attila ai Campi Catalaunici fu una coalizione guidata dal generale romano Ezio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Campi catalaunici battaglia dei",
+        "url": "https://www.treccani.it/enciclopedia/campi-catalaunici-battaglia-dei",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 451."
+      }
     },
     {
       "numero": 259,
@@ -583,7 +887,15 @@
       "corretta": "D",
       "curiosita": "secondo la tradizione gli abitanti in fuga dalle invasioni diedero impulso ai primi insediamenti nella laguna di Venezia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Aquileia",
+        "url": "https://www.treccani.it/enciclopedia/aquileia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 452."
+      }
     },
     {
       "numero": 260,
@@ -598,7 +910,15 @@
       "corretta": "D",
       "curiosita": "dal comportamento dei Vandali nel 455 è derivato, secoli dopo, il termine «vandalismo».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Europa",
+        "url": "https://www.treccani.it/enciclopedia/europa",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 455."
+      }
     },
     {
       "numero": 261,
@@ -613,12 +933,20 @@
       "corretta": "A",
       "curiosita": "Teodorico scelse Ravenna come capitale del suo regno, arricchendola di celebri monumenti e mosaici.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Teodorico re degli ostrogoti",
+        "url": "https://www.treccani.it/enciclopedia/teodorico-re-degli-ostrogoti_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Teodorico elimina Odoacre nel 493."
+      }
     },
     {
       "numero": 262,
       "epoca": "Medioevo",
-      "titolo": "Pubblicazione definitiva del Corpus Iuris Civilis di Giustiniano",
+      "titolo": "Giustiniano pubblica l'edizione definitiva del Codice (Corpus iuris civilis)",
       "opzioni": [
         "487",
         "493",
@@ -628,12 +956,20 @@
       "corretta": "D",
       "curiosita": "la raccolta giuridica voluta da Giustiniano è alla base del diritto civile di gran parte dell'Europa moderna.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Corpus iuris civilis",
+        "url": "https://www.treccani.it/enciclopedia/corpus-iuris-civilis",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Seconda edizione del Codice nel 534."
+      }
     },
     {
       "numero": 263,
       "epoca": "Medioevo",
-      "titolo": "Inaugurazione della basilica di Santa Sofia a Costantinopoli",
+      "titolo": "Completata la basilica di Santa Sofia a Costantinopoli",
       "opzioni": [
         "516",
         "537",
@@ -643,7 +979,15 @@
       "corretta": "B",
       "curiosita": "la grande cupola di Santa Sofia, alta oltre 55 metri, fu un capolavoro dell'ingegneria bizantina.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Costantinopoli",
+        "url": "https://www.treccani.it/enciclopedia/costantinopoli_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta la costruzione tra il 532 e il 537."
+      }
     },
     {
       "numero": 264,
@@ -658,7 +1002,15 @@
       "corretta": "D",
       "curiosita": "la lotta contro il culto delle immagini sacre provocò gravi tensioni tra Costantinopoli e il papato di Roma.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Roma",
+        "url": "https://www.treccani.it/enciclopedia/roma",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 726."
+      }
     },
     {
       "numero": 265,
@@ -673,7 +1025,15 @@
       "corretta": "D",
       "curiosita": "con Pipino il Breve iniziò la dinastia carolingia, che prese il nome dal figlio Carlo Magno.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Pipino il breve",
+        "url": "https://www.treccani.it/enciclopedia/pipino-il-breve_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pipino il Breve re dei Franchi nel 751."
+      }
     },
     {
       "numero": 266,
@@ -688,7 +1048,15 @@
       "corretta": "B",
       "curiosita": "sotto gli Arabi Palermo divenne una delle città più grandi e ricche del Mediterraneo.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Italia",
+        "url": "https://www.treccani.it/enciclopedia/italia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 831."
+      }
     },
     {
       "numero": 267,
@@ -703,7 +1071,15 @@
       "corretta": "B",
       "curiosita": "con la caduta di Siracusa l'Emirato di Sicilia consolidò il controllo sull'isola, spostando il baricentro a Palermo.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Teodosio",
+        "url": "https://www.treccani.it/enciclopedia/teodosio_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 878."
+      }
     },
     {
       "numero": 268,
@@ -718,7 +1094,15 @@
       "corretta": "A",
       "curiosita": "Cluny divenne il centro di una vasta rete di monasteri riformati che dipendevano direttamente dal papa.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Cluniacensi",
+        "url": "https://www.treccani.it/enciclopedia/cluniacensi_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 910."
+      }
     },
     {
       "numero": 269,
@@ -733,22 +1117,38 @@
       "corretta": "D",
       "curiosita": "con Ugo Capeto iniziò la dinastia capetingia, che regnò in Francia in linea diretta o collaterale fino al 1848.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Francia",
+        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 987."
+      }
     },
     {
       "numero": 270,
       "epoca": "Medioevo",
-      "titolo": "Guido d'Arezzo inventa la notazione musicale moderna (do, re, mi...)",
+      "titolo": "Muore Guido d'Arezzo, a cui si attribuisce la solmisazione (ut, re, mi...)",
       "opzioni": [
-        "1025",
-        "1034",
-        "1041",
-        "1069"
+        "1050",
+        "1059",
+        "1066",
+        "1094"
       ],
       "corretta": "A",
-      "curiosita": "i nomi delle note derivano dalle sillabe iniziali dei versi di un inno a San Giovanni Battista.",
+      "curiosita": "il suo metodo per imparare le melodie a memoria diede origine ai nomi delle note musicali.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Guido monaco d arezzo",
+        "url": "https://www.treccani.it/enciclopedia/guido-monaco-d-arezzo",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce data la morte di Guido monaco d'Arezzo al 1050."
+      }
     },
     {
       "numero": 271,
@@ -763,7 +1163,15 @@
       "corretta": "D",
       "curiosita": "la conquista normanna di Palermo fu guidata da Roberto il Guiscardo e dal fratello Ruggero.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dell' Arte Medievale",
+        "voce": "Normanni",
+        "url": "https://www.treccani.it/enciclopedia/normanni_(Enciclopedia-dell'-Arte-Medievale)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1072."
+      }
     },
     {
       "numero": 272,
@@ -778,7 +1186,15 @@
       "corretta": "C",
       "curiosita": "il Domesday Book fu un grande censimento delle terre e dei beni del regno ordinato da Guglielmo il Conquistatore.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Gran bretagna",
+        "url": "https://www.treccani.it/enciclopedia/gran-bretagna_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1086."
+      }
     },
     {
       "numero": 273,
@@ -793,7 +1209,15 @@
       "corretta": "B",
       "curiosita": "l'Alma Mater Studiorum è considerata la più antica università del mondo occidentale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Bologna",
+        "url": "https://www.treccani.it/enciclopedia/bologna_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1088."
+      }
     },
     {
       "numero": 274,
@@ -808,7 +1232,15 @@
       "corretta": "B",
       "curiosita": "alla seconda crociata parteciparono per la prima volta due sovrani europei, Luigi VII di Francia e Corrado III di Germania.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Crociate",
+        "url": "https://www.treccani.it/enciclopedia/crociate_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1147."
+      }
     },
     {
       "numero": 275,
@@ -823,7 +1255,15 @@
       "corretta": "C",
       "curiosita": "con la Pace di Costanza l'imperatore riconobbe formalmente l'autonomia dei Comuni della Lega Lombarda.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Del carretto enrico i",
+        "url": "https://www.treccani.it/enciclopedia/del-carretto-enrico-i",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1183."
+      }
     },
     {
       "numero": 276,
@@ -838,7 +1278,15 @@
       "corretta": "D",
       "curiosita": "il «Liber Abaci» diffuse in Europa le cifre indo-arabe e lo zero, sostituendo progressivamente i numeri romani nei calcoli.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Federiciana",
+        "voce": "Pesi e misure",
+        "url": "https://www.treccani.it/enciclopedia/pesi-e-misure_(Federiciana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1202."
+      }
     },
     {
       "numero": 277,
@@ -853,7 +1301,15 @@
       "corretta": "B",
       "curiosita": "il movimento francescano portò un profondo rinnovamento spirituale legato alla povertà e alla predicazione.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dell' Arte Medievale",
+        "voce": "Francescani",
+        "url": "https://www.treccani.it/enciclopedia/francescani_(Enciclopedia-dell'-Arte-Medievale)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1209."
+      }
     },
     {
       "numero": 278,
@@ -868,7 +1324,15 @@
       "corretta": "A",
       "curiosita": "la vittoria cristiana a Las Navas de Tolosa segnò una svolta decisiva nel declino del dominio almohade in Spagna.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "I regni cristiani di spagna",
+        "url": "https://www.treccani.it/enciclopedia/i-regni-cristiani-di-spagna_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1212."
+      }
     },
     {
       "numero": 279,
@@ -883,7 +1347,15 @@
       "corretta": "D",
       "curiosita": "i principi russi, divisi dalle loro rivalità, furono travolti dall'esercito mongolo guidato da Jebe e Subedei.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Giorgio granduca di vladimir",
+        "url": "https://www.treccani.it/enciclopedia/giorgio-granduca-di-vladimir_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1223."
+      }
     },
     {
       "numero": 280,
@@ -898,7 +1370,15 @@
       "corretta": "B",
       "curiosita": "fu la prima università statale e laica d'Europa, voluta dall'imperatore per formare funzionari e giuristi.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Universita",
+        "url": "https://www.treccani.it/enciclopedia/universita_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1224."
+      }
     },
     {
       "numero": 281,
@@ -913,7 +1393,15 @@
       "corretta": "C",
       "curiosita": "l'impero lasciato dai suoi discendenti divenne il più vasto impero contiguo della storia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Turchi",
+        "url": "https://www.treccani.it/enciclopedia/turchi_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1227."
+      }
     },
     {
       "numero": 282,
@@ -928,7 +1416,15 @@
       "corretta": "B",
       "curiosita": "il complesso palaziale è celebre per le sue corti, i giochi d'acqua e le decorazioni geometriche.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Lo splendore islamico in europa la spagna islamica e mozaraba",
+        "url": "https://www.treccani.it/enciclopedia/lo-splendore-islamico-in-europa-la-spagna-islamica-e-mozaraba_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1238."
+      }
     },
     {
       "numero": 283,
@@ -943,12 +1439,20 @@
       "corretta": "C",
       "curiosita": "le cronache raccontano che il Tigri si tinse con l'inchiostro dei libri gettati nel fiume dai Mongoli.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Asia",
+        "url": "https://www.treccani.it/enciclopedia/asia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1258."
+      }
     },
     {
       "numero": 284,
       "epoca": "Medioevo",
-      "titolo": "Simone de Montfort convoca il primo Parlamento inglese con i rappresentanti delle città",
+      "titolo": "Simone de Montfort fa partecipare i rappresentanti delle città al Parlamento inglese",
       "opzioni": [
         "1265",
         "1295",
@@ -958,7 +1462,15 @@
       "corretta": "A",
       "curiosita": "nel 1295 il «Parlamento modello» di Edoardo I consolidò la formula con due rappresentanti per ogni borgo.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Simon de montfort",
+        "url": "https://www.treccani.it/enciclopedia/simon-de-montfort_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta il Parlamento del 1265 con la partecipazione dei rappresentanti delle città."
+      }
     },
     {
       "numero": 285,
@@ -973,7 +1485,15 @@
       "corretta": "D",
       "curiosita": "Tommaso d'Aquino conciliò la filosofia di Aristotele con la teologia cristiana nella sua «Summa Theologiae».",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Contributo italiano alla storia del Pensiero: Filosofia",
+        "voce": "Tommaso d aquino",
+        "url": "https://www.treccani.it/enciclopedia/tommaso-d-aquino_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1274."
+      }
     },
     {
       "numero": 286,
@@ -988,7 +1508,15 @@
       "corretta": "C",
       "curiosita": "la sconfitta della Meloria segnò l'inizio del declino marittimo della Repubblica di Pisa.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Genova",
+        "url": "https://www.treccani.it/enciclopedia/genova",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1284."
+      }
     },
     {
       "numero": 287,
@@ -1003,7 +1531,15 @@
       "corretta": "B",
       "curiosita": "il «Milione» di Marco Polo fu dettato a Rustichello da Pisa mentre erano prigionieri a Genova.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Marco polo",
+        "url": "https://www.treccani.it/enciclopedia/marco-polo_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1295."
+      }
     },
     {
       "numero": 288,
@@ -1018,7 +1554,15 @@
       "corretta": "B",
       "curiosita": "il racconto dei viaggi in Asia affascinò i lettori europei per secoli, pur mescolando dati reali e leggende.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "I grandi viaggiatori e la scoperta dell oriente",
+        "url": "https://www.treccani.it/enciclopedia/i-grandi-viaggiatori-e-la-scoperta-dell-oriente_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1298."
+      }
     },
     {
       "numero": 289,
@@ -1033,7 +1577,15 @@
       "corretta": "B",
       "curiosita": "il ciclo di affreschi di Giotto segnò una svolta decisiva nella pittura europea per spazio, espressività e naturalezza.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Giotto",
+        "url": "https://www.treccani.it/enciclopedia/giotto_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca gli affreschi tra il 1303 e il 1305; si usa il 1305, anno di completamento."
+      }
     },
     {
       "numero": 290,
@@ -1048,7 +1600,15 @@
       "corretta": "C",
       "curiosita": "l'ordine dei Templari fu poi sciolto ufficialmente nel 1312 da papa Clemente V.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Ordine dei templari",
+        "url": "https://www.treccani.it/enciclopedia/ordine-dei-templari",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1307."
+      }
     },
     {
       "numero": 291,
@@ -1063,7 +1623,15 @@
       "corretta": "C",
       "curiosita": "il papato rimase ad Avignone per quasi settant'anni.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Le citta dei papi roma e avignone",
+        "url": "https://www.treccani.it/enciclopedia/le-citta-dei-papi-roma-e-avignone_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1309."
+      }
     },
     {
       "numero": 292,
@@ -1078,7 +1646,15 @@
       "corretta": "A",
       "curiosita": "la vittoria di Morgarten consolidò la Confederazione elvetica nata nel 1291.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Leopoldo i d asburgo",
+        "url": "https://www.treccani.it/enciclopedia/leopoldo-i-d-asburgo_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1315."
+      }
     },
     {
       "numero": 293,
@@ -1093,7 +1669,15 @@
       "corretta": "B",
       "curiosita": "il suo passaggio al Cairo ebbe risonanza leggendaria per la grande quantità d'oro distribuita lungo il percorso.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Mondo dell'Archeologia",
+        "voce": "L africa subsahariana nel ii millennio d c",
+        "url": "https://www.treccani.it/enciclopedia/l-africa-subsahariana-nel-ii-millennio-d-c_(Il-Mondo-dell'Archeologia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1324."
+      }
     },
     {
       "numero": 294,
@@ -1108,7 +1692,15 @@
       "corretta": "B",
       "curiosita": "l'incoronazione poetica celebrò l'umanesimo e il rinnovato interesse per la cultura classica.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Contributo italiano alla storia del Pensiero: Filosofia",
+        "voce": "Francesco petrarca",
+        "url": "https://www.treccani.it/enciclopedia/francesco-petrarca_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1341."
+      }
     },
     {
       "numero": 295,
@@ -1123,12 +1715,20 @@
       "corretta": "C",
       "curiosita": "a Crécy gli arcieri inglesi con l'arco lungo decimarono i cavalieri francesi.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Crecy en ponthieu",
+        "url": "https://www.treccani.it/enciclopedia/crecy-en-ponthieu_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia di Crécy, 26 agosto 1346."
+      }
     },
     {
       "numero": 296,
       "epoca": "Medioevo",
-      "titolo": "Scoppio della rivolta dei Giacquerie in Francia durante la guerra dei Cent'anni",
+      "titolo": "Scoppia la Jacquerie, rivolta contadina in Francia durante la guerra dei Cent'anni",
       "opzioni": [
         "1328",
         "1358",
@@ -1138,7 +1738,15 @@
       "corretta": "B",
       "curiosita": "fu una violenta insurrezione contadina scoppiata nel nord della Francia.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Jacquerie",
+        "url": "https://www.treccani.it/enciclopedia/jacquerie_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce data la Jacquerie al 1358."
+      }
     },
     {
       "numero": 297,
@@ -1153,7 +1761,15 @@
       "corretta": "B",
       "curiosita": "durante lo Scisma d'Occidente a un certo punto ci furono tre papi contemporaneamente.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Scisma",
+        "url": "https://www.treccani.it/enciclopedia/scisma_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1378."
+      }
     },
     {
       "numero": 298,
@@ -1168,7 +1784,15 @@
       "corretta": "A",
       "curiosita": "la rivolta scoppiò contro una tassa personale imposta per finanziare la guerra con la Francia.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/inghilterra_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1381."
+      }
     },
     {
       "numero": 299,
@@ -1183,7 +1807,15 @@
       "corretta": "A",
       "curiosita": "a Grunwald vinsero Polonia e Lituania alleate contro i Cavalieri Teutonici.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Ladislao ii iagello granduca di lituania e poi re di polonia",
+        "url": "https://www.treccani.it/enciclopedia/ladislao-ii-iagello-granduca-di-lituania-e-poi-re-di-polonia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1410."
+      }
     },
     {
       "numero": 300,
@@ -1198,7 +1830,15 @@
       "corretta": "C",
       "curiosita": "pur mantenendo formalmente le istituzioni repubblicane, Cosimo controllò la politica fiorentina per trent'anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Cosimo de medici",
+        "url": "https://www.treccani.it/enciclopedia/cosimo-de-medici_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1434."
+      }
     },
     {
       "numero": 301,
@@ -1213,12 +1853,20 @@
       "corretta": "D",
       "curiosita": "la pace di Lodi garantì all'Italia circa quarant'anni di equilibrio, fino alla discesa di Carlo VIII nel 1494.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L equilibrio fra gli stati italiani",
+        "url": "https://www.treccani.it/enciclopedia/l-equilibrio-fra-gli-stati-italiani_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1454."
+      }
     },
     {
       "numero": 302,
       "epoca": "Età moderna",
-      "titolo": "Invenzione della stampa a caratteri mobili in Europa da parte di Gutenberg",
+      "titolo": "Gutenberg stampa la Bibbia a 42 linee, primo grande libro a caratteri mobili",
       "opzioni": [
         "1415",
         "1455",
@@ -1228,7 +1876,15 @@
       "corretta": "B",
       "curiosita": "la Bibbia a 42 linee stampata a Magonza aprì la strada alla diffusione rapida dei libri e della cultura.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Johann gutenberg",
+        "url": "https://www.treccani.it/enciclopedia/johann-gutenberg_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riferisce la Bibbia a 42 linee, terminata verso il 1455 insieme a Fust."
+      }
     },
     {
       "numero": 303,
@@ -1243,7 +1899,15 @@
       "corretta": "B",
       "curiosita": "la caduta dell'ultimo emirato musulmano della penisola iberica avvenne nello stesso anno del viaggio di Colombo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La spagna",
+        "url": "https://www.treccani.it/enciclopedia/la-spagna_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1492."
+      }
     },
     {
       "numero": 304,
@@ -1258,7 +1922,15 @@
       "corretta": "A",
       "curiosita": "la discesa di Carlo VIII ruppe l'equilibrio creato dalla Pace di Lodi del 1454.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Francia",
+        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1494."
+      }
     },
     {
       "numero": 305,
@@ -1273,12 +1945,20 @@
       "corretta": "C",
       "curiosita": "Leonardo portò con sé la Gioconda fino in Francia, dove fu acquistata dal re Francesco I.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – I classici della pittura",
+        "voce": "Leonardo da vinci se la pittura e scienzia",
+        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci-se-la-pittura-e-scienzia_(I-classici-della-pittura)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca la Gioconda tra il 1503 e il 1506; si usa la data di inizio."
+      }
     },
     {
       "numero": 306,
       "epoca": "Età moderna",
-      "titolo": "Michelangelo completa il David",
+      "titolo": "Il David di Michelangelo viene collocato davanti a Palazzo Vecchio",
       "opzioni": [
         "1482",
         "1504",
@@ -1288,7 +1968,15 @@
       "corretta": "B",
       "curiosita": "il David è alto circa 5 metri e fu scolpito da un unico blocco di marmo che altri scultori avevano abbandonato.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia machiavelliana",
+        "voce": "David",
+        "url": "https://www.treccani.it/enciclopedia/david_(Enciclopedia-machiavelliana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta la collocazione del David nel 1504."
+      }
     },
     {
       "numero": 307,
@@ -1303,7 +1991,15 @@
       "corretta": "A",
       "curiosita": "«Il Principe» fu composto durante l'esilio di Machiavelli all'Albergaccio, vicino a San Casciano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di filosofia",
+        "voce": "Niccolo machiavelli",
+        "url": "https://www.treccani.it/enciclopedia/niccolo-machiavelli_res-6702b180-a046-11e1-9b2f-d5ce3506d72e_(Dizionario-di-filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1513."
+      }
     },
     {
       "numero": 308,
@@ -1318,7 +2014,15 @@
       "corretta": "C",
       "curiosita": "a Marignano i fanti svizzeri subirono una sconfitta che pose fine al loro espansionismo in Italia.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Cesare fregoso",
+        "url": "https://www.treccani.it/enciclopedia/cesare-fregoso_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1515."
+      }
     },
     {
       "numero": 309,
@@ -1333,7 +2037,15 @@
       "corretta": "C",
       "curiosita": "Ariosto continuò a rivedere il poema fino all'edizione definitiva del 1532.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Ludovico ariosto",
+        "url": "https://www.treccani.it/enciclopedia/ludovico-ariosto_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1516."
+      }
     },
     {
       "numero": 310,
@@ -1348,7 +2060,15 @@
       "corretta": "B",
       "curiosita": "dove sorgeva Tenochtitlan, su un'isola in un lago, oggi c'è Città del Messico.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Hernan cortes",
+        "url": "https://www.treccani.it/enciclopedia/hernan-cortes_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1521."
+      }
     },
     {
       "numero": 311,
@@ -1363,7 +2083,15 @@
       "corretta": "C",
       "curiosita": "la cattura dell'imperatore Atahualpa aprì la strada al dominio spagnolo sulle Ande.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Peru",
+        "url": "https://www.treccani.it/enciclopedia/peru_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1532."
+      }
     },
     {
       "numero": 312,
@@ -1378,7 +2106,15 @@
       "corretta": "C",
       "curiosita": "la pace di Augusta stabilì che ogni principe tedesco scegliesse la religione del proprio territorio.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Pace di augusta",
+        "url": "https://www.treccani.it/enciclopedia/pace-di-augusta_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1555."
+      }
     },
     {
       "numero": 313,
@@ -1393,7 +2129,15 @@
       "corretta": "A",
       "curiosita": "il poema epico racconta la conquista cristiana di Gerusalemme durante la prima crociata.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – I Classici Ricciardi: Introduzioni",
+        "voce": "Torquato tasso poesie introduzione",
+        "url": "https://www.treccani.it/enciclopedia/torquato-tasso-poesie-introduzione_(I-Classici-Ricciardi:-Introduzioni)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1581."
+      }
     },
     {
       "numero": 314,
@@ -1408,7 +2152,15 @@
       "corretta": "C",
       "curiosita": "nell'inverno 1609-1610 la fame uccise la maggior parte dei coloni di Jamestown.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Stati uniti d america",
+        "url": "https://www.treccani.it/enciclopedia/stati-uniti-d-america",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1607."
+      }
     },
     {
       "numero": 315,
@@ -1423,22 +2175,38 @@
       "corretta": "D",
       "curiosita": "Richelieu rafforzò l'assolutismo monarchico in Francia e contrastò la potenza degli Asburgo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Armand jean du plessis de richelieu",
+        "url": "https://www.treccani.it/enciclopedia/armand-jean-du-plessis-de-richelieu_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Richelieu ministro dirigente dal 12 agosto 1624."
+      }
     },
     {
       "numero": 316,
       "epoca": "Età moderna",
-      "titolo": "Inizia in India la costruzione del Taj Mahal",
+      "titolo": "Fondazione della Royal Society a Londra",
       "opzioni": [
-        "1632",
-        "1651",
-        "1661",
-        "1674"
+        "1660",
+        "1666",
+        "1699",
+        "1705"
       ],
       "corretta": "A",
-      "curiosita": "l'imperatore mughal Shah Jahan fece erigere il mausoleo in marmo bianco per la moglie Mumtaz Mahal.",
-      "livello": 2,
-      "delicato": false
+      "curiosita": "Isaac Newton fu presidente della Royal Society per oltre vent'anni.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario delle Scienze Fisiche",
+        "voce": "Royal Society",
+        "url": "https://www.treccani.it/enciclopedia/royal-society_(Dizionario-delle-Scienze-Fisiche)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Fondazione della Royal Society nel 1660 (Gresham College)."
+      }
     },
     {
       "numero": 317,
@@ -1453,7 +2221,15 @@
       "corretta": "D",
       "curiosita": "Luigi XIV regnò 72 anni, il regno più lungo di un sovrano europeo.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Francia",
+        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1643."
+      }
     },
     {
       "numero": 318,
@@ -1468,7 +2244,15 @@
       "corretta": "C",
       "curiosita": "Masaniello guidò l'insurrezione popolare per dieci giorni prima di essere ucciso.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Napoli",
+        "url": "https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1647."
+      }
     },
     {
       "numero": 319,
@@ -1483,22 +2267,38 @@
       "corretta": "C",
       "curiosita": "il colonnato è formato da 284 colonne disposte su quattro file per simboleggiare l'abbraccio della Chiesa.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Arte barocca",
+        "url": "https://www.treccani.it/enciclopedia/arte-barocca_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1656."
+      }
     },
     {
       "numero": 320,
       "epoca": "Età moderna",
-      "titolo": "Inizia la costruzione della Reggia di Versailles per volere di Luigi XIV",
+      "titolo": "Luigi XIV trasferisce la corte nella Reggia di Versailles",
       "opzioni": [
-        "1661",
-        "1679",
         "1682",
-        "1715"
+        "1700",
+        "1703",
+        "1736"
       ],
       "corretta": "A",
       "curiosita": "il palazzo divenne il centro del potere assoluto del Re Sole e dell'etichetta di corte.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Reggia di versailles",
+        "url": "https://www.treccani.it/enciclopedia/reggia-di-versailles",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta Versailles residenza reale nel 1682."
+      }
     },
     {
       "numero": 321,
@@ -1513,7 +2313,15 @@
       "corretta": "D",
       "curiosita": "Rømer giunse a questa scoperta osservando le eclissi di Io, una delle lune di Giove.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della Scienza",
+        "voce": "La rivoluzione scientifica i protagonisti christiaan huygens",
+        "url": "https://www.treccani.it/enciclopedia/la-rivoluzione-scientifica-i-protagonisti-christiaan-huygens_(Storia-della-Scienza)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1676."
+      }
     },
     {
       "numero": 322,
@@ -1528,7 +2336,15 @@
       "corretta": "B",
       "curiosita": "i due grandi compositori barocchi nacquero a meno di un mese e a circa 130 chilometri di distanza in Germania.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Georg friedrich handel",
+        "url": "https://www.treccani.it/enciclopedia/georg-friedrich-handel",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1685."
+      }
     },
     {
       "numero": 323,
@@ -1543,7 +2359,15 @@
       "corretta": "D",
       "curiosita": "Guglielmo d'Orange e Maria salirono al trono inglese senza spargimenti di sangue, sostituendo Giacomo II.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Rivoluzione",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzione_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1688."
+      }
     },
     {
       "numero": 324,
@@ -1558,22 +2382,38 @@
       "corretta": "A",
       "curiosita": "con l'Atto di Unione nacque il Regno di Gran Bretagna.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/inghilterra_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1707."
+      }
     },
     {
       "numero": 325,
       "epoca": "Età moderna",
-      "titolo": "Bartolomeo Cristofori costruisce a Firenze il primo pianoforte",
+      "titolo": "Pace di Utrecht",
       "opzioni": [
-        "1676",
-        "1695",
-        "1709",
-        "1747"
+        "1698",
+        "1705",
+        "1713",
+        "1743"
       ],
       "corretta": "C",
-      "curiosita": "Cristofori lo chiamò «gravicembalo col piano e forte» perché poteva suonare sia piano che forte.",
-      "livello": 2,
-      "delicato": false
+      "curiosita": "con la pace di Utrecht la Sicilia passò ai Savoia, che la tennero solo per pochi anni.",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Utrecht",
+        "url": "https://www.treccani.it/enciclopedia/utrecht_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pace di Utrecht del 1713."
+      }
     },
     {
       "numero": 326,
@@ -1588,22 +2428,38 @@
       "corretta": "A",
       "curiosita": "il romanzo fu ispirato anche alla vera vicenda del marinaio scozzese Alexander Selkirk.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Narrare con la penna",
+        "url": "https://www.treccani.it/enciclopedia/narrare-con-la-penna_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1719."
+      }
     },
     {
       "numero": 327,
       "epoca": "Età moderna",
-      "titolo": "Antonio Vivaldi pubblica Le quattro stagioni",
+      "titolo": "Giordano Bruno viene arso sul rogo a Roma",
       "opzioni": [
-        "1725",
-        "1734",
-        "1745",
-        "1752"
+        "1566",
+        "1600",
+        "1623",
+        "1645"
       ],
-      "corretta": "A",
-      "curiosita": "i quattro concerti per violino erano accompagnati da sonetti esplicativi, forse scritti dallo stesso Vivaldi.",
+      "corretta": "B",
+      "curiosita": "Giordano Bruno fu arso a Roma in Campo de' Fiori, dove oggi sorge un suo monumento.",
       "livello": 2,
-      "delicato": false
+      "delicato": true,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Bruno, Giordano",
+        "url": "https://www.treccani.it/enciclopedia/giordano-bruno",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Filosofo (Nola 1548 – Roma 1600): condannato al rogo a Campo de' Fiori."
+      }
     },
     {
       "numero": 328,
@@ -1618,7 +2474,15 @@
       "corretta": "A",
       "curiosita": "dietro l'aspetto di racconto fantastico, il libro è una feroce satira della società e della politica inglese.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Jonathan swift",
+        "url": "https://www.treccani.it/enciclopedia/jonathan-swift_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1726."
+      }
     },
     {
       "numero": 329,
@@ -1633,7 +2497,15 @@
       "corretta": "D",
       "curiosita": "Linneo introdusse la nomenclatura binomia in latino ancora usata per classificare piante e animali.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Classificazione",
+        "url": "https://www.treccani.it/enciclopedia/classificazione_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1735."
+      }
     },
     {
       "numero": 330,
@@ -1648,12 +2520,20 @@
       "corretta": "B",
       "curiosita": "l'«Encyclopédie» arrivò a contenere oltre 70.000 voci.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L encyclopedie storia di un progetto filosofico",
+        "url": "https://www.treccani.it/enciclopedia/l-encyclopedie-storia-di-un-progetto-filosofico_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1751."
+      }
     },
     {
       "numero": 331,
       "epoca": "Età moderna",
-      "titolo": "Benjamin Franklin compie il celebre esperimento sull'elettricità dei fulmini",
+      "titolo": "Benjamin Franklin identifica il fulmine con una scintilla elettrica e inventa il parafulmine",
       "opzioni": [
         "1711",
         "1727",
@@ -1663,7 +2543,15 @@
       "corretta": "D",
       "curiosita": "dai suoi studi sull'elettricità atmosferica Franklin sviluppò il parafulmine.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Benjamin franklin",
+        "url": "https://www.treccani.it/enciclopedia/benjamin-franklin",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta l'esperimento sull'elettricità dei fulmini nel 1752."
+      }
     },
     {
       "numero": 332,
@@ -1678,7 +2566,15 @@
       "corretta": "D",
       "curiosita": "combattuta in Europa, America e Asia, è spesso definita dagli storici una sorta di prima guerra su scala mondiale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Arte della guerra",
+        "url": "https://www.treccani.it/enciclopedia/arte-della-guerra_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1756."
+      }
     },
     {
       "numero": 333,
@@ -1693,7 +2589,15 @@
       "corretta": "C",
       "curiosita": "Caterina la Grande regnò per 34 anni, ampliando l'Impero russo e intrattenendo rapporti con i filosofi illuministi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Russia",
+        "url": "https://www.treccani.it/enciclopedia/russia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1762."
+      }
     },
     {
       "numero": 334,
@@ -1708,7 +2612,15 @@
       "corretta": "A",
       "curiosita": "nel suo trattato Beccaria condannò la tortura e la pena di morte, influenzando le riforme penali europee.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Cesare beccaria",
+        "url": "https://www.treccani.it/enciclopedia/cesare-beccaria_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1764."
+      }
     },
     {
       "numero": 335,
@@ -1723,7 +2635,15 @@
       "corretta": "B",
       "curiosita": "l'unità di misura della potenza, il watt, prende il nome da James Watt.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Industria",
+        "url": "https://www.treccani.it/enciclopedia/industria_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1769."
+      }
     },
     {
       "numero": 336,
@@ -1738,7 +2658,15 @@
       "corretta": "A",
       "curiosita": "Cook chiamò Botany Bay il luogo del suo sbarco per l'abbondanza di piante nuove per i botanici.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Australia",
+        "url": "https://www.treccani.it/enciclopedia/australia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1770."
+      }
     },
     {
       "numero": 337,
@@ -1753,7 +2681,15 @@
       "corretta": "D",
       "curiosita": "il romanzo ebbe un successo fulmineo in tutta Europa e lanciò perfino la moda di vestirsi come il protagonista.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di filosofia",
+        "voce": "Johann wolfgang goethe",
+        "url": "https://www.treccani.it/enciclopedia/johann-wolfgang-goethe_res-ec3ae12e-a043-11e1-9b2f-d5ce3506d72e_(Dizionario-di-filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1774."
+      }
     },
     {
       "numero": 338,
@@ -1768,7 +2704,15 @@
       "corretta": "D",
       "curiosita": "i primi passeggeri di una mongolfiera furono una pecora, un'anatra e un gallo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Aeronautica",
+        "url": "https://www.treccani.it/enciclopedia/aeronautica",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1783."
+      }
     },
     {
       "numero": 339,
@@ -1783,7 +2727,15 @@
       "corretta": "D",
       "curiosita": "l'opera lirica su libretto di Lorenzo Da Ponte ebbe grande successo per la vivacità teatrale e musicale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Figaro",
+        "url": "https://www.treccani.it/enciclopedia/figaro",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1786."
+      }
     },
     {
       "numero": 340,
@@ -1798,7 +2750,15 @@
       "corretta": "D",
       "curiosita": "il documento proclamò i diritti naturali di libertà, proprietà, sicurezza e uguaglianza davanti alla legge.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Dichiarazione dei diritti dell uomo",
+        "url": "https://www.treccani.it/enciclopedia/dichiarazione-dei-diritti-dell-uomo_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1789."
+      }
     },
     {
       "numero": 341,
@@ -1813,12 +2773,20 @@
       "corretta": "D",
       "curiosita": "il Codice napoleonico abolì i privilegi feudali e influenzò i codici civili di molti Paesi europei, inclusa l'Italia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Codice",
+        "url": "https://www.treccani.it/enciclopedia/codice_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1804."
+      }
     },
     {
       "numero": 342,
       "epoca": "Ottocento",
-      "titolo": "Robert Fulton inaugura il primo servizio commerciale con battello a vapore",
+      "titolo": "Il battello a vapore Clermont di Robert Fulton compie il primo viaggio commerciale sul fiume Hudson",
       "opzioni": [
         "1796",
         "1800",
@@ -1828,7 +2796,15 @@
       "corretta": "D",
       "curiosita": "il battello «Clermont» navigò sul fiume Hudson tra New York e Albany.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Robert fulton",
+        "url": "https://www.treccani.it/enciclopedia/robert-fulton_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta il primo viaggio del Clermont nel 1807."
+      }
     },
     {
       "numero": 343,
@@ -1843,7 +2819,15 @@
       "corretta": "B",
       "curiosita": "la Grande Armata entrò in Russia con centinaia di migliaia di uomini e ne tornò una piccola parte.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Napoleone i bonaparte",
+        "url": "https://www.treccani.it/enciclopedia/napoleone-i-bonaparte_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Napoleone invade la Russia il 24 giugno 1812."
+      }
     },
     {
       "numero": 344,
@@ -1858,7 +2842,15 @@
       "corretta": "D",
       "curiosita": "Leopardi scrisse «L'infinito» a Recanati a soli 21 anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Giacomo leopardi",
+        "url": "https://www.treccani.it/enciclopedia/giacomo-leopardi_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "L'infinito composto nel 1819 (Dizionario biografico degli Italiani)."
+      }
     },
     {
       "numero": 345,
@@ -1873,7 +2865,15 @@
       "corretta": "C",
       "curiosita": "alla causa greca parteciparono molti volontari europei, tra cui il poeta inglese Lord Byron.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La questione d oriente",
+        "url": "https://www.treccani.it/enciclopedia/la-questione-d-oriente_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1821."
+      }
     },
     {
       "numero": 346,
@@ -1888,12 +2888,20 @@
       "corretta": "D",
       "curiosita": "ormai completamente sordo, Beethoven non sentì gli applausi del pubblico finché non fu voltato verso la platea.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Caroline unger",
+        "url": "https://www.treccani.it/enciclopedia/caroline-unger",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1824."
+      }
     },
     {
       "numero": 347,
       "epoca": "Ottocento",
-      "titolo": "Nicéphore Niépce realizza la prima fotografia permanente conservata",
+      "titolo": "Joseph Nicéphore Niépce ottiene la prima immagine fotografica stabile",
       "opzioni": [
         "1805",
         "1811",
@@ -1903,7 +2911,15 @@
       "corretta": "D",
       "curiosita": "per impressionare la lastra di peltro dalla finestra di casa sua occorse un'esposizione di molte ore.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Libro dell'Anno",
+        "voce": "Fotografia",
+        "url": "https://www.treccani.it/enciclopedia/fotografia_(Il-Libro-dell'Anno)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce Fotografia riporta che nel 1826 Niépce ottenne la prima immagine stabile."
+      }
     },
     {
       "numero": 348,
@@ -1918,7 +2934,15 @@
       "corretta": "D",
       "curiosita": "Manzoni riscrisse i «Promessi sposi» nel 1840 per avvicinarne la lingua al fiorentino colto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Alessandro manzoni",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-manzoni",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1827."
+      }
     },
     {
       "numero": 349,
@@ -1933,7 +2957,15 @@
       "corretta": "D",
       "curiosita": "il programma della Giovine Italia puntava a un'Italia unita, indipendente e repubblicana.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Giovine italia",
+        "url": "https://www.treccani.it/enciclopedia/giovine-italia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Fondazione della Giovine Italia nel 1831."
+      }
     },
     {
       "numero": 350,
@@ -1948,12 +2980,20 @@
       "corretta": "B",
       "curiosita": "tra le fiabe più celebri di Andersen ci sono «La sirenetta», «Il brutto anatroccolo» e «La regina delle nevi».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Libro dell'Anno",
+        "voce": "Favola",
+        "url": "https://www.treccani.it/enciclopedia/favola_(Il-Libro-dell'Anno)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1835."
+      }
     },
     {
       "numero": 351,
       "epoca": "Ottocento",
-      "titolo": "Samuel Morse trasmette il primo messaggio telegrafico tra Washington e Baltimora",
+      "titolo": "Samuel Morse trasmette il primo messaggio sulla linea telegrafica (24 maggio)",
       "opzioni": [
         "1835",
         "1844",
@@ -1963,7 +3003,15 @@
       "corretta": "B",
       "curiosita": "il primo messaggio inviato col telegrafo di Morse fu «What hath God wrought».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Comunicare il telegrafo e il telefono",
+        "url": "https://www.treccani.it/enciclopedia/comunicare-il-telegrafo-e-il-telefono_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta il primo messaggio il 24 maggio 1844. Le città collegate sono state tolte dal testo della carta per evitare imprecisioni."
+      }
     },
     {
       "numero": 352,
@@ -1978,7 +3026,15 @@
       "corretta": "B",
       "curiosita": "Nettuno fu il primo pianeta individuato grazie a calcoli matematici prima ancora di essere osservato al telescopio.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Pianeta nettuno",
+        "url": "https://www.treccani.it/enciclopedia/pianeta-nettuno_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1846."
+      }
     },
     {
       "numero": 353,
@@ -1993,7 +3049,15 @@
       "corretta": "C",
       "curiosita": "le insurrezioni coinvolsero Parigi, Vienna, Berlino, Budapest e molte città italiane.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Rivoluzioni del 1848",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzioni-del-1848_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Rivoluzioni del 1848."
+      }
     },
     {
       "numero": 354,
@@ -2008,7 +3072,15 @@
       "corretta": "C",
       "curiosita": "decine di migliaia di cercatori d'oro, chiamati «forty-niners», raggiunsero la California nel 1849.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Far west",
+        "url": "https://www.treccani.it/enciclopedia/far-west_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1849."
+      }
     },
     {
       "numero": 355,
@@ -2023,7 +3095,15 @@
       "corretta": "C",
       "curiosita": "al momento della pubblicazione «Moby Dick» fu un insuccesso commerciale e venne rivalutato solo nel Novecento.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Herman melville",
+        "url": "https://www.treccani.it/enciclopedia/herman-melville_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1851."
+      }
     },
     {
       "numero": 356,
@@ -2038,7 +3118,15 @@
       "corretta": "B",
       "curiosita": "impressionato dai feriti abbandonati dopo la battaglia di Solferino, Henry Dunant ebbe l'idea della Croce Rossa.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "San martino della battaglia",
+        "url": "https://www.treccani.it/enciclopedia/san-martino-della-battaglia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1859."
+      }
     },
     {
       "numero": 357,
@@ -2053,7 +3141,15 @@
       "corretta": "D",
       "curiosita": "la guerra civile americana fece circa 620.000 morti: fu la più sanguinosa della storia degli Stati Uniti.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Guerra",
+        "url": "https://www.treccani.it/enciclopedia/guerra_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1861."
+      }
     },
     {
       "numero": 358,
@@ -2068,7 +3164,15 @@
       "corretta": "A",
       "curiosita": "l'uscita del romanzo era così attesa che gli operai parigini si tassavano per comprarne insieme una copia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Victor hugo",
+        "url": "https://www.treccani.it/enciclopedia/victor-hugo_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1862."
+      }
     },
     {
       "numero": 359,
@@ -2083,7 +3187,15 @@
       "corretta": "D",
       "curiosita": "i primi convogli della metropolitana di Londra erano trainati da locomotive a vapore.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Londra e new york",
+        "url": "https://www.treccani.it/enciclopedia/londra-e-new-york_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1863."
+      }
     },
     {
       "numero": 360,
@@ -2098,12 +3210,20 @@
       "corretta": "A",
       "curiosita": "l'autore, Charles Dodgson, era un matematico di Oxford e inventò la storia per la piccola Alice Liddell.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Letteratura per ragazzi",
+        "url": "https://www.treccani.it/enciclopedia/letteratura-per-ragazzi_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1865."
+      }
     },
     {
       "numero": 361,
       "epoca": "Ottocento",
-      "titolo": "Terza guerra d'indipendenza: il Veneto passa all'Italia",
+      "titolo": "Terza guerra d'indipendenza: Venezia e il Veneto passano all'Italia",
       "opzioni": [
         "1866",
         "1873",
@@ -2113,7 +3233,15 @@
       "corretta": "A",
       "curiosita": "il Veneto fu ceduto dall'Austria alla Francia, che lo consegnò all'Italia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Risorgimento",
+        "url": "https://www.treccani.it/enciclopedia/risorgimento_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Terza guerra d'indipendenza e annessione di Venezia nel 1866."
+      }
     },
     {
       "numero": 362,
@@ -2128,7 +3256,15 @@
       "corretta": "B",
       "curiosita": "dopo la morte di Marx, i volumi successivi del «Capitale» furono pubblicati da Friedrich Engels.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Karl marx",
+        "url": "https://www.treccani.it/enciclopedia/karl-marx",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Primo libro del Capitale pubblicato nel 1867."
+      }
     },
     {
       "numero": 363,
@@ -2143,7 +3279,15 @@
       "corretta": "B",
       "curiosita": "Mendeleev lasciò caselle vuote nella tavola periodica per elementi ancora sconosciuti, e li previde correttamente.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della Scienza",
+        "voce": "L ottocento chimica la classificazione degli elementi",
+        "url": "https://www.treccani.it/enciclopedia/l-ottocento-chimica-la-classificazione-degli-elementi_(Storia-della-Scienza)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1869."
+      }
     },
     {
       "numero": 364,
@@ -2158,7 +3302,15 @@
       "corretta": "D",
       "curiosita": "l'opera debuttò al Cairo nel dicembre 1871 con scenografie e costumi di grande fasto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Libro dell'Anno",
+        "voce": "Sfida tra verdi e wagner",
+        "url": "https://www.treccani.it/enciclopedia/sfida-tra-verdi-e-wagner_(Il-Libro-dell'Anno)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1871."
+      }
     },
     {
       "numero": 365,
@@ -2173,7 +3325,15 @@
       "corretta": "B",
       "curiosita": "il nome «Impressionismo» nacque da una critica ironica al dipinto di Monet «Impressione, levar del sole».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Impressionismo",
+        "url": "https://www.treccani.it/enciclopedia/impressionismo_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1874."
+      }
     },
     {
       "numero": 366,
@@ -2188,7 +3348,15 @@
       "corretta": "C",
       "curiosita": "a Little Bighorn il generale Custer morì insieme a circa 200 soldati.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "George armstrong custer",
+        "url": "https://www.treccani.it/enciclopedia/george-armstrong-custer",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia di Little Bighorn, 1876."
+      }
     },
     {
       "numero": 367,
@@ -2203,12 +3371,20 @@
       "corretta": "D",
       "curiosita": "nella prima versione di Collodi Pinocchio moriva impiccato: il finale fu poi cambiato.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La letteratura per l infanzia",
+        "url": "https://www.treccani.it/enciclopedia/la-letteratura-per-l-infanzia_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1881."
+      }
     },
     {
       "numero": 368,
       "epoca": "Ottocento",
-      "titolo": "inizio dei lavori di costruzione della Sagrada Família a Barcellona",
+      "titolo": "Inizio dei lavori di costruzione della Sagrada Família a Barcellona",
       "opzioni": [
         "1838",
         "1865",
@@ -2218,7 +3394,15 @@
       "corretta": "D",
       "curiosita": "Antoni Gaudí assunse la guida del cantiere l'anno successivo trasformandolo nell'opera della sua vita.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia della Matematica",
+        "voce": "Architettura e matematica",
+        "url": "https://www.treccani.it/enciclopedia/architettura-e-matematica_(Enciclopedia-della-Matematica)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'avvio dei lavori nel 1882."
+      }
     },
     {
       "numero": 369,
@@ -2233,7 +3417,15 @@
       "corretta": "A",
       "curiosita": "al momento dell'apertura era il ponte sospeso più lungo del mondo e il primo con cavi d'acciaio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "New york",
+        "url": "https://www.treccani.it/enciclopedia/new-york_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1883."
+      }
     },
     {
       "numero": 370,
@@ -2248,7 +3440,15 @@
       "corretta": "C",
       "curiosita": "il primo paziente salvato fu il giovane Joseph Meister, morso da un cane rabbioso.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Vaccino",
+        "url": "https://www.treccani.it/enciclopedia/vaccino_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Primo vaccino antirabbico umano di Pasteur nel 1885."
+      }
     },
     {
       "numero": 371,
@@ -2263,22 +3463,38 @@
       "corretta": "A",
       "curiosita": "la Statua della Libertà, dono della Francia, è alta circa 93 metri compreso il piedistallo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Frederic auguste bartholdi",
+        "url": "https://www.treccani.it/enciclopedia/frederic-auguste-bartholdi",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Statua della Libertà di Bartholdi inaugurata nel 1886."
+      }
     },
     {
       "numero": 372,
       "epoca": "Ottocento",
-      "titolo": "Vincent van Gogh dipinge La notte stellata",
+      "titolo": "Inizia l'affare Dreyfus in Francia",
       "opzioni": [
-        "1871",
-        "1889",
-        "1903",
-        "1911"
+        "1883",
+        "1886",
+        "1892",
+        "1894"
       ],
-      "corretta": "B",
-      "curiosita": "van Gogh dipinse il quadro dalla finestra della sua stanza nell'ospedale di Saint-Rémy-de-Provence.",
-      "livello": 1,
-      "delicato": false
+      "corretta": "D",
+      "curiosita": "il caso Dreyfus fu denunciato da Émile Zola con il celebre articolo «J'accuse».",
+      "livello": 3,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Dreyfus, Alfred",
+        "url": "https://www.treccani.it/enciclopedia/alfred-dreyfus_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'inizio dell'affare Dreyfus nell'autunno 1894."
+      }
     },
     {
       "numero": 373,
@@ -2293,7 +3509,15 @@
       "corretta": "A",
       "curiosita": "il romanzo divenne uno dei testi più rappresentativi dell'estetismo tardo-ottocentesco.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Oscar wilde",
+        "url": "https://www.treccani.it/enciclopedia/oscar-wilde_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1890."
+      }
     },
     {
       "numero": 374,
@@ -2308,7 +3532,15 @@
       "corretta": "B",
       "curiosita": "fu il primo Paese al mondo a riconoscere a tutte le donne il diritto di voto nelle elezioni nazionali.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L europa australe australia nuova zelanda sud africa",
+        "url": "https://www.treccani.it/enciclopedia/l-europa-australe-australia-nuova-zelanda-sud-africa_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1893."
+      }
     },
     {
       "numero": 375,
@@ -2323,7 +3555,15 @@
       "corretta": "D",
       "curiosita": "la prima radiografia di Röntgen fu quella della mano di sua moglie, con l'anello.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La tavola periodica degli elementi",
+        "url": "https://www.treccani.it/enciclopedia/la-tavola-periodica-degli-elementi_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1895."
+      }
     },
     {
       "numero": 376,
@@ -2338,7 +3578,15 @@
       "corretta": "C",
       "curiosita": "dopo Adua l'Etiopia restò indipendente per quarant'anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Adua",
+        "url": "https://www.treccani.it/enciclopedia/adua_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1896."
+      }
     },
     {
       "numero": 377,
@@ -2353,7 +3601,15 @@
       "corretta": "D",
       "curiosita": "Marie Curie è l'unica persona ad aver vinto il Nobel in due scienze diverse: fisica e chimica.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La tavola periodica degli elementi",
+        "url": "https://www.treccani.it/enciclopedia/la-tavola-periodica-degli-elementi_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1898."
+      }
     },
     {
       "numero": 378,
@@ -2368,7 +3624,15 @@
       "corretta": "D",
       "curiosita": "il libro uscì in realtà nel novembre 1899 ma l'editore stampò sul frontespizio la data del nuovo secolo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di filosofia",
+        "voce": "Sigmund freud",
+        "url": "https://www.treccani.it/enciclopedia/sigmund-freud_res-3853e2bf-a043-11e1-9b2f-d5ce3506d72e_(Dizionario-di-filosofia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1900."
+      }
     },
     {
       "numero": 379,
@@ -2383,7 +3647,15 @@
       "corretta": "D",
       "curiosita": "i primi premi furono consegnati a Stoccolma e Oslo il 10 dicembre, anniversario della morte di Alfred Nobel.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Alfred bernhard nobel",
+        "url": "https://www.treccani.it/enciclopedia/alfred-bernhard-nobel",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Primi premi Nobel assegnati nel 1901."
+      }
     },
     {
       "numero": 380,
@@ -2398,7 +3670,15 @@
       "corretta": "D",
       "curiosita": "la celebre scena del razzo nell'occhio della Luna è una delle immagini più iconiche del cinema muto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia della Matematica",
+        "voce": "Cinema e matematica",
+        "url": "https://www.treccani.it/enciclopedia/cinema-e-matematica_(Enciclopedia-della-Matematica)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1902."
+      }
     },
     {
       "numero": 381,
@@ -2413,7 +3693,15 @@
       "corretta": "D",
       "curiosita": "nel 1905 Einstein pubblicò anche i lavori sull'effetto fotoelettrico e sul moto browniano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La fisica",
+        "url": "https://www.treccani.it/enciclopedia/la-fisica_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1905."
+      }
     },
     {
       "numero": 382,
@@ -2428,7 +3716,15 @@
       "corretta": "A",
       "curiosita": "il quadro è considerato l'opera che aprì la strada al Cubismo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Cubismo",
+        "url": "https://www.treccani.it/enciclopedia/cubismo_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1907."
+      }
     },
     {
       "numero": 383,
@@ -2443,7 +3739,15 @@
       "corretta": "D",
       "curiosita": "la prima edizione del Giro d'Italia fu vinta da Luigi Ganna.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Giro d italia",
+        "url": "https://www.treccani.it/enciclopedia/giro-d-italia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Primo Giro d'Italia nel 1909."
+      }
     },
     {
       "numero": 384,
@@ -2458,7 +3762,15 @@
       "corretta": "C",
       "curiosita": "durante questo conflitto l'esercito italiano effettuò il primo bombardamento aereo della storia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Cesare ame",
+        "url": "https://www.treccani.it/enciclopedia/cesare-ame_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1911."
+      }
     },
     {
       "numero": 385,
@@ -2473,7 +3785,15 @@
       "corretta": "C",
       "curiosita": "l'ultimo imperatore Pu Yi abdicò a soli sei anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Sun yat sen",
+        "url": "https://www.treccani.it/enciclopedia/sun-yat-sen_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Proclamazione della Repubblica di Cina nel 1912."
+      }
     },
     {
       "numero": 386,
@@ -2488,7 +3808,15 @@
       "corretta": "B",
       "curiosita": "l'Italia entrò in guerra il 24 maggio 1915, dopo il Patto di Londra firmato in segreto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La prima guerra mondiale",
+        "url": "https://www.treccani.it/enciclopedia/la-prima-guerra-mondiale_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Intervento italiano nella Grande Guerra nel maggio 1915."
+      }
     },
     {
       "numero": 387,
@@ -2503,7 +3831,15 @@
       "corretta": "D",
       "curiosita": "durata circa dieci mesi, Verdun fu una delle battaglie più lunghe e sanguinose del fronte occidentale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Battaglia di verdun",
+        "url": "https://www.treccani.it/enciclopedia/battaglia-di-verdun_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1916."
+      }
     },
     {
       "numero": 388,
@@ -2518,7 +3854,15 @@
       "corretta": "A",
       "curiosita": "guidati da Lenin, i bolscevichi rovesciarono il governo provvisorio e avviarono la nascita dello Stato sovietico.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Russia",
+        "url": "https://www.treccani.it/enciclopedia/russia_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1917."
+      }
     },
     {
       "numero": 389,
@@ -2533,7 +3877,15 @@
       "corretta": "D",
       "curiosita": "il Bauhaus rivoluzionò il design, l'architettura e le arti applicate del Novecento.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia del Novecento",
+        "voce": "Architettura",
+        "url": "https://www.treccani.it/enciclopedia/architettura_(Enciclopedia-del-Novecento)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1919."
+      }
     },
     {
       "numero": 390,
@@ -2548,7 +3900,15 @@
       "corretta": "A",
       "curiosita": "dopo la morte di Lenin si aprì nella dirigenza sovietica lo scontro per la successione tra Stalin e Trockij.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Vladimir vladimirovic majakovskij",
+        "url": "https://www.treccani.it/enciclopedia/vladimir-vladimirovic-majakovskij_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1924."
+      }
     },
     {
       "numero": 391,
@@ -2563,12 +3923,20 @@
       "corretta": "D",
       "curiosita": "con quel discorso Mussolini si assunse la responsabilità politica e morale del delitto Matteotti.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Benito mussolini",
+        "url": "https://www.treccani.it/enciclopedia/benito-mussolini_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1925."
+      }
     },
     {
       "numero": 392,
       "epoca": "Novecento",
-      "titolo": "Grazia Deledda vince il Premio Nobel per la letteratura",
+      "titolo": "Grazia Deledda vince il Premio Nobel per la letteratura (anno di riferimento del premio)",
       "opzioni": [
         "1926",
         "1931",
@@ -2578,7 +3946,15 @@
       "corretta": "A",
       "curiosita": "la scrittrice sarda fu la prima donna italiana a ricevere il Premio Nobel.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario Biografico",
+        "voce": "Grazia deledda",
+        "url": "https://www.treccani.it/enciclopedia/grazia-deledda_(Dizionario-Biografico)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il Dizionario biografico riporta il Nobel assegnato per il 1926 (attribuzione del 10 settembre 1927)."
+      }
     },
     {
       "numero": 393,
@@ -2593,7 +3969,15 @@
       "corretta": "A",
       "curiosita": "Fleming scoprì la penicillina per caso, da una muffa che aveva contaminato una piastra di batteri.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Le terapie mediche sulfamidici e antibiotici",
+        "url": "https://www.treccani.it/enciclopedia/le-terapie-mediche-sulfamidici-e-antibiotici_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1928."
+      }
     },
     {
       "numero": 394,
@@ -2608,7 +3992,15 @@
       "corretta": "D",
       "curiosita": "il crollo di Wall Street iniziò il «giovedì nero», il 24 ottobre 1929.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Crisi economica",
+        "url": "https://www.treccani.it/enciclopedia/crisi-economica",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1929."
+      }
     },
     {
       "numero": 395,
@@ -2623,7 +4015,15 @@
       "corretta": "C",
       "curiosita": "classificato per 76 anni come nono pianeta del Sistema Solare, Plutone è stato riclassificato pianeta nano nel 2006.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Plutone",
+        "url": "https://www.treccani.it/enciclopedia/plutone",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Scoperta di Plutone nel 1930."
+      }
     },
     {
       "numero": 396,
@@ -2638,7 +4038,15 @@
       "corretta": "D",
       "curiosita": "Hitler fu nominato cancelliere legalmente dal presidente Hindenburg.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Arte e politica nella germania fra le due guerre",
+        "url": "https://www.treccani.it/enciclopedia/arte-e-politica-nella-germania-fra-le-due-guerre_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1933."
+      }
     },
     {
       "numero": 397,
@@ -2653,7 +4061,15 @@
       "corretta": "C",
       "curiosita": "ai Mondiali del 1934, giocati in Italia, la finale con la Cecoslovacchia fu decisa ai tempi supplementari.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dello Sport",
+        "voce": "Calcio la storia del calcio",
+        "url": "https://www.treccani.it/enciclopedia/calcio-la-storia-del-calcio_(Enciclopedia-dello-Sport)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1934."
+      }
     },
     {
       "numero": 398,
@@ -2668,7 +4084,15 @@
       "corretta": "D",
       "curiosita": "in risposta all'aggressione, la Società delle Nazioni impose sanzioni economiche all'Italia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Italia",
+        "url": "https://www.treccani.it/enciclopedia/italia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1935."
+      }
     },
     {
       "numero": 399,
@@ -2683,7 +4107,15 @@
       "corretta": "A",
       "curiosita": "alle Olimpiadi di Berlino Jesse Owens vinse quattro medaglie d'oro.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dello Sport",
+        "voce": "Olimpiadi estive berlino 1936",
+        "url": "https://www.treccani.it/enciclopedia/olimpiadi-estive-berlino-1936_(Enciclopedia-dello-Sport)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1936."
+      }
     },
     {
       "numero": 400,
@@ -2698,7 +4130,15 @@
       "corretta": "C",
       "curiosita": "gli Stati Uniti dichiararono guerra al Giappone il giorno dopo l'attacco a Pearl Harbor.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Pearl harbor",
+        "url": "https://www.treccani.it/enciclopedia/pearl-harbor_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1941."
+      }
     },
     {
       "numero": 401,
@@ -2713,7 +4153,15 @@
       "corretta": "D",
       "curiosita": "la battaglia di Stalingrado segnò la svolta decisiva della Seconda guerra mondiale sul fronte orientale.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "La seconda guerra mondiale",
+        "url": "https://www.treccani.it/enciclopedia/la-seconda-guerra-mondiale_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1943."
+      }
     },
     {
       "numero": 402,
@@ -2728,7 +4176,15 @@
       "corretta": "D",
       "curiosita": "il 25 aprile è festa nazionale in Italia e ricorda l'insurrezione generale nel Nord.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "La resistenza",
+        "url": "https://www.treccani.it/enciclopedia/la-resistenza_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Liberazione dell'Italia, 25-26 aprile 1945."
+      }
     },
     {
       "numero": 403,
@@ -2743,7 +4199,15 @@
       "corretta": "D",
       "curiosita": "il diario fu curato e pubblicato dal padre Otto Frank, unico sopravvissuto della famiglia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Anna frank",
+        "url": "https://www.treccani.it/enciclopedia/anna-frank_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Prima pubblicazione del diario di Anna Frank nel 1947."
+      }
     },
     {
       "numero": 404,
@@ -2758,7 +4222,15 @@
       "corretta": "B",
       "curiosita": "lo Stato di Israele fu proclamato a Tel Aviv da David Ben-Gurion il 14 maggio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Israele",
+        "url": "https://www.treccani.it/enciclopedia/israele_res-06131ae1-87e8-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1948."
+      }
     },
     {
       "numero": 405,
@@ -2773,7 +4245,15 @@
       "corretta": "C",
       "curiosita": "Mao proclamò la Repubblica Popolare Cinese dalla Porta della Pace Celeste, a Pechino, il 1° ottobre.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Letteratura",
+        "url": "https://www.treccani.it/enciclopedia/letteratura_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1949."
+      }
     },
     {
       "numero": 406,
@@ -2788,7 +4268,15 @@
       "corretta": "C",
       "curiosita": "Elisabetta apprese della morte del padre re Giorgio VI mentre si trovava in viaggio in Kenya.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Elisabetta ii regina del regno unito di gran bretagna e irlanda del nord",
+        "url": "https://www.treccani.it/enciclopedia/elisabetta-ii-regina-del-regno-unito-di-gran-bretagna-e-irlanda-del-nord_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Elisabetta II regina dal 1952."
+      }
     },
     {
       "numero": 407,
@@ -2803,7 +4291,15 @@
       "corretta": "D",
       "curiosita": "alla scoperta del DNA contribuì anche la «fotografia 51» di Rosalind Franklin.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Meccanicismo e vitalismo",
+        "url": "https://www.treccani.it/enciclopedia/meccanicismo-e-vitalismo_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1953."
+      }
     },
     {
       "numero": 408,
@@ -2818,7 +4314,15 @@
       "corretta": "C",
       "curiosita": "l'alleanza militare tra l'Unione Sovietica e i Paesi dell'Europa orientale fu creata in risposta all'ingresso della Germania Ovest nella NATO.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Il comecon e il patto di varsavia",
+        "url": "https://www.treccani.it/enciclopedia/il-comecon-e-il-patto-di-varsavia_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1955."
+      }
     },
     {
       "numero": 409,
@@ -2833,12 +4337,20 @@
       "corretta": "D",
       "curiosita": "i Trattati di Roma furono firmati in Campidoglio il 25 marzo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "L identita europea",
+        "url": "https://www.treccani.it/enciclopedia/l-identita-europea_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1957."
+      }
     },
     {
       "numero": 410,
       "epoca": "Novecento",
-      "titolo": "Debutta la bambola Barbie alla Fiera del Giocattolo di New York",
+      "titolo": "Debutta la bambola Barbie",
       "opzioni": [
         "1948",
         "1952",
@@ -2848,7 +4360,15 @@
       "corretta": "D",
       "curiosita": "Barbie fu ideata da Ruth Handler prendendo il nome dalla figlia Barbara.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Barbie",
+        "url": "https://www.treccani.it/enciclopedia/barbie",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce riporta il lancio di Barbie nel 1959."
+      }
     },
     {
       "numero": 411,
@@ -2863,7 +4383,15 @@
       "corretta": "C",
       "curiosita": "alle Olimpiadi di Roma il maratoneta etiope Abebe Bikila vinse correndo a piedi nudi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dello Sport",
+        "voce": "Olimpiadi estive roma 1960",
+        "url": "https://www.treccani.it/enciclopedia/olimpiadi-estive-roma-1960_(Enciclopedia-dello-Sport)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1960."
+      }
     },
     {
       "numero": 412,
@@ -2878,7 +4406,15 @@
       "corretta": "B",
       "curiosita": "il Muro di Berlino fu costruito nella notte tra il 12 e il 13 agosto.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia dei ragazzi",
+        "voce": "Muro di berlino",
+        "url": "https://www.treccani.it/enciclopedia/muro-di-berlino_(Enciclopedia-dei-ragazzi)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1961."
+      }
     },
     {
       "numero": 413,
@@ -2893,7 +4429,15 @@
       "corretta": "A",
       "curiosita": "il discorso fu tenuto sui gradini del Lincoln Memorial davanti a circa 250.000 persone.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "King martin luther jr",
+        "url": "https://www.treccani.it/enciclopedia/king-martin-luther-jr_(Dizionario-di-Storia)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1963."
+      }
     },
     {
       "numero": 414,
@@ -2908,7 +4452,15 @@
       "corretta": "C",
       "curiosita": "il movimento mobilitò le Guardie Rosse e sconvolse per dieci anni la società e la cultura cinese.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
+        "voce": "Mao zedong e la rivoluzione culturale",
+        "url": "https://www.treccani.it/enciclopedia/mao-zedong-e-la-rivoluzione-culturale_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1966."
+      }
     },
     {
       "numero": 415,
@@ -2923,7 +4475,15 @@
       "corretta": "B",
       "curiosita": "il primo paziente a ricevere un trapianto di cuore sopravvisse 18 giorni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Contributo italiano alla storia del Pensiero: Tecnica",
+        "voce": "Le tecnologie per la vita e per la salute",
+        "url": "https://www.treccani.it/enciclopedia/le-tecnologie-per-la-vita-e-per-la-salute_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Tecnica)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 1967."
+      }
     },
     {
       "numero": 416,
@@ -2938,22 +4498,38 @@
       "corretta": "B",
       "curiosita": "lanciata il 15 gennaio 2001 da Jimmy Wales e Larry Sanger, divenne rapidamente la più grande enciclopedia collaborativa online.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Wikipedia",
+        "url": "https://www.treccani.it/enciclopedia/wikipedia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Wikipedia nasce nel 2001."
+      }
     },
     {
       "numero": 417,
       "epoca": "Dal 2000",
       "titolo": "Viene inaugurata la Biblioteca Alessandrina in Egitto, erede ideale dell'antica biblioteca di Alessandria",
       "opzioni": [
-        "1993",
         "1995",
-        "1998",
-        "2002"
+        "2002",
+        "2006",
+        "2011"
       ],
-      "corretta": "D",
+      "corretta": "B",
       "curiosita": "il moderno complesso culturale e bibliotecario si affaccia sul porto orientale della città.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "UNESCO – Centro del patrimonio mondiale",
+        "voce": "Bibliotheca Alexandrina",
+        "url": "https://whc.unesco.org/en/tentativelists/1822/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Biblioteca Alessandrina inaugurata il 16 ottobre 2002."
+      }
     },
     {
       "numero": 418,
@@ -2968,7 +4544,15 @@
       "corretta": "A",
       "curiosita": "l'invasione dell'Iraq iniziò il 20 marzo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Asia",
+        "url": "https://www.treccani.it/enciclopedia/asia",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2003."
+      }
     },
     {
       "numero": 419,
@@ -2983,7 +4567,15 @@
       "corretta": "C",
       "curiosita": "i Giochi tornarono ad Atene a oltre un secolo dalla prima edizione moderna del 1896.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO – Comitato Olimpico Internazionale",
+        "voce": "Athens 2004",
+        "url": "https://www.olympics.com/en/olympic-games/athens-2004",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi della XXVIII Olimpiade, Atene 2004."
+      }
     },
     {
       "numero": 420,
@@ -2998,7 +4590,15 @@
       "corretta": "A",
       "curiosita": "il primo video caricato su YouTube, intitolato «Me at the zoo», durava appena 19 secondi.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Youtube",
+        "url": "https://www.treccani.it/enciclopedia/youtube",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "YouTube nasce nel 2005."
+      }
     },
     {
       "numero": 421,
@@ -3013,7 +4613,15 @@
       "corretta": "C",
       "curiosita": "fu la seconda volta che l'Italia ospitò le Olimpiadi invernali dopo Cortina d'Ampezzo nel 1956.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Il Libro dell'Anno",
+        "voce": "Olimpiadi invernali",
+        "url": "https://www.treccani.it/enciclopedia/olimpiadi-invernali_(Il-Libro-dell'Anno)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2006."
+      }
     },
     {
       "numero": 422,
@@ -3028,7 +4636,15 @@
       "corretta": "A",
       "curiosita": "con il loro ingresso l'Unione europea salì a 27 Stati membri.",
       "livello": 3,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Economia e Finanza",
+        "voce": "Allargamento",
+        "url": "https://www.treccani.it/enciclopedia/allargamento_(Dizionario-di-Economia-e-Finanza)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2007."
+      }
     },
     {
       "numero": 423,
@@ -3043,12 +4659,20 @@
       "corretta": "B",
       "curiosita": "Obama è stato il primo presidente afroamericano degli Stati Uniti.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Stati uniti",
+        "url": "https://www.treccani.it/enciclopedia/stati-uniti_res-b1cb1a6b-452a-11e7-a2fd-00271042e8d9_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2008."
+      }
     },
     {
       "numero": 424,
       "epoca": "Dal 2000",
-      "titolo": "Viene lanciato il servizio di messaggistica istantanea WhatsApp",
+      "titolo": "Usain Bolt stabilisce il record del mondo dei 100 metri (9,58 secondi) a Berlino",
       "opzioni": [
         "2009",
         "2012",
@@ -3056,9 +4680,17 @@
         "2014"
       ],
       "corretta": "A",
-      "curiosita": "il servizio ha contribuito a sostituire gli SMS tradizionali con la messaggistica su dati mobili.",
-      "livello": 1,
-      "delicato": false
+      "curiosita": "durante quella gara Bolt raggiunse una velocità di punta di oltre 44 chilometri orari.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO – Comitato Olimpico Internazionale",
+        "voce": "All track and field world records at a glance",
+        "url": "https://www.olympics.com/en/news/athletics-all-track-and-field-world-records-at-a-glance",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Bolt, 9,58 s ai Mondiali di Berlino (16 agosto 2009)."
+      }
     },
     {
       "numero": 425,
@@ -3073,7 +4705,15 @@
       "corretta": "A",
       "curiosita": "la nube di cenere vulcanica causò la più grande chiusura dello spazio aereo europeo dalla Seconda guerra mondiale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – XXI Secolo",
+        "voce": "Conseguenze ambientali dei cambiamenti climatici",
+        "url": "https://www.treccani.it/enciclopedia/conseguenze-ambientali-dei-cambiamenti-climatici_(XXI-Secolo)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2010."
+      }
     },
     {
       "numero": 426,
@@ -3088,7 +4728,15 @@
       "corretta": "C",
       "curiosita": "la cerimonia fu trasmessa in diretta da centinaia di milioni di spettatori e dichiarata giorno festivo nel Regno Unito.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Gran bretagna e irlanda del nord regno unito di",
+        "url": "https://www.treccani.it/enciclopedia/gran-bretagna-e-irlanda-del-nord-regno-unito-di_res-fad9e63f-4525-11e7-a2fd-00271042e8d9_(Enciclopedia-Italiana)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2011."
+      }
     },
     {
       "numero": 427,
@@ -3103,7 +4751,15 @@
       "corretta": "C",
       "curiosita": "Curiosity fu calato sulla superficie marziana con un'inedita manovra tramite «gru volante».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Lessico del XXI Secolo",
+        "voce": "Mars science laboratory",
+        "url": "https://www.treccani.it/enciclopedia/mars-science-laboratory_(Lessico-del-XXI-Secolo)",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2012."
+      }
     },
     {
       "numero": 428,
@@ -3118,7 +4774,15 @@
       "corretta": "A",
       "curiosita": "primo presidente nero del Sudafrica, dopo 27 anni di prigionia scelse la riconciliazione nazionale invece della vendetta.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "ONU – Nazioni Unite",
+        "voce": "Statement by the Secretary-General on the death of Nelson Mandela",
+        "url": "https://press.un.org/en/2013/sgsm15524.doc.htm",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Mandela è morto il 5 dicembre 2013."
+      }
     },
     {
       "numero": 429,
@@ -3133,12 +4797,20 @@
       "corretta": "A",
       "curiosita": "la «Mineirazo» restò la peggior sconfitta casalinga della storia dei Mondiali: la Germania vinse poi il titolo al Maracanã.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "FIFA",
+        "voce": "Brazil v Germany 2014",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/brazil-germany-2014",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Semifinale Brasile-Germania 1-7 al Mondiale 2014."
+      }
     },
     {
       "numero": 430,
       "epoca": "Dal 2000",
-      "titolo": "Firma dell'Accordo di Parigi sul clima",
+      "titolo": "Adozione dell'Accordo di Parigi sul clima alla COP21",
       "opzioni": [
         "2015",
         "2017",
@@ -3148,7 +4820,15 @@
       "corretta": "A",
       "curiosita": "quasi 200 Paesi si impegnarono a limitare il riscaldamento globale ben al di sotto dei 2 °C.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "ONU – Nazioni Unite",
+        "voce": "The Paris Agreement",
+        "url": "https://www.un.org/en/climatechange/paris-agreement",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Accordo adottato alla COP21 il 12 dicembre 2015."
+      }
     },
     {
       "numero": 431,
@@ -3163,7 +4843,15 @@
       "corretta": "A",
       "curiosita": "al referendum sulla Brexit vinse «Leave» con circa il 52% dei voti.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Unione europea – EUR-Lex",
+        "voce": "Brexit: UK withdrawal from the EU",
+        "url": "https://eur-lex.europa.eu/content/news/Brexit-UK-withdrawal-from-the-eu.html",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Referendum del 23 giugno 2016 sull'uscita dall'UE."
+      }
     },
     {
       "numero": 432,
@@ -3178,7 +4866,15 @@
       "corretta": "A",
       "curiosita": "alla SLA era stata diagnosticata a 21 anni dandogli pochi anni di vita: studiò i buchi neri fino a 76 anni.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Stephen william hawking",
+        "url": "https://www.treccani.it/enciclopedia/stephen-william-hawking",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morte di Stephen Hawking nel 2018."
+      }
     },
     {
       "numero": 433,
@@ -3193,7 +4889,15 @@
       "corretta": "B",
       "curiosita": "l'immagine ritraeva il buco nero supermassiccio al centro della galassia M87.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Black Hole Image Makes History",
+        "url": "https://www.nasa.gov/universe/black-hole-image-makes-history-nasa-telescopes-coordinated-observations/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Prima immagine di un buco nero, presentata il 10 aprile 2019."
+      }
     },
     {
       "numero": 434,
@@ -3208,22 +4912,38 @@
       "corretta": "C",
       "curiosita": "fu il primo lancio spaziale con equipaggio dagli Stati Uniti dal ritiro delle navette, avvenuto nel 2011.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Demo-2: Launching into History",
+        "url": "https://www.nasa.gov/image-article/demo-2-launching-into-history/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Lancio Demo-2 il 30 maggio 2020."
+      }
     },
     {
       "numero": 435,
       "epoca": "Dal 2000",
-      "titolo": "L'Italia vince il Campionato europeo di calcio a Wembley",
+      "titolo": "Lancio del telescopio spaziale James Webb",
       "opzioni": [
-        "2017",
+        "2018",
+        "2019",
         "2021",
-        "2025",
-        "2026"
+        "2022"
       ],
-      "corretta": "B",
-      "curiosita": "la nazionale guidata da Roberto Mancini batté l'Inghilterra ai calci di rigore nella finale di Londra.",
-      "livello": 1,
-      "delicato": false
+      "corretta": "C",
+      "curiosita": "il James Webb osserva l'universo nell'infrarosso da circa 1,5 milioni di chilometri dalla Terra.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Webb Launch",
+        "url": "https://science.nasa.gov/mission/webb/launch/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Telescopio James Webb lanciato il 25 dicembre 2021."
+      }
     },
     {
       "numero": 436,
@@ -3238,7 +4958,15 @@
       "corretta": "A",
       "curiosita": "Elisabetta II regnò per 70 anni, più di ogni altro monarca britannico.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Elisabetta ii regina d inghilterra",
+        "url": "https://www.treccani.it/enciclopedia/elisabetta-ii-regina-d-inghilterra",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "La voce colloca l'evento nel 2022."
+      }
     },
     {
       "numero": 437,
@@ -3253,7 +4981,15 @@
       "corretta": "C",
       "curiosita": "il sisma di magnitudo 7,8 causò oltre 50 000 vittime: la zona si trova all'incrocio tra le placche anatolica, arabica e africana.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "ONU – Nazioni Unite",
+        "voce": "Türkiye-Syria earthquake response",
+        "url": "https://www.un.org/en/turkiye-syria-earthquake-response",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Terremoto del 6 febbraio 2023."
+      }
     },
     {
       "numero": 438,
@@ -3268,12 +5004,20 @@
       "corretta": "C",
       "curiosita": "la cerimonia di apertura delle Olimpiadi di Parigi 2024 si svolse lungo la Senna anziché in uno stadio.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO – Comitato Olimpico Internazionale",
+        "voce": "Paris 2024",
+        "url": "https://www.olympics.com/en/olympic-games/paris-2024",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi della XXXIII Olimpiade, Parigi 26 luglio-11 agosto 2024."
+      }
     },
     {
       "numero": 439,
       "epoca": "Dal 2000",
-      "titolo": "Ha inizio il Giubileo ordinario della Chiesa cattolica a Roma",
+      "titolo": "Si celebra a Roma il Giubileo ordinario della Chiesa cattolica (Anno Santo)",
       "opzioni": [
         "2021",
         "2022",
@@ -3281,9 +5025,17 @@
         "2025"
       ],
       "corretta": "D",
-      "curiosita": "la Porta Santa di San Pietro fu aperta la sera di Natale 2024, ma l'Anno Santo si svolge per tutto il 2025: primo Giubileo ordinario dal Grande Giubileo del 2000.",
+      "curiosita": "la Porta Santa di San Pietro fu aperta la sera della vigilia di Natale 2024, ma l'Anno Santo si svolge per tutto il 2025: primo Giubileo ordinario dal Grande Giubileo del 2000.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Santa Sede – Sala Stampa",
+        "voce": "Giubileo 2025",
+        "url": "https://press.vatican.va/content/salastampa/en/info/2025/01/07/250107a.html",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giubileo ordinario del 2025, apertura il 24 dicembre 2024."
+      }
     },
     {
       "numero": 440,
@@ -3298,7 +5050,15 @@
       "corretta": "D",
       "curiosita": "i Giochi invernali si svolgono tra Milano e Cortina d'Ampezzo nel febbraio-marzo 2026.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO – Comitato Olimpico Internazionale",
+        "voce": "Milano Cortina 2026",
+        "url": "https://www.olympics.com/en/milano-cortina-2026",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi di Milano Cortina, 6-22 febbraio 2026."
+      }
     }
   ]
 }

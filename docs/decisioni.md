@@ -281,7 +281,29 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 **Quanti mazzi si possono fare con i 900 fatti.** Tolti gli eventi già nella base, i doppioni tra i file, i titoli non finiti e le carte con tema delicato, restano 455 eventi con 349 anni diversi. Un secondo mazzo da 220 si fa; un terzo no: con anni tutti diversi in ogni mazzo, due mazzi nuovi possono avere al massimo circa 412 carte contro le 440 necessarie, anche prima di contare che «Dal 2000» ha solo 26 anni per mazzo. Per un terzo mazzo servono almeno circa 30 fatti nuovi, soprattutto per «Dal 2000», o si accettano temi delicati.
 
 **Stato al 17 dicembre 2026.** Creato `generatore/mazzo_storia_2.json` (nome provvisorio): 220 carte numerate 221–440, costruite dai 900 fatti con questi criteri: eventi non già nella base, senza temi delicati, titolo completo, per ogni anno la carta più accessibile, scelta distribuita nel tempo dentro l'epoca. Distribuzione: Antichità 40, Medioevo 40, Età moderna 40, Ottocento 38, Novecento 37, Dal 2000 25 (mancano il 2000 e il 2017). Livelli: 27 di livello 1, 142 di livello 2, 51 di livello 3. 220 anni tutti diversi; 66 coincidono con anni della base. Epoche coerenti con la regola di D23, nessuna data nel futuro, nessun titolo ripetuto. Lettere A–D: A 53, B 55, C 55, D 57 (24–26%): le carte 439 e 440, con risposta nel 2025–2026, non possono stare in A.
-**Da fare prima di stampare:** nessuna carta ha una fonte verificata (0 su 220): vanno verificate con le regole di D16, come per la base. La carta 439 (Giubileo «ha inizio» nel 2025) va controllata: l'apertura è del 24 dicembre 2024. Le curiosità non sono controllate.
+**Da fare prima di stampare:** nessuna carta ha una fonte verificata (0 su 220): vanno verificate con le regole di D16, come per la base. La carta 439 (Giubileo «ha inizio» nel 2025) va controllata: l'apertura è del 24 dicembre 2024. Le curiosità non sono controllate. (Fatto il 17 dicembre 2026: vedi D25.)
+
+## D25 · Verifica del secondo mazzo da 220 e temi delicati ammessi
+
+**Decisione.**
+- Giovanni (17 dicembre 2026) ha chiesto di verificare le fonti di `mazzo_storia_2.json` e ha dato l'ok ai temi delicati: un terzo mazzo da 220 diventa possibile (non ancora fatto).
+- Le 220 carte del secondo mazzo hanno ora una fonte verificata, con le regole di D16: 206 su Treccani, 14 su fonti istituzionali (UNESCO, CIO, ONU, FIFA, EUR-Lex, NASA, Santa Sede). Testo e anno sono stati allineati alla fonte quando divergevano.
+- Controlli finali: 220 carte verificate, 0 in «proposta», 0 senza fonte; 220 anni tutti diversi; nessuna opzione nel futuro oltre la risposta giusta (436 e 440 hanno 2026 tra le opzioni, come prima); epoche coerenti con D23; lettere A 52, B 55, C 56, D 57 (24–26%); nessun errore nei controlli dell'app.
+
+**Carte cambiate per aderire a Treccani** (nuovo testo e/o nuovo anno):
+- Anni cambiati: Menes 3000 a.C. circa (era 3100, ora «data convenzionale»); Cheope: ora «Fine del regno», 2566 a.C. (regno 2589-2566; era la costruzione, 2560); Tutankhamon: ora «Fine del regno», 1327 a.C. (regno 1336-1327; era 1332); Siracusa 735 a.C. (data tradizionale; era 733); Pantheon: ora «trasformato in chiesa cristiana», 609, epoca Medioevo (Treccani non dà l'anno della ricostruzione di Adriano; era 125); Guido d'Arezzo: ora «Muore…», 1050 (era l'invenzione della notazione, 1025); Versailles: ora «Luigi XIV trasferisce la corte», 1682 (era l'inizio dei lavori, 1661).
+- Testi cambiati con lo stesso anno: Euclide «attivo ad Alessandria intorno al 300 a.C.»; Biblioteca di Alessandria «secondo la tradizione» (la voce dice «dev'essere andata distrutta»); Traiano «riduce la Dacia a provincia» (106); Giustiniano «pubblica l'edizione definitiva del Codice» (534); Santa Sofia «completata» (537, la voce dà 532-537); Simone de Montfort e i rappresentanti delle città (1265); Jacquerie (1358); Gutenberg e la Bibbia a 42 linee (verso il 1455); David di Michelangelo «collocato davanti a Palazzo Vecchio» (1504); Franklin (1752); Fulton e il Clermont (1807); Niépce (1826); Morse (1844, tolte le città: Treccani scrive New York–Baltimora, che è inesatto); Barbie (1959); Deledda (Nobel assegnato per il 1926, attribuito nel 1927); Accordo di Parigi «adottato alla COP21» (12 dicembre 2015); Giubileo «si celebra a Roma» (2025, aperto il 24 dicembre 2024; curiosità corretta sulla vigilia di Natale). In tutto 34 titoli cambiati.
+- Carta 236 (abolizione del nexum, 287 a.C.): Treccani data la legge Poetelia tra il 326 e il 313 a.C. e il 287 a.C. è la legge Ortensia: la carta ora parla della legge Ortensia (287 a.C., confermato).
+
+**Carte sostituite** (nessuna fonte autorevole confermava evento e anno), con fatti dai 900, verificati: 316 Taj Mahal → Fondazione della Royal Society, 1660; 325 Cristofori → Pace di Utrecht, 1713; 327 Vivaldi → Giordano Bruno arso a Roma, 1600 (tema delicato, ora ammesso); 372 La notte stellata → affare Dreyfus, 1894; 424 WhatsApp → record di Bolt sui 100 m, 2009 (CIO); 435 Euro 2020 → lancio del telescopio James Webb, 2021 (NASA; opzioni rifatte senza 2026).
+
+**Perché.** Gli anni sulle carte devono reggere a una contestazione (D16). Le date approssimate o tradizionali (Menes, Cheope, Tutankhamon, Siracusa, XII Tavole, Gioconda 1503-1506, Giotto 1303-1305) sono dichiarate nel titolo o nella nota della fonte, e le opzioni sbagliate stanno a distanza tale che l'approssimazione non rende ambigua la risposta.
+
+**Punti deboli da ricordare.** Gioconda (Treccani: dipinta tra il 1503 e il 1506; la carta usa l'inizio), Giotto (1303-1305, la carta usa il 1305), Cheope e Tutankhamon (date di regno approssimate), Biblioteca di Alessandria (distruzione discussa), affare Dreyfus (la voce dice «autunno 1894»). Le curiosità non sono coperte dalla fonte.
+
+**Distribuzione.** Antichità 39, Medioevo 41, Età moderna 40, Ottocento 38, Novecento 37, Dal 2000 25 (mancano il 2000 e il 2017). Livelli: 24 di livello 1, 142 di livello 2, 54 di livello 3. 1 carta con tema delicato (Bruno).
+
+**Terzo mazzo.** Prima del secondo mazzo, tolto quanto era già nella base, i 900 fatti davano 455 eventi senza temi delicati e 505 con. Il secondo mazzo ne usa 220: per un terzo ne restano circa 285 con i temi delicati (stima, non controllata evento per evento), contro i 220 necessari, ma con due limiti: «Dal 2000» ha al massimo 26 anni per mazzo e ogni carta va verificata come le altre. Da fare: scegliere i fatti, cercare carte nuove se «Dal 2000» non basta, verificare le fonti (D16).
 
 ---
 
@@ -290,8 +312,8 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
 - [ ] Confermare l'età in scatola (D9).
 - [x] Portare il mazzo del prototipo a 220 carte (D21): fatto il 17 dicembre 2026, 100 carte nuove con fonte verificata, anni tutti diversi e lettere A–D bilanciate.
-- [ ] Verificare le fonti delle 220 carte di `mazzo_storia_2.json` (D24, regole di D16) e controllare la carta 439 (Giubileo).
-- [ ] Scegliere il nome del secondo mazzo (ora provvisorio «Storia 2») e decidere se fare un terzo mazzo da 220: servono circa 30 fatti nuovi (D24).
+- [x] Verificare le fonti delle 220 carte di `mazzo_storia_2.json` (D24, regole di D16) e controllare la carta 439 (Giubileo): fatto il 17 dicembre 2026 (D25).
+- [ ] Scegliere il nome del secondo mazzo (ora provvisorio «Storia 2») e fare il terzo mazzo da 220 con i temi delicati ammessi (D25): scelta dei fatti, carte nuove per «Dal 2000», verifica delle fonti.
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO (D22): prima ricerca fatta su TMview il 17 dicembre 2026, restano da confermare sui registri ufficiali i due marchi italiani identici (classi 9/36 del 2019 e 16/35/36/38/41/42 del 1993).
 - [x] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento: risolta il 17 dicembre 2026 con la regola delle epoche di D23 (il 2000 sta in «Dal 2000»); corrette anche altre 4 epoche sbagliate nel prototipo.
 - [x] Date sbagliate nel futuro nelle opzioni (carta 107 e altre 3 nei file da 300): tolte il 17 dicembre 2026 (D23).
