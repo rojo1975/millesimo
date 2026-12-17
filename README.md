@@ -16,7 +16,6 @@ Il sottotitolo non nomina la storia di proposito: lo stesso gioco funziona con q
 | --- | --- |
 | `docs/` | Registro delle decisioni (`decisioni.md`), analisi dei concorrenti e proposta di gioco, regole |
 | `generatore/` | Script Python che producono carte e materiali stampabili, i 900 fatti in JSON, le verifiche delle fonti, i font |
-| `stampa/prototipo-la-finestra/` | PDF pronti da stampare: 120 carte, plancia, tessere, monete, regolamento |
 | `originali/` | Materiali della prima versione (gioco a date A–D): regolamento, modalità aggiuntive, carte, scatola, identità visiva |
 | `strumenti/` | Simulazione della difficoltà della Finestra |
 
@@ -31,7 +30,7 @@ Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori). Regole complete i
 
 ## Stampare il prototipo
 
-I PDF sono in `stampa/prototipo-la-finestra/`.
+Il repository non contiene PDF di stampa: si generano con gli script (vedi sotto) quando il mazzo è definitivo. Dopo la generazione:
 
 - `carte_finestra_120.pdf`: fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
 - `plancia_A3.pdf` oppure `plancia_2xA4.pdf` (due metà da incollare)

@@ -194,4 +194,5 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 - [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 120 su 120 il 17 dicembre 2026; restano le carte degli altri file di fatti.
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
 - [ ] Ribilanciare le lettere delle risposte giuste se si userà ancora la modalità A–D (oggi B è la più frequente).
-- [ ] Rigenerare i PDF di stampa del prototipo: non riflettono i testi cambiati e le carte sostituite.
+- [ ] Rigenerare i PDF di stampa quando il mazzo del prototipo è definitivo (`genera_carte.py` e `materiali_finestra.py`, comandi nel README). I cinque PDF vecchi sono stati cancellati dal repository il 17 dicembre 2026, su richiesta di Giovanni, perché non riflettevano i testi cambiati e le carte sostituite.
+- [ ] Anni uguali nel prototipo: nove coppie di carte con lo stesso anno (1521 Worms e Cortés; 1861 guerra civile americana e Regno d'Italia; 1871 Secondo Reich e Aida; 1914 Sarajevo e Canale di Panama; 1917 Caporetto e Rivoluzione d'ottobre; 2006 Twitter e Mondiale; 2011 ISS e Primavera araba; 2012 Higgs e Londra; 2021 Tokyo e Perseverance). La regola D6 le gestisce, ma due carte con lo stesso anno nella finestra lasciano uno spazio che non può contenere altri anni. Decidere se sostituire una carta per coppia.
