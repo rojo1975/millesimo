@@ -565,24 +565,35 @@
     {
       "numero": 25,
       "epoca": "Medioevo",
-      "titolo": "Marco Polo detta il Milione a Rustichello da Pisa",
+      "titolo": "I crociati conquistano Gerusalemme",
       "opzioni": [
-        "1271",
-        "1298",
-        "1310",
-        "1324"
+        "1099",
+        "1187",
+        "1204",
+        "1291"
       ],
-      "corretta": "B",
-      "curiosita": "il racconto dei viaggi in Asia affascinò i lettori europei per secoli, pur mescolando dati reali e leggende.",
+      "corretta": "A",
+      "curiosita": "la città restò capitale del Regno di Gerusalemme fino alla riconquista musulmana di Saladino.",
       "livello": 2,
       "delicato": false,
-      "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Pòlo, Marco",
-        "url": "https://www.treccani.it/enciclopedia/marco-polo/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: Treccani cita il 1298 per la cattura a Curzola; il racconto a Rustichello avviene durante la prigionia, ma la voce non data la dettatura."
-      }
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Gerusalemme",
+          "url": "https://www.treccani.it/enciclopedia/gerusalemme/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'Conquistata dai crociati nel 1099, fu capitale del Regno di G.; dopo la riconquista musulmana (1187) del Saladino'."
+        },
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Crociate",
+          "url": "https://www.treccani.it/enciclopedia/crociate/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Prima crociata: Antiochia 1098, Gerusalemme 1099."
+        }
+      ]
     },
     {
       "numero": 26,
@@ -1139,23 +1150,24 @@
     {
       "numero": 50,
       "epoca": "Età moderna",
-      "titolo": "Antonio Vivaldi pubblica Le quattro stagioni",
+      "titolo": "Costantinopoli cade in mano ai Turchi ottomani",
       "opzioni": [
-        "1725",
-        "1734",
-        "1745",
-        "1752"
+        "1204",
+        "1396",
+        "1453",
+        "1517"
       ],
-      "corretta": "A",
-      "curiosita": "i quattro concerti per violino erano accompagnati da sonetti esplicativi, forse scritti dallo stesso Vivaldi.",
+      "corretta": "C",
+      "curiosita": "da allora al nome Costantinopoli prevalse quello di Istanbul.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Vivaldi, Antonio",
-        "url": "https://www.treccani.it/enciclopedia/antonio-vivaldi/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce non cita Le quattro stagioni né l'anno 1725 per la loro pubblicazione."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Costantinopoli",
+        "url": "https://www.treccani.it/enciclopedia/costantinopoli/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Capitale dell'Impero bizantino fino al 1453 quando fu conquistata dai Turchi; da allora prevalse il nome İstanbul'."
       }
     },
     {
@@ -1230,68 +1242,81 @@
     {
       "numero": 54,
       "epoca": "Età moderna",
-      "titolo": "Il capitano James Cook raggiunge la costa orientale dell'Australia",
+      "titolo": "Cristoforo Colombo sbarca nelle isole Bahama",
       "opzioni": [
-        "1728",
-        "1770",
-        "1779",
-        "1788"
+        "1415",
+        "1453",
+        "1469",
+        "1492"
       ],
-      "corretta": "B",
-      "curiosita": "Cook rivendicò quel territorio alla Corona britannica con il nome di Nuovo Galles del Sud.",
+      "corretta": "D",
+      "curiosita": "la spedizione era partita da Palos il 3 agosto con tre navi: la Santa Maria, la Pinta e la Niña.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Cook, James",
-        "url": "https://www.treccani.it/enciclopedia/james-cook/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce dice che esplorò le coste orientali dell'Australia, senza anno; il 1770 è citato per lo stretto in Nuova Zelanda."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Colómbo, Cristoforo",
+        "url": "https://www.treccani.it/enciclopedia/cristoforo-colombo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Partenza da Palos il 3 agosto 1492; il 12 ottobre 1492 raggiunta un'isola delle Bahama, San Salvador."
       }
     },
     {
       "numero": 55,
       "epoca": "Età moderna",
-      "titolo": "Leonardo da Vinci inizia a dipingere la Gioconda (data tradizionale)",
+      "titolo": "Battaglia di Lepanto tra la Lega santa e i Turchi",
       "opzioni": [
-        "1488",
-        "1494",
-        "1503",
-        "1515"
+        "1492",
+        "1517",
+        "1529",
+        "1571"
       ],
-      "corretta": "C",
-      "curiosita": "Leonardo portò con sé la Gioconda fino in Francia, dove fu acquistata dal re Francesco I.",
+      "corretta": "D",
+      "curiosita": "la Lega santa univa la Chiesa, la Spagna e Venezia.",
       "livello": 1,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Leonardo da Vinci",
-        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce dice 'forse L. eseguì in quel tempo' il ritratto della Gioconda, senza anno preciso."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Lepanto",
+        "url": "https://www.treccani.it/enciclopedia/lepanto/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'il 7 ottobre 1571 si ebbe la battaglia di L.'; Lega sacra stretta il 20 maggio 1571 tra Chiesa, Spagna e Venezia."
       }
     },
     {
       "numero": 56,
       "epoca": "Età moderna",
-      "titolo": "Inizia la pubblicazione dell'Encyclopédie di Diderot e d'Alembert",
+      "titolo": "Presa della Bastiglia a Parigi",
       "opzioni": [
-        "1734",
-        "1751",
-        "1762",
-        "1778"
+        "1789",
+        "1799",
+        "1804",
+        "1815"
       ],
-      "corretta": "B",
-      "curiosita": "l'opera divenne uno dei manifesti culturali dell'Illuminismo e del sapere critico.",
+      "corretta": "A",
+      "curiosita": "la fortezza era diventata prigione di Stato ai tempi di Luigi XIII.",
       "livello": 2,
       "delicato": false,
-      "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Diderot, Denis",
-        "url": "https://www.treccani.it/enciclopedia/denis-diderot/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce non indica l'inizio della pubblicazione dell'Encyclopédie nel 1751."
-      }
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Bastiglia",
+          "url": "https://www.treccani.it/enciclopedia/bastiglia/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'Il 14 luglio 1789 fu presa d'assalto e incendiata dal popolo parigino'."
+        },
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Rivoluzione francese",
+          "url": "https://www.treccani.it/enciclopedia/rivoluzione-francese/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Ribellione di Parigi del 14 luglio 1789, assalto alla Bastiglia."
+        }
+      ]
     },
     {
       "numero": 57,
@@ -1536,23 +1561,24 @@
     {
       "numero": 67,
       "epoca": "Ottocento",
-      "titolo": "Giuseppe Mazzini fonda a Marsiglia la Giovine Italia",
+      "titolo": "Scoppia la guerra di Crimea",
       "opzioni": [
-        "1810",
-        "1820",
-        "1826",
-        "1831"
+        "1830",
+        "1848",
+        "1853",
+        "1861"
       ],
-      "corretta": "D",
-      "curiosita": "il programma della Giovine Italia puntava a un'Italia unita, indipendente e repubblicana.",
+      "corretta": "C",
+      "curiosita": "il conflitto era combattuto per il controllo dei Balcani e del Mediterraneo.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Mazzini, Giuseppe",
-        "url": "https://www.treccani.it/enciclopedia/giuseppe-mazzini/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce cita il Manifesto del 1831 ma non la fondazione della Giovine Italia a Marsiglia."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Crimea, guerra di",
+        "url": "https://www.treccani.it/enciclopedia/guerra-di-crimea/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Conflitto per il controllo dei Balcani e del Mediterraneo (1853-...)'."
       }
     },
     {
@@ -1650,23 +1676,24 @@
     {
       "numero": 72,
       "epoca": "Ottocento",
-      "titolo": "Prima esecuzione della Nona Sinfonia di Beethoven a Vienna",
+      "titolo": "Abraham Lincoln, presidente degli Stati Uniti, viene assassinato",
       "opzioni": [
-        "1804",
-        "1807",
-        "1818",
-        "1824"
+        "1848",
+        "1861",
+        "1865",
+        "1877"
       ],
-      "corretta": "D",
-      "curiosita": "ormai completamente sordo, Beethoven non sentì gli applausi del pubblico finché non fu voltato verso la platea.",
+      "corretta": "C",
+      "curiosita": "avvocato autodidatta e convinto antischiavista, era stato il sedicesimo presidente degli Stati Uniti.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Ludwig van Beethoven",
-        "url": "https://www.treccani.it/enciclopedia/ludwig-van-beethoven/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce data la nona sinfonia agli anni 1819-23 (composizione) e non cita la prima esecuzione del 1824."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Lincoln, Abraham",
+        "url": "https://www.treccani.it/enciclopedia/abraham-lincoln/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Voce: (Hodgensville 1809 – Washington 1865), 'Fu ucciso'. Il giorno non è stato verificato."
       }
     },
     {
@@ -1902,24 +1929,35 @@
     {
       "numero": 83,
       "epoca": "Novecento",
-      "titolo": "Einstein pubblica la teoria della relatività ristretta",
+      "titolo": "Attentato di Sarajevo contro l'arciduca Francesco Ferdinando",
       "opzioni": [
-        "1890",
-        "1896",
-        "1899",
-        "1905"
+        "1885",
+        "1905",
+        "1912",
+        "1914"
       ],
       "corretta": "D",
-      "curiosita": "nel 1905 Einstein pubblicò anche i lavori sull'effetto fotoelettrico e sul moto browniano.",
+      "curiosita": "l'attentato colpì l'erede al trono d'Austria-Ungheria e la moglie Sofia il 28 giugno.",
       "livello": 2,
       "delicato": false,
-      "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Albert Einstein",
-        "url": "https://www.treccani.it/enciclopedia/albert-einstein/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce parla della relatività speciale senza l'anno 1905 (il 1905 è il dottorato)."
-      }
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Sarajevo",
+          "url": "https://www.treccani.it/enciclopedia/sarajevo/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'Il 28 giugno 1914 fu teatro dell'attentato all'erede al trono d'Austria-Ungheria, l'arciduca Francesco Ferdinando, e alla moglie Sofia Chotek'."
+        },
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Guerra mondiale, Prima",
+          "url": "https://www.treccani.it/enciclopedia/prima-guerra-mondiale/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Attentato di Sarajevo (28 giugno 1914) tra le cause dello scoppio."
+        }
+      ]
     },
     {
       "numero": 84,
@@ -2016,45 +2054,47 @@
     {
       "numero": 88,
       "epoca": "Novecento",
-      "titolo": "Martin Luther King pronuncia il discorso «I Have a Dream» a Washington",
+      "titolo": "Hiroshima: la prima bomba atomica usata in guerra",
       "opzioni": [
-        "1963",
-        "1967",
-        "1971",
-        "1977"
+        "1914",
+        "1929",
+        "1939",
+        "1945"
       ],
-      "corretta": "A",
-      "curiosita": "il discorso fu tenuto sui gradini del Lincoln Memorial davanti a circa 250.000 persone.",
+      "corretta": "D",
+      "curiosita": "la bomba colpì la città alle 8,15 del 6 agosto, sganciata dall'aviazione statunitense.",
       "livello": 1,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "King, Martin Luther",
-        "url": "https://www.treccani.it/enciclopedia/martin-luther-king/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce non cita il discorso «I Have a Dream» (1963 è l'anno di un altro libro)."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Hiroshima",
+        "url": "https://www.treccani.it/enciclopedia/hiroshima/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'alle 8,15 del 6 agosto 1945, H. fu bombardata dall'aviazione statunitense con la prima bomba atomica usata a scopo bellico'."
       }
     },
     {
       "numero": 89,
       "epoca": "Novecento",
-      "titolo": "Edoardo VIII abdica dal trono britannico per sposare Wallis Simpson",
+      "titolo": "Referendum del 2 giugno: l'Italia sceglie la Repubblica",
       "opzioni": [
-        "1936",
-        "1942",
+        "1922",
+        "1943",
         "1946",
-        "1949"
+        "1948"
       ],
-      "corretta": "A",
-      "curiosita": "al suo posto salì al trono il fratello minore, Giorgio VI, padre della futura regina Elisabetta II.",
+      "corretta": "C",
+      "curiosita": "il referendum sancì la fine della monarchia e la nascita di una forma di governo democratica.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Dizionario di Storia",
-        "voce": "Edoardo VIII",
-        "url": "https://www.treccani.it/enciclopedia/edoardo-viii_(Dizionario-di-Storia)/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce data l'ascesa al trono (20 gennaio 1936) e parla di abdicazione, ma il passaggio con l'anno dell'abdicazione non è stato letto."
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Italiana, Repubblica",
+        "url": "https://www.treccani.it/enciclopedia/repubblica-italiana/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'referendum del 2 giugno 1946 sancì la fine della monarchia e la nascita di una forma di governo democratica'."
       }
     },
     {
