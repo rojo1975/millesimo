@@ -156,13 +156,20 @@ Ultimo aggiornamento: 17 dicembre 2026
 - Buddha: ora 560 a.C. circa (Treccani dice «intorno al 560 a.C.»; prima 563 a.C., data tradizionale).
 - Editto di Milano: anno 313 confermato dalle voci Editto e Licinio; titolo ora «Editto di Milano: Costantino dichiara lecita ovunque la religione cristiana». La prima fonte provata, la voce «Costantino», era un'altra persona (fondatore dei pauliciani) e non è stata usata.
 Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). 
+Totale prototipo (120 carte), al 17 dicembre 2026: 90 verificate su Treccani, 11 in «proposta» (fonte trovata ma anno non confermato), 19 senza fonte. Dettaglio per epoca sotto.
+
 Medioevo: 18 carte su 20 verificate su Treccani, 1 in «proposta», 1 senza fonte. Due carte sono state cambiate in base a Treccani:
 - Boccaccio: ora «inizia a scrivere il Decameron (data incerta)», 1349 (Treccani: «forse negli anni 1349-53»; prima 1348).
 - Poitiers: ora 733 (Treccani, voce Carlo Martello: battaglia del 17 ottobre 733; prima 732).
 Non confermate: Marco Polo (1298: Treccani cita il 1298 per la cattura a Curzola, non per la dettatura del Milione) e San Francesco (non trovata la voce giusta). Verifiche parziali con nota nel JSON: Legnano (voce sulla città), Montecassino («verso il 529»), Notre-Dame (voce Parigi, «1163-1246»).
-Carte doppie nel Medioevo: lo Scisma d'Oriente (1054) è sulle carte 23 e 31, la battaglia di Legnano (1176) sulle carte 22 e 35. Vanno sostituite con altri fatti, altrimenti in partita escono due carte con lo stesso evento.
+Carte doppie: lo stesso evento compariva due volte (Scisma d'Oriente 23 e 31, Legnano 22 e 35, abiura di Galileo 58 e 59, pila di Volta 52 e 71, Trafalgar 61 e 66). Le seconde carte sono state sostituite con fatti nuovi verificati su Treccani: 31 Magna Charta (1215), 35 battaglia di Hastings (1066), 59 Pace di Vestfalia (1648), 71 battaglia di Waterloo (1815), 66 Garibaldi e la spedizione dei Mille (1860).
 
-Le altre epoche (Età moderna, Ottocento, Novecento, Dal 2000) sono ancora da fare.
+Età moderna: 16 verificate, 4 in «proposta» (Vivaldi, Cook, Gioconda, Encyclopédie: la voce non conferma l'anno della carta).
+Ottocento: 16 verificate, 2 in «proposta» (Mazzini e la Giovine Italia, Nona di Beethoven: Treccani data la composizione 1819-23, non la prima del 1824), 2 senza fonte (Napoleone imperatore, Benz).
+Novecento: 13 verificate, 3 in «proposta» (Einstein 1905, discorso di King, abdicazione di Edoardo VIII), 4 senza fonte (Mondiale 1934, Premi Nobel 1901, Battaglia d'Inghilterra, crollo di Wall Street).
+Dal 2000: 7 verificate, 1 in «proposta» (Cristoforetti al comando della ISS), 12 senza fonte: gli eventi recenti sono poco coperti da Treccani (Cambridge Analytica, ISS, Higgs, Leone XIV, eclissi 2024, vaccino anti-Covid, Londra 2012, Notre-Dame 2019, Perseverance, papa Francesco 2013, Mondiale 2006, Soči). Per questi servono fonti istituzionali (CERN, NASA, Santa Sede, CIO, FIFA, OMS) da aggiungere a `fonti_autorevoli.json`: decisione da prendere.
+
+Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzione della pila» (1800: scoperta a fine 1799, annuncio il 20 marzo 1800); Bell «presenta la domanda di brevetto» (6 febbraio 1876); Porta Pia «l'esercito italiano occupa Roma» (20 settembre 1870, Roma capitale è del 1871); Topolino «Walt Disney crea Topolino» (1928, la voce non cita Steamboat Willie).
 
 **Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso), leggendo il testo di ogni voce e cercando l'anno: la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova).
 
@@ -183,4 +190,4 @@ Le altre epoche (Età moderna, Ottocento, Novecento, Dal 2000) sono ancora da fa
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 20 su 20 dell'Antichità (testi di 4 carte adeguati a Treccani).
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
-- [ ] Sostituire le carte doppie del Medioevo (Scisma d'Oriente 23/31, Legnano 22/35), trovare la fonte per San Francesco (carta 39) e decidere su Marco Polo (carta 25).
+- [ ] Per le 19 carte senza fonte e le 11 in «proposta»: scegliere se cercare fonti istituzionali fuori da Treccani (CERN, NASA, Santa Sede, CIO, FIFA, OMS) o cambiare/sostituire le carte.

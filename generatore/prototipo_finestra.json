@@ -702,24 +702,24 @@
     {
       "numero": 31,
       "epoca": "Medioevo",
-      "titolo": "Scisma d'Oriente tra Chiesa di Roma e di Costantinopoli",
+      "titolo": "Re Giovanni d'Inghilterra concede la Magna Charta ai baroni a Runnymede",
       "opzioni": [
-        "984",
-        "1029",
-        "1047",
-        "1054"
+        "1066",
+        "1215",
+        "1347",
+        "1415"
       ],
-      "corretta": "D",
-      "curiosita": "i legati del papa deposero sull'altare di Santa Sofia la bolla di scomunica contro il patriarca.",
+      "corretta": "B",
+      "curiosita": "il nome originario della Magna Charta era «Charta libertatum», la carta delle libertà.",
       "livello": 2,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia on line",
-        "voce": "Scisma",
-        "url": "https://www.treccani.it/enciclopedia/scisma/",
+        "voce": "Magna Charta",
+        "url": "https://www.treccani.it/enciclopedia/magna-charta/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Scomunica reciproca in S. Sofia il 15 luglio 1054. CARTA DOPPIA di 23."
+        "nota": "Concessa ai baroni da re Giovanni a Runnymede il 15 giugno 1215."
       }
     },
     {
@@ -794,24 +794,24 @@
     {
       "numero": 35,
       "epoca": "Medioevo",
-      "titolo": "Battaglia di Legnano",
+      "titolo": "Battaglia di Hastings: i Normanni di Guglielmo conquistano l'Inghilterra",
       "opzioni": [
-        "1112",
-        "1128",
-        "1176",
-        "1243"
+        "1066",
+        "1099",
+        "1215",
+        "1302"
       ],
-      "corretta": "C",
-      "curiosita": "la leggenda dice che a Legnano combatté anche la «Compagnia della Morte», un gruppo di fedelissimi.",
+      "corretta": "A",
+      "curiosita": "dopo la vittoria Guglielmo si fece incoronare re d'Inghilterra.",
       "livello": 2,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia on line",
-        "voce": "Legnano",
-        "url": "https://www.treccani.it/enciclopedia/legnano/",
+        "voce": "Normanni",
+        "url": "https://www.treccani.it/enciclopedia/normanni/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Voce sulla città: lo scontro con Barbarossa è del 1176. CARTA DOPPIA di 22."
+        "nota": "'Dopo la vittoria della battaglia di Hastings (1066) si fece incoronare re d'Inghilterra'."
       }
     },
     {
@@ -934,7 +934,15 @@
       "corretta": "D",
       "curiosita": "nel «Discorso sul metodo» compare la celebre formula «Cogito, ergo sum» («Penso, dunque sono»).",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "René Descartes",
+        "url": "https://www.treccani.it/enciclopedia/rene-descartes/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Discours de la méthode pubblicato a Leida nel 1637."
+      }
     },
     {
       "numero": 42,
@@ -949,7 +957,15 @@
       "corretta": "B",
       "curiosita": "l'episodio diede avvio alla Riforma protestante e a una profonda frattura religiosa in Europa.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Riforma protestante",
+        "url": "https://www.treccani.it/enciclopedia/riforma-protestante/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Data convenzionale di inizio il 31 ott. 1517', giorno in cui Lutero avrebbe affisso le tesi."
+      }
     },
     {
       "numero": 43,
@@ -964,7 +980,15 @@
       "corretta": "B",
       "curiosita": "messo al bando dall'imperatore Carlo V, Lutero fu messo al sicuro nel castello della Wartburg dove tradusse il Nuovo Testamento in tedesco.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Worms",
+        "url": "https://www.treccani.it/enciclopedia/worms/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Nel 1521 vi si svolse la Dieta durante la quale Lutero fu chiamato a difendere' le sue tesi."
+      }
     },
     {
       "numero": 44,
@@ -979,7 +1003,15 @@
       "corretta": "D",
       "curiosita": "Vasco da Gama arrivò a Calicut, in India, dopo circa dieci mesi di viaggio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Vasco da Gama",
+        "url": "https://www.treccani.it/enciclopedia/vasco-da-gama/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Sbarco a Calicut nel maggio 1498."
+      }
     },
     {
       "numero": 45,
@@ -994,7 +1026,15 @@
       "corretta": "B",
       "curiosita": "Mozart compose le sue prime sinfonie a soli otto anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Wolfgang Amadeus Mozart",
+        "url": "https://www.treccani.it/enciclopedia/wolfgang-amadeus-mozart/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Nato a Salisburgo nel 1756."
+      }
     },
     {
       "numero": 46,
@@ -1009,7 +1049,15 @@
       "corretta": "A",
       "curiosita": "nei «Principia» Newton espose le tre leggi del moto e la legge di gravitazione universale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Isaac Newton",
+        "url": "https://www.treccani.it/enciclopedia/isaac-newton_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Manoscritto dei Principia presentato alla Royal Society il 6 aprile 1687 e stampato subito."
+      }
     },
     {
       "numero": 47,
@@ -1024,7 +1072,15 @@
       "corretta": "B",
       "curiosita": "la caduta di Tenochtitlán segnò la fine dell'Impero azteco e l'inizio della Nuova Spagna.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Hernán Cortés",
+        "url": "https://www.treccani.it/enciclopedia/hernan-cortes/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Resa di Città del Messico nel 1521 dopo un lungo assedio."
+      }
     },
     {
       "numero": 48,
@@ -1039,7 +1095,15 @@
       "corretta": "B",
       "curiosita": "Carlo V si ritirò nel monastero di Yuste, in Spagna, dove morì due anni dopo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Carlo V imperatore",
+        "url": "https://www.treccani.it/enciclopedia/carlo-v-imperatore/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Abdica nel 1555 ai Paesi Bassi e 'l'anno dopo' alle terre spagnole (1556)."
+      }
     },
     {
       "numero": 49,
@@ -1054,7 +1118,15 @@
       "corretta": "B",
       "curiosita": "le scoperte furono annunciate nel «Sidereus Nuncius» e fornirono nuove prove contro il sistema geocentrico.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Galileo Galilei",
+        "url": "https://www.treccani.it/enciclopedia/galileo-galilei/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Scoperta dei quattro satelliti di Giove nella sezione 1609-1610; l'anno 1610 non è scritto accanto alla scoperta."
+      }
     },
     {
       "numero": 50,
@@ -1069,7 +1141,14 @@
       "corretta": "A",
       "curiosita": "i quattro concerti per violino erano accompagnati da sonetti esplicativi, forse scritti dallo stesso Vivaldi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Vivaldi, Antonio",
+        "url": "https://www.treccani.it/enciclopedia/antonio-vivaldi/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce non cita Le quattro stagioni né l'anno 1725 per la loro pubblicazione."
+      }
     },
     {
       "numero": 51,
@@ -1084,12 +1163,20 @@
       "corretta": "B",
       "curiosita": "a distruggere gran parte dell'Invincibile Armata fu anche il maltempo durante il ritorno.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Filippo II re di Spagna",
+        "url": "https://www.treccani.it/enciclopedia/filippo-ii-re-di-spagna/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'La sua Invincibile Armata fu battuta (1588)'."
+      }
     },
     {
       "numero": 52,
       "epoca": "Età moderna",
-      "titolo": "Alessandro Volta inventa la pila elettrica",
+      "titolo": "Alessandro Volta annuncia l'invenzione della pila elettrica",
       "opzioni": [
         "1774",
         "1800",
@@ -1099,7 +1186,15 @@
       "corretta": "B",
       "curiosita": "la pila di Volta produsse per la prima volta una corrente elettrica continua e stabile.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Volta, Alessandro",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-volta/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Pila scoperta a fine 1799 e annunciata il 20 marzo 1800 a Banks."
+      }
     },
     {
       "numero": 53,
@@ -1114,7 +1209,15 @@
       "corretta": "A",
       "curiosita": "con il calendario gregoriano, in Italia, al 4 ottobre 1582 seguì direttamente il 15 ottobre.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Calendario",
+        "url": "https://www.treccani.it/enciclopedia/calendario/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Calendario gregoriano 'introdotto nel 1582 da papa Gregorio XIII'."
+      }
     },
     {
       "numero": 54,
@@ -1129,7 +1232,14 @@
       "corretta": "B",
       "curiosita": "Cook rivendicò quel territorio alla Corona britannica con il nome di Nuovo Galles del Sud.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cook, James",
+        "url": "https://www.treccani.it/enciclopedia/james-cook/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce dice che esplorò le coste orientali dell'Australia, senza anno; il 1770 è citato per lo stretto in Nuova Zelanda."
+      }
     },
     {
       "numero": 55,
@@ -1144,7 +1254,14 @@
       "corretta": "C",
       "curiosita": "Leonardo portò con sé la Gioconda fino in Francia, dove fu acquistata dal re Francesco I.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Leonardo da Vinci",
+        "url": "https://www.treccani.it/enciclopedia/leonardo-da-vinci/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce dice 'forse L. eseguì in quel tempo' il ritratto della Gioconda, senza anno preciso."
+      }
     },
     {
       "numero": 56,
@@ -1159,7 +1276,14 @@
       "corretta": "B",
       "curiosita": "l'opera divenne uno dei manifesti culturali dell'Illuminismo e del sapere critico.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Diderot, Denis",
+        "url": "https://www.treccani.it/enciclopedia/denis-diderot/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce non indica l'inizio della pubblicazione dell'Encyclopédie nel 1751."
+      }
     },
     {
       "numero": 57,
@@ -1174,7 +1298,15 @@
       "corretta": "A",
       "curiosita": "pochi mesi dopo, nel 1610, Galileo scoprì quattro lune di Giove con lo stesso strumento.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Galileo Galilei",
+        "url": "https://www.treccani.it/enciclopedia/galileo-galilei/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Intorno al luglio 1609 Galileo ebbe notizia dell'invenzione del cannocchiale."
+      }
     },
     {
       "numero": 58,
@@ -1189,22 +1321,38 @@
       "corretta": "B",
       "curiosita": "l'abiura seguì la pubblicazione del «Dialogo sopra i due massimi sistemi del mondo».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Galileo Galilei",
+        "url": "https://www.treccani.it/enciclopedia/galileo-galilei/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Processo del 1633; la voce non riporta il giorno dell'abiura."
+      }
     },
     {
       "numero": 59,
       "epoca": "Età moderna",
-      "titolo": "Galileo Galilei abiura davanti all'Inquisizione",
+      "titolo": "Pace di Vestfalia: finisce la guerra dei Trent'anni",
       "opzioni": [
-        "1599",
-        "1613",
-        "1617",
-        "1633"
+        "1555",
+        "1618",
+        "1648",
+        "1713"
       ],
-      "corretta": "D",
-      "curiosita": "non ci sono prove che Galileo abbia davvero pronunciato la frase «Eppur si muove».",
+      "corretta": "C",
+      "curiosita": "la pace di Vestfalia è formata da due trattati, negoziati a partire dal 1644.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pace di Vestfalia",
+        "url": "https://www.treccani.it/enciclopedia/pace-di-vestfalia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'I due trattati che nel 1648 posero fine alla guerra dei Trent'anni'."
+      }
     },
     {
       "numero": 60,
@@ -1219,7 +1367,15 @@
       "corretta": "A",
       "curiosita": "le rovine furono scoperte sotto il regno di Carlo di Borbone e attirarono visitatori da tutta Europa.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pompei",
+        "url": "https://www.treccani.it/enciclopedia/pompei/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'La prima esplorazione iniziò nel 1748 sotto Carlo di Borbone'."
+      }
     },
     {
       "numero": 61,
@@ -1234,7 +1390,15 @@
       "corretta": "D",
       "curiosita": "prima di Trafalgar Nelson segnalò alla flotta: «L'Inghilterra si aspetta che ognuno faccia il proprio dovere».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Trafalgar",
+        "url": "https://www.treccani.it/enciclopedia/trafalgar/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia del 21 ottobre 1805 tra flotta inglese di Nelson e franco-spagnola."
+      }
     },
     {
       "numero": 62,
@@ -1249,7 +1413,15 @@
       "corretta": "D",
       "curiosita": "la guerra civile americana fece circa 620.000 morti: fu la più sanguinosa della storia degli Stati Uniti.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Secessione",
+        "url": "https://www.treccani.it/enciclopedia/secessione/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Guerra di secessione 'negli anni 1861-65'."
+      }
     },
     {
       "numero": 63,
@@ -1264,12 +1436,20 @@
       "corretta": "A",
       "curiosita": "le potenze europee ridisegnarono la carta del continente dopo la caduta di Napoleone.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Congresso di Vienna",
+        "url": "https://www.treccani.it/enciclopedia/congresso-di-vienna/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Negoziati svoltisi 1814-15."
+      }
     },
     {
       "numero": 64,
       "epoca": "Ottocento",
-      "titolo": "Alexander Graham Bell brevetta il telefono",
+      "titolo": "Alexander Graham Bell presenta la domanda di brevetto per il telefono",
       "opzioni": [
         "1858",
         "1876",
@@ -1279,7 +1459,15 @@
       "corretta": "B",
       "curiosita": "nel 2002 la Camera degli Stati Uniti ha riconosciuto i meriti di Antonio Meucci nell'invenzione del telefono.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Bell, Alexander Graham",
+        "url": "https://www.treccani.it/enciclopedia/alexander-graham-bell/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Il 6 febbraio 1876 presentò la domanda di brevetto per il telefono."
+      }
     },
     {
       "numero": 65,
@@ -1299,17 +1487,25 @@
     {
       "numero": 66,
       "epoca": "Ottocento",
-      "titolo": "Battaglia navale di Trafalgar vinta dalla flotta britannica di Nelson",
+      "titolo": "Garibaldi guida la spedizione dei Mille",
       "opzioni": [
-        "1798",
-        "1805",
-        "1812",
-        "1815"
+        "1848",
+        "1859",
+        "1860",
+        "1870"
       ],
-      "corretta": "B",
-      "curiosita": "la vittoria assicurò alla Gran Bretagna il primato marittimo, ma l'ammiraglio Nelson morì durante lo scontro.",
+      "corretta": "C",
+      "curiosita": "l'impresa dei Mille è una delle tappe decisive del Risorgimento italiano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Garibaldi, Giuseppe",
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-garibaldi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Sezione «L'impresa dei Mille»: 'Giuntagli nell'aprile del 1860...'. Il giorno dello sbarco a Marsala non è stato controllato."
+      }
     },
     {
       "numero": 67,
@@ -1324,7 +1520,14 @@
       "corretta": "D",
       "curiosita": "il programma della Giovine Italia puntava a un'Italia unita, indipendente e repubblicana.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Mazzini, Giuseppe",
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-mazzini/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce cita il Manifesto del 1831 ma non la fondazione della Giovine Italia a Marsiglia."
+      }
     },
     {
       "numero": 68,
@@ -1339,12 +1542,20 @@
       "corretta": "B",
       "curiosita": "il cinematografo dei fratelli Lumière segnò la nascita del cinema come spettacolo pubblico.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cinema",
+        "url": "https://www.treccani.it/enciclopedia/cinema/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Prima proiezione a pagamento dei Lumière il 28 dicembre 1895 a Parigi."
+      }
     },
     {
       "numero": 69,
       "epoca": "Ottocento",
-      "titolo": "Breccia di Porta Pia: Roma diventa capitale d'Italia",
+      "titolo": "Breccia di Porta Pia: l'esercito italiano occupa Roma",
       "opzioni": [
         "1855",
         "1865",
@@ -1354,7 +1565,15 @@
       "corretta": "C",
       "curiosita": "Roma divenne capitale d'Italia nel 1871, un anno dopo Porta Pia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Porta Pia",
+        "url": "https://www.treccani.it/enciclopedia/porta-pia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Attacco principale del 20 settembre 1870 per l'occupazione di Roma."
+      }
     },
     {
       "numero": 70,
@@ -1369,22 +1588,38 @@
       "corretta": "D",
       "curiosita": "il primo re d'Italia, Vittorio Emanuele II, mantenne il numero «II» che aveva come re di Sardegna.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Risorgimento",
+        "url": "https://www.treccani.it/enciclopedia/risorgimento/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Proclamazione del Regno d'Italia (1861) da parte del Parlamento di Torino."
+      }
     },
     {
       "numero": 71,
       "epoca": "Ottocento",
-      "titolo": "Alessandro Volta presenta la pila",
+      "titolo": "Battaglia di Waterloo: sconfitta definitiva di Napoleone",
       "opzioni": [
-        "1784",
-        "1787",
-        "1800",
-        "1819"
+        "1789",
+        "1805",
+        "1815",
+        "1830"
       ],
       "corretta": "C",
-      "curiosita": "l'unità di misura della tensione elettrica, il volt, ricorda il nome di Alessandro Volta.",
+      "curiosita": "la battaglia si combatté il 18 giugno 1815, a circa 15 km a sud di Bruxelles.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Waterloo",
+        "url": "https://www.treccani.it/enciclopedia/waterloo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia decisiva della settima coalizione antinapoleonica, 18 giugno 1815."
+      }
     },
     {
       "numero": 72,
@@ -1399,7 +1634,14 @@
       "corretta": "D",
       "curiosita": "ormai completamente sordo, Beethoven non sentì gli applausi del pubblico finché non fu voltato verso la platea.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Ludwig van Beethoven",
+        "url": "https://www.treccani.it/enciclopedia/ludwig-van-beethoven/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce data la nona sinfonia agli anni 1819-23 (composizione) e non cita la prima esecuzione del 1824."
+      }
     },
     {
       "numero": 73,
@@ -1429,7 +1671,15 @@
       "corretta": "B",
       "curiosita": "guidata da Otto von Bismarck, la Germania divenne una grande potenza industriale e militare europea.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Germania",
+        "url": "https://www.treccani.it/enciclopedia/germania_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Proclamazione dell'impero il 18 gennaio 1871."
+      }
     },
     {
       "numero": 75,
@@ -1444,7 +1694,15 @@
       "corretta": "B",
       "curiosita": "l'opera debuttò al Cairo nel dicembre 1871 con scenografie e costumi di grande fasto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Aida",
+        "url": "https://www.treccani.it/enciclopedia/aida/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Opera di Verdi 'rappresentata per la prima volta al Cairo nel 1871'."
+      }
     },
     {
       "numero": 76,
@@ -1459,7 +1717,15 @@
       "corretta": "B",
       "curiosita": "nata a Ginevra, l'organizzazione si diffuse rapidamente per assistere i feriti nei conflitti.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Croce Rossa internazionale",
+        "url": "https://www.treccani.it/enciclopedia/croce-rossa-internazionale/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Comitato internazionale della Croce Rossa istituito a Ginevra nel 1863."
+      }
     },
     {
       "numero": 77,
@@ -1474,7 +1740,15 @@
       "corretta": "B",
       "curiosita": "il romanzo è il capolavoro del verismo italiano ed è ambientato nel villaggio di Aci Trezza.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "I Malavoglia",
+        "url": "https://www.treccani.it/enciclopedia/i-malavoglia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Romanzo (1881) di Verga."
+      }
     },
     {
       "numero": 78,
@@ -1489,7 +1763,15 @@
       "corretta": "B",
       "curiosita": "i suoi funerali a Milano radunarono una folla immensa e spontanea.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Verdi, Giuseppe",
+        "url": "https://www.treccani.it/enciclopedia/giuseppe-verdi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morto a Milano il 27 gennaio 1901."
+      }
     },
     {
       "numero": 79,
@@ -1504,7 +1786,15 @@
       "corretta": "A",
       "curiosita": "il personaggio di Dracula è forse ispirato in parte a Vlad III di Valacchia, ma gli storici ne discutono.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Dracula",
+        "url": "https://www.treccani.it/enciclopedia/dracula/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Romanzo 'pubblicato nel 1897 da B. Stoker'."
+      }
     },
     {
       "numero": 80,
@@ -1519,7 +1809,15 @@
       "corretta": "A",
       "curiosita": "Mary Shelley iniziò a scrivere «Frankenstein» a soli 18 anni, durante una vacanza in Svizzera.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Frankenstein",
+        "url": "https://www.treccani.it/enciclopedia/frankenstein/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Romanzo di Mary Shelley 'pubblicato nel 1818'."
+      }
     },
     {
       "numero": 81,
@@ -1549,7 +1847,15 @@
       "corretta": "B",
       "curiosita": "il volo durò pochi secondi ma inaugurò l'era dell'aviazione a motore.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Aviazione",
+        "url": "https://www.treccani.it/enciclopedia/aviazione_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'1903 (primo volo dei fratelli Wright)'; la voce non cita Kitty Hawk."
+      }
     },
     {
       "numero": 83,
@@ -1564,7 +1870,14 @@
       "corretta": "D",
       "curiosita": "nel 1905 Einstein pubblicò anche i lavori sull'effetto fotoelettrico e sul moto browniano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Albert Einstein",
+        "url": "https://www.treccani.it/enciclopedia/albert-einstein/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce parla della relatività speciale senza l'anno 1905 (il 1905 è il dottorato)."
+      }
     },
     {
       "numero": 84,
@@ -1579,7 +1892,15 @@
       "corretta": "D",
       "curiosita": "la Costituzione italiana fu firmata dal capo provvisorio dello Stato Enrico De Nicola.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Costituzione italiana",
+        "url": "https://www.treccani.it/enciclopedia/costituzione-italiana/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'È entrato in vigore nel 1948'."
+      }
     },
     {
       "numero": 85,
@@ -1594,7 +1915,15 @@
       "corretta": "B",
       "curiosita": "il canale collega l'oceano Atlantico al Pacifico evitando di circumnavigare il Sud America.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Canale di Panama",
+        "url": "https://www.treccani.it/enciclopedia/canale-di-panama/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Opera completata nel 1914."
+      }
     },
     {
       "numero": 86,
@@ -1609,7 +1938,15 @@
       "corretta": "C",
       "curiosita": "«Sputnik» significa «compagno di viaggio» in russo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Sputnik",
+        "url": "https://www.treccani.it/enciclopedia/sputnik/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Lanciato il 4 ottobre 1957."
+      }
     },
     {
       "numero": 87,
@@ -1624,7 +1961,15 @@
       "corretta": "C",
       "curiosita": "il successo del film segnò la rapida fine dell'epoca del cinema muto.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Warner Bros.",
+        "url": "https://www.treccani.it/enciclopedia/warner-bros/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Il cantante di jazz (1927)'."
+      }
     },
     {
       "numero": 88,
@@ -1639,7 +1984,14 @@
       "corretta": "A",
       "curiosita": "il discorso fu tenuto sui gradini del Lincoln Memorial davanti a circa 250.000 persone.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "King, Martin Luther",
+        "url": "https://www.treccani.it/enciclopedia/martin-luther-king/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce non cita il discorso «I Have a Dream» (1963 è l'anno di un altro libro)."
+      }
     },
     {
       "numero": 89,
@@ -1654,7 +2006,14 @@
       "corretta": "A",
       "curiosita": "al suo posto salì al trono il fratello minore, Giorgio VI, padre della futura regina Elisabetta II.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Edoardo VIII",
+        "url": "https://www.treccani.it/enciclopedia/edoardo-viii_(Dizionario-di-Storia)/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce data l'ascesa al trono (20 gennaio 1936) e parla di abdicazione, ma il passaggio con l'anno dell'abdicazione non è stato letto."
+      }
     },
     {
       "numero": 90,
@@ -1669,7 +2028,15 @@
       "corretta": "A",
       "curiosita": "Hitler sfruttò l'incendio per sospendere le libertà civili in Germania.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Reichstag",
+        "url": "https://www.treccani.it/enciclopedia/reichstag/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Incendio del palazzo del Parlamento a Berlino il 27 febbraio 1933."
+      }
     },
     {
       "numero": 91,
@@ -1684,7 +2051,15 @@
       "corretta": "A",
       "curiosita": "il divieto di produrre e vendere alcolici durò fino al 1933 e favorì il contrabbando criminale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Proibizionismo",
+        "url": "https://www.treccani.it/enciclopedia/proibizionismo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "In vigore negli USA dal 1920 al 1933."
+      }
     },
     {
       "numero": 92,
@@ -1714,7 +2089,15 @@
       "corretta": "B",
       "curiosita": "la Primavera di Praga fu fermata in agosto dai carri armati del Patto di Varsavia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cecoslovacchia",
+        "url": "https://www.treccani.it/enciclopedia/cecoslovacchia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Riforme sfociate 'nel 1968 nell'avvio della primavera di Praga'."
+      }
     },
     {
       "numero": 94,
@@ -1744,12 +2127,20 @@
       "corretta": "C",
       "curiosita": "da Caporetto è nato il modo di dire «una caporetto» per indicare una grave sconfitta.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Caporetto",
+        "url": "https://www.treccani.it/enciclopedia/caporetto/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia combattuta nel 1917."
+      }
     },
     {
       "numero": 96,
       "epoca": "Novecento",
-      "titolo": "Topolino debutta nel cortometraggio Steamboat Willie",
+      "titolo": "Walt Disney crea Topolino",
       "opzioni": [
         "1928",
         "1932",
@@ -1759,7 +2150,15 @@
       "corretta": "A",
       "curiosita": "«Steamboat Willie» fu uno dei primi cartoni animati con sonoro sincronizzato.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Topolino",
+        "url": "https://www.treccani.it/enciclopedia/topolino/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Personaggio 'creato da W. Disney nel 1928'; la voce non cita Steamboat Willie."
+      }
     },
     {
       "numero": 97,
@@ -1774,7 +2173,15 @@
       "corretta": "C",
       "curiosita": "l'Empire State Building restò il grattacielo più alto del mondo per quasi quarant'anni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "New York",
+        "url": "https://www.treccani.it/enciclopedia/new-york/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Empire State Building, 1931'."
+      }
     },
     {
       "numero": 98,
@@ -1789,7 +2196,15 @@
       "corretta": "D",
       "curiosita": "Regno Unito e Francia dichiararono guerra alla Germania due giorni dopo l'invasione della Polonia.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Seconda guerra mondiale",
+        "url": "https://www.treccani.it/enciclopedia/seconda-guerra-mondiale/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Il 1° settembre 1939 la Polonia fu invasa'."
+      }
     },
     {
       "numero": 99,
@@ -1819,7 +2234,15 @@
       "corretta": "B",
       "curiosita": "l'armistizio di Cassibile fu firmato il 3 settembre, ma reso noto solo l'8, causando il caos nell'esercito italiano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cassibile",
+        "url": "https://www.treccani.it/enciclopedia/cassibile/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Armistizio firmato il 3 settembre 1943."
+      }
     },
     {
       "numero": 101,
@@ -1864,7 +2287,15 @@
       "corretta": "C",
       "curiosita": "«1000 canzoni in tasca»: lo slogan sintetizzò la rivoluzione della musica digitale lanciata da Apple.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "iPod",
+        "url": "https://www.treccani.it/enciclopedia/ipod/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Prodotto da Apple 'dall'ott. 2001'."
+      }
     },
     {
       "numero": 104,
@@ -1879,7 +2310,15 @@
       "corretta": "C",
       "curiosita": "pur mantenendo la denominazione «Tokyo 2020», i Giochi si tennero nell'estate del 2021.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Tokyo",
+        "url": "https://www.treccani.it/enciclopedia/tokyo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi olimpici del 2020 'rinviati al 2021 a causa della pandemia'."
+      }
     },
     {
       "numero": 105,
@@ -1894,7 +2333,15 @@
       "corretta": "C",
       "curiosita": "la velocista australiana Cathy Freeman accese il braciere olimpico e vinse l'oro nei 400 metri.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Sydney",
+        "url": "https://www.treccani.it/enciclopedia/sydney/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi Olimpici del 2000."
+      }
     },
     {
       "numero": 106,
@@ -1954,7 +2401,15 @@
       "corretta": "B",
       "curiosita": "nacque inizialmente in ambito universitario negli Stati Uniti prima di diffondersi a livello globale.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Facebook",
+        "url": "https://www.treccani.it/enciclopedia/facebook/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Fondato nel febbraio 2004."
+      }
     },
     {
       "numero": 110,
@@ -1969,7 +2424,15 @@
       "corretta": "B",
       "curiosita": "nato nel 2006, si affermò per i messaggi brevi in tempo reale e per il dibattito pubblico digitale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Twitter",
+        "url": "https://www.treccani.it/enciclopedia/twitter/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Prototipo creato a San Francisco nel marzo 2006."
+      }
     },
     {
       "numero": 111,
@@ -2014,7 +2477,14 @@
       "corretta": "B",
       "curiosita": "Cristoforetti aveva già battuto in precedenza il record di permanenza femminile in orbita per un singolo volo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Cristoforetti, Samantha",
+        "url": "https://www.treccani.it/enciclopedia/samantha-cristoforetti/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce cita la missione dall'aprile 2022 ma non il comando della ISS."
+      }
     },
     {
       "numero": 114,
@@ -2059,7 +2529,15 @@
       "corretta": "B",
       "curiosita": "il romanzo di J.K. Rowling diede origine a uno dei fenomeni editoriali e cinematografici più popolari.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Rowling, Joanne Kathleen",
+        "url": "https://www.treccani.it/enciclopedia/joanne-kathleen-rowling/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Harry Potter and the philosopher's stone (1997)."
+      }
     },
     {
       "numero": 117,
@@ -2104,7 +2582,15 @@
       "corretta": "D",
       "curiosita": "la scintilla della Primavera araba fu il gesto del venditore ambulante tunisino Mohamed Bouazizi, a fine 2010.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Primavera araba",
+        "url": "https://www.treccani.it/enciclopedia/primavera-araba/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Proteste 'nel corso del 2011'."
+      }
     },
     {
       "numero": 120,
