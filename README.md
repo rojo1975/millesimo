@@ -94,7 +94,7 @@ La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora spo
 
 ## Note sui dati
 
-Nei JSON c'è almeno un'incoerenza di epoca: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre la regola del generatore assegna il 2000 al Novecento.
+Epoche per anno (quando il JSON non le indica): Antichità fino al 476, Medioevo 477–1491, Età moderna 1492–1799, Ottocento 1800–1900, Novecento 1901–1999, «Dal 2000» dal 2000 in poi. Il 2000 è «Dal 2000» perché lo dice il nome dell'epoca (D23).
 
 ## Licenze
 

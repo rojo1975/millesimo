@@ -1038,7 +1038,7 @@
     },
     {
       "numero": 670,
-      "epoca": "Medioevo",
+      "epoca": "Dal 2000",
       "titolo": "Scoperta delle tombe reali nella cattedrale di Leicester attribuite a Riccardo III",
       "opzioni": [
         "1485",
@@ -1053,7 +1053,7 @@
     },
     {
       "numero": 671,
-      "epoca": "Medioevo",
+      "epoca": "Età moderna",
       "titolo": "Cristoforo Colombo approda nelle Americhe",
       "opzioni": [
         "1453",
@@ -1068,7 +1068,7 @@
     },
     {
       "numero": 672,
-      "epoca": "Medioevo",
+      "epoca": "Età moderna",
       "titolo": "Trattato di Tordesillas che spartisce il Nuovo Mondo tra Spagna e Portogallo",
       "opzioni": [
         "1479",
@@ -1083,7 +1083,7 @@
     },
     {
       "numero": 673,
-      "epoca": "Medioevo",
+      "epoca": "Età moderna",
       "titolo": "Vasco da Gama circumnaviga l'Africa e raggiunge Calicut in India",
       "opzioni": [
         "1488",
@@ -1218,7 +1218,7 @@
     },
     {
       "numero": 682,
-      "epoca": "Medioevo",
+      "epoca": "Età moderna",
       "titolo": "Riconquista di Granada da parte dei Re Cattolici che chiude la Reconquista iberica",
       "opzioni": [
         "1469",
@@ -2073,7 +2073,7 @@
     },
     {
       "numero": 739,
-      "epoca": "Età moderna",
+      "epoca": "Ottocento",
       "titolo": "Alessandro Volta inventa la pila elettrica",
       "opzioni": [
         "1774",
@@ -2853,7 +2853,7 @@
     },
     {
       "numero": 791,
-      "epoca": "Ottocento",
+      "epoca": "Novecento",
       "titolo": "Il compositore Giuseppe Verdi muore a Milano",
       "opzioni": [
         "1887",
@@ -3773,10 +3773,10 @@
       "opzioni": [
         "2022",
         "2024",
-        "2026",
-        "2028"
+        "2025",
+        "2026"
       ],
-      "corretta": "C",
+      "corretta": "D",
       "curiosita": "i Giochi invernali si svolgono tra Milano e Cortina d'Ampezzo nel febbraio-marzo 2026.",
       "livello": 1,
       "delicato": false
@@ -4476,12 +4476,12 @@
       "epoca": "Dal 2000",
       "titolo": "Muore papa Francesco: il conclave elegge Leone XIV, primo papa nato negli Stati Uniti",
       "opzioni": [
-        "2025",
-        "2026",
-        "2027",
-        "2029"
+        "2021",
+        "2023",
+        "2024",
+        "2025"
       ],
-      "corretta": "A",
+      "corretta": "D",
       "curiosita": "Robert Prevost, arcivescovo nato a Chicago, scelse il nome in riferimento a Leone XIII, pontefice della dottrina sociale della Chiesa.",
       "livello": 1,
       "delicato": false

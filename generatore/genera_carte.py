@@ -641,13 +641,13 @@ def anno_numerico(s):
 def epoca_da_anno(n):
     if n <= 476:
         return 'ANTICHITÀ'
-    if n < 1500:
+    if n < 1492:              # convenzione scolastica italiana: l'Età moderna comincia con il 1492
         return 'MEDIOEVO'
     if n < 1800:
         return 'ETÀ MODERNA'
     if n <= 1900:
         return 'OTTOCENTO'
-    if n <= 2000:
+    if n < 2000:              # il 2000 è già «Dal 2000» (come dice il nome dell'epoca)
         return 'NOVECENTO'
     return 'DAL 2000 A OGGI'
 

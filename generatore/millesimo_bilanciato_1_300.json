@@ -1428,7 +1428,7 @@
     },
     {
       "numero": 96,
-      "epoca": "Medioevo",
+      "epoca": "Età moderna",
       "titolo": "Cristoforo Colombo raggiunge le Americhe",
       "opzioni": [
         "1420",
@@ -4461,12 +4461,12 @@
       "epoca": "Dal 2000",
       "titolo": "Olimpiadi estive di Parigi",
       "opzioni": [
-        "2022",
+        "2019",
+        "2023",
         "2024",
-        "2026",
-        "2028"
+        "2025"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "la cerimonia di apertura delle Olimpiadi di Parigi 2024 si svolse lungo la Senna anziché in uno stadio.",
       "livello": 1,
       "delicato": false

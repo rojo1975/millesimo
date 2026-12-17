@@ -1149,7 +1149,7 @@
     },
     {
       "numero": 50,
-      "epoca": "Età moderna",
+      "epoca": "Medioevo",
       "titolo": "Costantinopoli cade in mano ai Turchi ottomani",
       "opzioni": [
         "1204",
@@ -1195,7 +1195,7 @@
     },
     {
       "numero": 52,
-      "epoca": "Età moderna",
+      "epoca": "Ottocento",
       "titolo": "Alessandro Volta annuncia l'invenzione della pila elettrica",
       "opzioni": [
         "1774",
@@ -1823,7 +1823,7 @@
     },
     {
       "numero": 78,
-      "epoca": "Ottocento",
+      "epoca": "Novecento",
       "titolo": "Il compositore Giuseppe Verdi muore a Milano",
       "opzioni": [
         "1887",
@@ -2503,12 +2503,12 @@
       "epoca": "Dal 2000",
       "titolo": "Muore papa Francesco: il conclave elegge Leone XIV",
       "opzioni": [
-        "2025",
-        "2026",
-        "2027",
-        "2029"
+        "2021",
+        "2023",
+        "2024",
+        "2025"
       ],
-      "corretta": "A",
+      "corretta": "D",
       "curiosita": "Robert Prevost, arcivescovo nato a Chicago, scelse il nome in riferimento a Leone XIII, pontefice della dottrina sociale della Chiesa.",
       "livello": 1,
       "delicato": false,
@@ -2717,7 +2717,7 @@
     },
     {
       "numero": 116,
-      "epoca": "Dal 2000",
+      "epoca": "Novecento",
       "titolo": "Viene pubblicato il primo libro della saga di Harry Potter (Harry Potter e la pietra filosofale)",
       "opzioni": [
         "1993",
@@ -5020,12 +5020,12 @@
       "epoca": "Dal 2000",
       "titolo": "Si disputa in Sudafrica il primo Mondiale di calcio organizzato in Africa",
       "opzioni": [
-        "2006",
-        "2008",
-        "2009",
-        "2010"
+        "2010",
+        "2011",
+        "2012",
+        "2014"
       ],
-      "corretta": "D",
+      "corretta": "A",
       "curiosita": "la Spagna vinse il titolo grazie al gol di Andrés Iniesta nei tempi supplementari contro i Paesi Bassi.",
       "livello": 1,
       "delicato": false,
