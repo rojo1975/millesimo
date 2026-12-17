@@ -12,11 +12,19 @@ stampare: 9 carte per foglio (63 × 88 mm), fronte e retro, con abbondanza di
 USO
     pip install reportlab
     python genera_carte.py nuove_carte.json
-    python genera_carte.py nuove_carte.json -o mie_carte.pdf --modalita entrambi
+    python genera_carte.py nuove_carte.json -o mie_carte.pdf --modalita classico
 
 OPZIONI
     -o, --output        nome del PDF (default: <json>.pdf)
-    -m, --modalita      classico | esperti | entrambi      (default: classico)
+    -m, --modalita      finestra | classico | esperti | entrambi   (default: finestra)
+                        finestra = Millesimo – Ogni anno al suo posto: fronte col solo fatto,
+                        retro con titolo breve, anno coniato e curiosità
+    --senza-ribilancia  classico: non spostare la risposta giusta (di default la posizione A-D
+                        diventa casuale, mantenendo la distanza delle date sbagliate)
+    --per-epoca N       al massimo N carte per epoca (prima livello 1, poi 2, poi 3)
+    --solo-verificate   solo le carte con una fonte autorevole verificata
+    --stampa-fonte      finestra: scrive in piccolo sul retro il nome della fonte verificata
+    --fonti FILE        elenco delle fonti autorevoli (default: fonti_autorevoli.json)
     --inizio N          numero della prima carta se nel JSON non è indicato (default: 1)
     --seed N            seme per la posizione casuale della risposta giusta (default: 1)
     --fonts-dir DIR     cartella dei font Cardo/Poppins (default: ./fonts)
@@ -40,6 +48,22 @@ FORMATO DEL JSON
     delicato    (facoltativo)  true se il tema è delicato per i bambini (stragi, terrorismo,
                                persecuzioni, bombe atomiche, esecuzioni e omicidi, epidemie,
                                grandi disastri): sulla carta compare il triangolo «!»
+    breve       (facoltativo)  titolo corto per il retro della modalità finestra
+    fonte       (consigliato)  da dove viene l'anno. Un oggetto, o una lista se sono più d'una:
+                  "fonte": {
+                    "opera": "Treccani – Dizionario di Storia",     nome della fonte
+                    "voce": "Roma",                                  voce o capitolo
+                    "url": "https://www.treccani.it/...",           link (se esiste)
+                    "stato": "verificata",                           verificata | proposta
+                    "verificata_il": "2026-12-17",                   data del controllo
+                    "nota": "data tradizionale secondo Varrone"      facoltativa
+                  }
+                «verificata» = qualcuno ha aperto la fonte e conferma evento e anno.
+                Vale solo per fonti autorevoli e professionali (enciclopedie professionali,
+                istituzioni, musei, archivi, editori accademici) elencate in
+                fonti_autorevoli.json; Wikipedia e siti amatoriali sono rifiutati.
+                Una fonte verificata richiede "url" o "voce" e "verificata_il".
+                «proposta» = trovata ma non ancora controllata.
 
     E poi UNA di queste tre forme per le risposte:
 
@@ -441,6 +465,11 @@ def draw_back_finestra(c, card, x0, y0, edge):
         T(c, ln, cx, yy, 'Pop', fsize, NAVY, align='c')
         yy += flead
     T(c, '#%d' % card['n'], cx, y0 + 82.4, 'Pop', 4.8, GREY_L, align='c')
+    if STAMPA_FONTE[0]:
+        ver = [f for f in card.get('fonti') or [] if f['stato'] == 'verificata']
+        if ver:
+            nome = ver[0]['opera'].split(' – ')[0].split(' - ')[0]
+            T(c, 'Fonte: ' + nome, cx, y0 + 79.0, 'Pop', 4.2, GREY_L, align='c')
     if card.get('level'):
         dots(c, x0 + 9.5 + DOTS_W, y0 + 81.3, card['level'], col, HexColor('#C9C4B8'))
     if card.get('sens'):
@@ -683,6 +712,7 @@ def normalizza_carta(raw, idx, inizio, auto_dc):
             errori.append('"livello" deve essere 1, 2 o 3')
             livello = None
     delicato = bool(raw.get('delicato', False))
+    fonti = normalizza_fonte(raw.get('fonte'), errori)
     if errori:
         raise ValueError('%s (%s): %s.' % (etichetta, titolo[:40] or 'senza titolo', '; '.join(errori)))
 
@@ -700,7 +730,98 @@ def normalizza_carta(raw, idx, inizio, auto_dc):
     n = raw.get('numero', inizio + idx)
     return dict(n=int(n), epoch=epoca, title=titolo, opts=opts, letter=letter, year=anno,
                 fact=str(raw.get('curiosita', '')).strip(), level=livello, sens=delicato,
-                short=str(raw.get('breve', '')).strip())
+                short=str(raw.get('breve', '')).strip(), fonti=fonti)
+
+
+# ------------------------------------------------------------------ fonti
+STATI_FONTE = ('verificata', 'proposta')
+
+
+def normalizza_fonte(f, errori):
+    """Legge il campo «fonte» (un oggetto, o una lista di oggetti se le fonti sono più d'una).
+    Restituisce una lista di dizionari puliti, vuota se la carta non ha fonte."""
+    if f in (None, '', [], {}):
+        return []
+    elenco = f if isinstance(f, list) else [f]
+    out = []
+    for i, x in enumerate(elenco, 1):
+        dove = '"fonte"' if len(elenco) == 1 else '"fonte" n. %d' % i
+        if not isinstance(x, dict):
+            errori.append('%s deve essere un oggetto con "opera", "stato", ...' % dove)
+            continue
+        d = {k: str(x.get(k, '')).strip() for k in ('opera', 'voce', 'url', 'stato', 'verificata_il', 'nota')}
+        if not d['opera']:
+            errori.append('%s: manca "opera" (es. "Treccani – Dizionario di Storia")' % dove)
+        if d['stato'] not in STATI_FONTE:
+            errori.append('%s: "stato" deve essere "verificata" o "proposta"' % dove)
+        if d['url'] and not re.match(r'^https?://\S+$', d['url']):
+            errori.append('%s: "url" non valido' % dove)
+        if d['stato'] == 'verificata':
+            if not (d['url'] or d['voce']):
+                errori.append('%s: una fonte verificata deve avere "url" oppure "voce"' % dove)
+            if not re.match(r'^\d{4}-\d{2}-\d{2}$', d['verificata_il']):
+                errori.append('%s: una fonte verificata deve avere "verificata_il" nel formato AAAA-MM-GG' % dove)
+            motivo = fonte_non_autorevole(d)
+            if motivo:
+                errori.append('%s: "%s" non è tra le fonti autorevoli (%s); aggiungila a fonti_autorevoli.json '
+                              'solo se è un\'enciclopedia professionale, un\'istituzione o un editore accademico'
+                              % (dove, d['url'] or d['opera'], motivo))
+        out.append(d)
+    return out
+
+
+FONTI_AUTOREVOLI = [None]
+STAMPA_FONTE = [False]
+
+
+def carica_fonti_autorevoli(path=None):
+    path = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonti_autorevoli.json')
+    if not os.path.exists(path):
+        FONTI_AUTOREVOLI[0] = {'domini': {}, 'opere_a_stampa': [], 'esclusi': {}}
+        warn('Manca %s: nessuna fonte potrà risultare verificata.' % os.path.basename(path))
+        return
+    with open(path, encoding='utf-8') as f:
+        FONTI_AUTOREVOLI[0] = json.load(f)
+
+
+def _dominio(url):
+    m = re.match(r'^https?://([^/:?#]+)', url.lower())
+    return m.group(1) if m else ''
+
+
+def fonte_non_autorevole(d):
+    """None se la fonte è ammessa, altrimenti il motivo."""
+    if FONTI_AUTOREVOLI[0] is None:
+        carica_fonti_autorevoli()
+    cfg = FONTI_AUTOREVOLI[0]
+    if d['url']:
+        host = _dominio(d['url'])
+        for dom, perche in cfg.get('esclusi', {}).items():
+            if host == dom or host.endswith('.' + dom):
+                return perche
+        for dom in cfg.get('domini', {}):
+            if host == dom or host.endswith('.' + dom):
+                return None
+        return 'dominio %s non in elenco' % host
+    opera = d['opera'].lower()
+    if any(o.lower() in opera for o in cfg.get('opere_a_stampa', [])):
+        return None
+    return 'opera a stampa non in elenco'
+
+
+def stato_fonte(card):
+    if any(f['stato'] == 'verificata' for f in card.get('fonti') or []):
+        return 'verificata'
+    if card.get('fonti'):
+        return 'proposta'
+    return 'mancante'
+
+
+def riepilogo_fonti(carte):
+    conta = {'verificata': 0, 'proposta': 0, 'mancante': 0}
+    for c in carte:
+        conta[stato_fonte(c)] += 1
+    return conta
 
 
 # ------------------------------------------------------------------ ribilanciamento delle risposte A-D
@@ -837,6 +958,12 @@ def main():
     ap.add_argument('--no-auto-dc', action='store_true')
     ap.add_argument('--livelli', help='solo questi livelli, es. 1,2')
     ap.add_argument('--senza-delicate', action='store_true', help='esclude le carte con tema delicato')
+    ap.add_argument('--solo-verificate', action='store_true',
+                    help='stampa solo le carte con una fonte autorevole verificata')
+    ap.add_argument('--stampa-fonte', action='store_true',
+                    help='finestra: scrive in piccolo sul retro il nome della fonte verificata')
+    ap.add_argument('--fonti', help='elenco delle fonti autorevoli (default fonti_autorevoli.json '
+                                    'accanto allo script)')
     a = ap.parse_args()
 
     RNG_SEED[0] = a.seed
@@ -845,6 +972,8 @@ def main():
         BLEED_ACTIVE[0] = 0.0
     out = a.output or os.path.splitext(a.json)[0] + '.pdf'
     prepara_font(a.fonts_dir)
+    carica_fonti_autorevoli(a.fonti)
+    STAMPA_FONTE[0] = a.stampa_fonte
     carte = carica(a.json, a.inizio, not a.no_auto_dc)
     if a.livelli:
         try:
@@ -854,6 +983,8 @@ def main():
         carte = [x for x in carte if x['level'] is None or x['level'] in ok]
     if a.senza_delicate:
         carte = [x for x in carte if not x['sens']]
+    if a.solo_verificate:
+        carte = [x for x in carte if stato_fonte(x) == 'verificata']
     if a.per_epoca:
         scelte = []
         for ep in EPOCHS:
@@ -867,6 +998,8 @@ def main():
     for w in WARNINGS:
         print('ATTENZIONE:', w, file=sys.stderr)
     print('Fatto: %d carte -> %s' % (len(carte), out))
+    r = riepilogo_fonti(carte)
+    print('Fonti: %d verificate, %d solo proposte, %d senza fonte' % (r['verificata'], r['proposta'], r['mancante']))
 
 
 if __name__ == '__main__':

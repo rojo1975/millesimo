@@ -24,3 +24,14 @@ Il vecchio gioco con le date A-D funziona ancora:
    python genera_carte.py millesimo_bilanciato_1_300.json -m classico
    Ora la risposta giusta viene spostata in una posizione casuale (A, B, C o D)
    mantenendo la difficoltà. Per lasciare le date come sono nel JSON: --senza-ribilancia
+
+FONTI
+   Ogni carta può avere il campo "fonte" (formato in testa a genera_carte.py).
+   - "verificata": la fonte è stata aperta e conferma evento e anno. Sono ammesse
+     solo fonti autorevoli e professionali, elencate in fonti_autorevoli.json
+     (Treccani, Britannica, Oxford, istituzioni, musei, archivi...). Wikipedia no.
+   - "proposta": trovata ma ancora da controllare.
+   Il generatore stampa a fine lavoro quante carte hanno una fonte verificata.
+   python genera_carte.py prototipo_finestra.json --solo-verificate   (solo carte verificate)
+   python genera_carte.py prototipo_finestra.json --stampa-fonte      (nome della fonte sul retro)
+   python mazzo_prototipo.py ... --solo-verificate                     (mazzo di sole verificate)

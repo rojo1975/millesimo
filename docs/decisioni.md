@@ -2,7 +2,7 @@
 
 Ogni scelta importante sul gioco, con il motivo e le alternative scartate. Il file si aggiorna a ogni modifica importante: le decisioni nuove vanno in fondo, quelle superate restano con la nota «superata da».
 
-Ultimo aggiornamento: 16 dicembre 2026
+Ultimo aggiornamento: 17 dicembre 2026
 
 ---
 
@@ -134,6 +134,23 @@ Ultimo aggiornamento: 16 dicembre 2026
 
 **Perché.** Il repository contiene idea, regole e contenuti del gioco. Un registro unico evita di dover ricostruire più avanti il motivo di ogni scelta.
 
+## D16 · Ogni carta ha una fonte autorevole verificata
+
+**Decisione.**
+- Nel JSON ogni carta ha il campo `fonte` con: opera, voce, url, stato, data del controllo e una nota facoltativa.
+- Lo stato vale «verificata» solo quando la fonte è stata aperta e conferma sia l'evento sia l'anno; altrimenti resta «proposta».
+- Sono ammesse come verificate solo fonti autorevoli e professionali: enciclopedie professionali (Treccani, Britannica, Oxford), istituzioni, musei, archivi, editori accademici. L'elenco sta in `generatore/fonti_autorevoli.json`.
+- Wikipedia, siti di appunti, wiki amatoriali e video sono esclusi: il generatore rifiuta il JSON se una di queste fonti è marcata «verificata».
+- Il generatore dice quante carte hanno una fonte verificata. Con `--solo-verificate` stampa solo quelle, con `--stampa-fonte` scrive il nome della fonte in piccolo sul retro.
+
+**Perché.** Il gioco si basa sulla fiducia nell'anno scritto sulla carta: un errore rovina la partita e la credibilità del prodotto, soprattutto se va in libreria o a scuola. Una fonte per carta, controllata e professionale, permette di rispondere a ogni contestazione.
+
+**Alternative scartate.**
+- Fonti generali per epoca, come nel documento di verifica originale: non permettono di controllare una singola carta.
+- La ricerca automatica su Wikipedia di `verifica_fonti.py`: non è una fonte professionale e sbaglia abbinamenti (la carta 1, le prime Olimpiadi del 776 a.C., era abbinata alla voce sulle Olimpiadi di Pechino 2008). Resta solo come strumento per trovare spunti.
+
+**Stato al 17 dicembre 2026.** Formato e controlli pronti; nessuna delle 900 carte ha ancora una fonte verificata.
+
 ---
 
 ## Questioni aperte
@@ -143,3 +160,4 @@ Ultimo aggiornamento: 16 dicembre 2026
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
+- [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16).

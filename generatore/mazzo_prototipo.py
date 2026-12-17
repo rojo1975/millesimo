@@ -27,6 +27,8 @@ def main():
     ap.add_argument('--per-epoca', type=int, default=20)
     ap.add_argument('--senza-delicate', action='store_true')
     ap.add_argument('--seed', type=int, default=3)
+    ap.add_argument('--solo-verificate', action='store_true',
+                    help='solo carte con almeno una fonte con stato "verificata"')
     a = ap.parse_args()
 
     visti, carte = set(), []
@@ -40,6 +42,11 @@ def main():
             visti.add(chiave)
             if a.senza_delicate and c.get('delicato'):
                 continue
+            if a.solo_verificate:
+                f = c.get('fonte')
+                elenco = f if isinstance(f, list) else [f] if f else []
+                if not any(isinstance(x, dict) and x.get('stato') == 'verificata' for x in elenco):
+                    continue
             carte.append(c)
 
     rng = random.Random(a.seed)

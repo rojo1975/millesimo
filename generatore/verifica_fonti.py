@@ -8,6 +8,11 @@ Per ogni carta:
  4. se non compare, scarica l'estratto completo della prima voce
 Risultato per carta: FOUND (voce+anno), YEAR_MISSING (voce ok, anno non nel testo),
 NOT_FOUND (nessuna voce plausibile). Cache JSON incrementale.
+
+ATTENZIONE: Wikipedia non è una fonte ammessa per il campo "fonte" con stato
+"verificata" (vedi fonti_autorevoli.json). Questo script serve solo a trovare
+spunti e a segnalare anni sospetti; la fonte da scrivere nel JSON va cercata
+su opere autorevoli (Treccani, Britannica, istituzioni, editori accademici).
 """
 import json
 import os

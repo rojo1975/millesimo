@@ -58,6 +58,8 @@ python materiali_finestra.py prototipo_finestra.json -o materiali
 
 Dettagli e opzioni in [`generatore/Uso.txt`](generatore/Uso.txt). Per un titolo troppo lungo sul retro della carta, aggiungere nel JSON il campo `"breve"`.
 
+Ogni carta può riportare nel campo `fonte` da dove viene l'anno. Come «verificata» valgono solo fonti autorevoli e professionali, elencate in `generatore/fonti_autorevoli.json` (Wikipedia è esclusa). Il generatore conta le carte verificate; `--solo-verificate` stampa solo quelle.
+
 La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora sposta la risposta giusta in una posizione casuale mantenendo la difficoltà; per lasciare le date come nel JSON: `--senza-ribilancia`.
 
 ## Linea di prodotto
@@ -74,6 +76,7 @@ La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora spo
 - [x] Prototipo stampabile (120 carte, plancia, tessere, monete, regolamento)
 - [x] Correzione dello sbilanciamento delle risposte A–D nel generatore
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra
+- [ ] Fonte autorevole verificata per ogni carta (prima le 120 del prototipo)
 - [ ] Decidere l'età in scatola
 - [ ] Verificare il marchio «Millesimo» per giochi (classe 28) su UIBM ed EUIPO
 - [ ] Carte campione definitive e illustrazioni (sei incisioni, una per epoca)
