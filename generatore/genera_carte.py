@@ -641,7 +641,7 @@ def anno_numerico(s):
 def epoca_da_anno(n):
     if n <= 476:
         return 'ANTICHITÀ'
-    if n < 1492:              # convenzione scolastica italiana: l'Età moderna comincia con il 1492
+    if n < 1453:              # l'Età moderna comincia con la caduta di Costantinopoli (1453)
         return 'MEDIOEVO'
     if n < 1800:
         return 'ETÀ MODERNA'
