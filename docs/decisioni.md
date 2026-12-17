@@ -139,7 +139,7 @@ Ultimo aggiornamento: 17 dicembre 2026
 **Decisione.**
 - Nel JSON ogni carta ha il campo `fonte` con: opera, voce, url, stato, data del controllo e una nota facoltativa.
 - Lo stato vale «verificata» solo quando la fonte è stata aperta e conferma sia l'evento sia l'anno; altrimenti resta «proposta».
-- Sono ammesse come verificate solo fonti autorevoli e professionali: enciclopedie professionali (Treccani, Britannica, Oxford), istituzioni, musei, archivi, editori accademici. L'elenco sta in `generatore/fonti_autorevoli.json`.
+- Sono ammesse come verificate solo fonti autorevoli e professionali: enciclopedie professionali (Treccani, Britannica, Oxford), istituzioni, musei, archivi, editori accademici. L'elenco sta in `generatore/fonti_autorevoli.json`. Il 17 dicembre 2026 Giovanni ha chiesto di poter usare all'occorrenza CERN, NASA, Santa Sede, CIO, FIFA e OMS: i siti ufficiali di questi enti (home.cern e cern.ch, nasa.gov, vatican.va, olympics.com e olympic.org, fifa.com, who.int) sono ammessi come fonti verificate, insieme ai loro sottodomini.
 - Wikipedia, siti di appunti, wiki amatoriali e video sono esclusi: il generatore rifiuta il JSON se una di queste fonti è marcata «verificata».
 - Il generatore dice quante carte hanno una fonte verificata. Con `--solo-verificate` stampa solo quelle, con `--stampa-fonte` scrive il nome della fonte in piccolo sul retro.
 

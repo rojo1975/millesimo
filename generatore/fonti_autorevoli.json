@@ -29,7 +29,6 @@
     "bnf.fr": "Bibliothèque nationale de France",
     "nasa.gov": "NASA",
     "esa.int": "Agenzia Spaziale Europea",
-    "cern": "CERN",
     "home.cern": "CERN",
     "nobelprize.org": "Fondazione Nobel",
     "olympics.com": "Comitato Olimpico Internazionale",
@@ -47,7 +46,9 @@
     "ushmm.org": "United States Holocaust Memorial Museum",
     "yadvashem.org": "Yad Vashem",
     "jstor.org": "JSTOR (articoli accademici)",
-    "doi.org": "Articolo accademico con DOI"
+    "doi.org": "Articolo accademico con DOI",
+    "cern.ch": "CERN",
+    "olympic.org": "Comitato Olimpico Internazionale"
   },
   "opere_a_stampa": [
     "Oxford Classical Dictionary",
