@@ -149,7 +149,15 @@ Ultimo aggiornamento: 17 dicembre 2026
 - Fonti generali per epoca, come nel documento di verifica originale: non permettono di controllare una singola carta.
 - La ricerca automatica su Wikipedia di `verifica_fonti.py`: non è una fonte professionale e sbaglia abbinamenti (la carta 1, le prime Olimpiadi del 776 a.C., era abbinata alla voce sulle Olimpiadi di Pechino 2008). Resta solo come strumento per trovare spunti.
 
-**Stato al 17 dicembre 2026.** Formato e controlli pronti; nessuna delle 900 carte ha ancora una fonte verificata.
+**Stato al 17 dicembre 2026.** Formato e controlli pronti. Antichità: 3 carte su 20 verificate su Treccani (Annibale 218 a.C., Cartagine 146 a.C., Confucio 551 a.C. circa). Una carta è in «proposta» per una discrepanza: Piramide di Cheope, dove Treccani data il regno al 2589-2566 a.C. e la carta dice 2560 a.C. Le altre 16 dell'Antichità e le altre epoche sono ancora da fare.
+
+**Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso): la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova).
+
+## D17 · Ordine di aggiornamento: prima questo registro, poi GitHub
+
+**Decisione.** A ogni modifica importante si aggiorna prima `decisioni.md` nel progetto e solo dopo si fa commit e push sul repository.
+
+**Perché.** Il registro è il riferimento delle scelte: il repository deve rispecchiarlo, non il contrario. Richiesto da Giovanni il 17 dicembre 2026, dopo che l'avanzamento delle fonti era stato pubblicato su GitHub prima di aggiornare il progetto.
 
 ---
 
@@ -160,9 +168,5 @@ Ultimo aggiornamento: 17 dicembre 2026
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
-- [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16).
-
-## Avanzamento verifica fonti (17/12/2026)
-- Antichità: 3/20 verificate (Annibale 218, Cartagine 146, Confucio 551 circa), 1 proposta con discrepanza (Piramide di Cheope: Treccani dà il regno 2589-2566 a.C., la carta 2560).
-- Metodo: voce aperta su Treccani con il browser integrato; la ricerca web non restituisce pagine Treccani/Britannica e l'apertura diretta è bloccata.
-- Da fare: le altre 16 carte Antichità, poi le altre epoche.
+- [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 3 su 20 dell'Antichità.
+- [ ] Piramide di Cheope: cambiare la carta in «regno di Cheope» o trovare una fonte che dati la costruzione (D16).
