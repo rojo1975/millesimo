@@ -161,3 +161,8 @@ Ultimo aggiornamento: 17 dicembre 2026
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16).
+
+## Avanzamento verifica fonti (17/12/2026)
+- Antichità: 3/20 verificate (Annibale 218, Cartagine 146, Confucio 551 circa), 1 proposta con discrepanza (Piramide di Cheope: Treccani dà il regno 2589-2566 a.C., la carta 2560).
+- Metodo: voce aperta su Treccani con il browser integrato; la ricerca web non restituisce pagine Treccani/Britannica e l'apertura diretta è bloccata.
+- Da fare: le altre 16 carte Antichità, poi le altre epoche.
