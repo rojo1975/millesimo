@@ -155,7 +155,14 @@ Ultimo aggiornamento: 17 dicembre 2026
 - Traiano: ora «Inizia la seconda guerra dacica di Traiano», 105 (Treccani data l'inizio della campagna, non la conquista; prima 106).
 - Buddha: ora 560 a.C. circa (Treccani dice «intorno al 560 a.C.»; prima 563 a.C., data tradizionale).
 - Editto di Milano: anno 313 confermato dalle voci Editto e Licinio; titolo ora «Editto di Milano: Costantino dichiara lecita ovunque la religione cristiana». La prima fonte provata, la voce «Costantino», era un'altra persona (fondatore dei pauliciani) e non è stata usata.
-Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). Le altre epoche sono ancora da fare.
+Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). 
+Medioevo: 18 carte su 20 verificate su Treccani, 1 in «proposta», 1 senza fonte. Due carte sono state cambiate in base a Treccani:
+- Boccaccio: ora «inizia a scrivere il Decameron (data incerta)», 1349 (Treccani: «forse negli anni 1349-53»; prima 1348).
+- Poitiers: ora 733 (Treccani, voce Carlo Martello: battaglia del 17 ottobre 733; prima 732).
+Non confermate: Marco Polo (1298: Treccani cita il 1298 per la cattura a Curzola, non per la dettatura del Milione) e San Francesco (non trovata la voce giusta). Verifiche parziali con nota nel JSON: Legnano (voce sulla città), Montecassino («verso il 529»), Notre-Dame (voce Parigi, «1163-1246»).
+Carte doppie nel Medioevo: lo Scisma d'Oriente (1054) è sulle carte 23 e 31, la battaglia di Legnano (1176) sulle carte 22 e 35. Vanno sostituite con altri fatti, altrimenti in partita escono due carte con lo stesso evento.
+
+Le altre epoche (Età moderna, Ottocento, Novecento, Dal 2000) sono ancora da fare.
 
 **Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso), leggendo il testo di ogni voce e cercando l'anno: la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova).
 
@@ -176,3 +183,4 @@ Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno 
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 20 su 20 dell'Antichità (testi di 4 carte adeguati a Treccani).
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
+- [ ] Sostituire le carte doppie del Medioevo (Scisma d'Oriente 23/31, Legnano 22/35), trovare la fonte per San Francesco (carta 39) e decidere su Marco Polo (carta 25).

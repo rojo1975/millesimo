@@ -483,7 +483,15 @@
       "corretta": "B",
       "curiosita": "Dante stesso ricordava di essere nato sotto il segno dei Gemelli, tra maggio e giugno del 1265.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Dante Alighièri",
+        "url": "https://www.treccani.it/enciclopedia/dante-alighieri/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Nato a Firenze 'tra il maggio e il giugno 1265'."
+      }
     },
     {
       "numero": 22,
@@ -498,7 +506,15 @@
       "corretta": "B",
       "curiosita": "la vittoria dei comuni lombardi segnò un punto di svolta nello scontro con l'imperatore.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Legnano",
+        "url": "https://www.treccani.it/enciclopedia/legnano/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Voce sulla città: lo scontro con Barbarossa è del 1176."
+      }
     },
     {
       "numero": 23,
@@ -513,7 +529,15 @@
       "corretta": "B",
       "curiosita": "la reciproca scomunica tra legati papali e patriarca sancì la frattura storica tra cristianesimo occidentale e orientale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Scisma",
+        "url": "https://www.treccani.it/enciclopedia/scisma/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Scomunica reciproca in S. Sofia il 15 luglio 1054."
+      }
     },
     {
       "numero": 24,
@@ -528,7 +552,15 @@
       "corretta": "C",
       "curiosita": "figlio di Enrico VI e Costanza d'Altavilla, Federico II unì la corona imperiale a quella del Regno di Sicilia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Federico II imperatore",
+        "url": "https://www.treccani.it/enciclopedia/federico-ii-imperatore/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Iesi 1194 – Castel Fiorentino 1250'."
+      }
     },
     {
       "numero": 25,
@@ -543,7 +575,14 @@
       "corretta": "B",
       "curiosita": "il racconto dei viaggi in Asia affascinò i lettori europei per secoli, pur mescolando dati reali e leggende.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pòlo, Marco",
+        "url": "https://www.treccani.it/enciclopedia/marco-polo/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: Treccani cita il 1298 per la cattura a Curzola; il racconto a Rustichello avviene durante la prigionia, ma la voce non data la dettatura."
+      }
     },
     {
       "numero": 26,
@@ -558,7 +597,15 @@
       "corretta": "A",
       "curiosita": "Federico II era detto «Stupor mundi» e scrisse un trattato sulla caccia con il falcone.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Federico II imperatore",
+        "url": "https://www.treccani.it/enciclopedia/federico-ii-imperatore/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morto a Castel Fiorentino nel 1250."
+      }
     },
     {
       "numero": 27,
@@ -573,14 +620,22 @@
       "corretta": "B",
       "curiosita": "l'anno dell'Egira segna l'inizio del calendario islamico.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Egira",
+        "url": "https://www.treccani.it/enciclopedia/egira/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Abbandono della Mecca da parte di Maometto 'nel settembre 622 d.C.'."
+      }
     },
     {
       "numero": 28,
       "epoca": "Medioevo",
-      "titolo": "Giovanni Boccaccio inizia a scrivere il Decameron durante la peste",
+      "titolo": "Giovanni Boccaccio inizia a scrivere il Decameron (data incerta)",
       "opzioni": [
-        "1348",
+        "1349",
         "1373",
         "1380",
         "1410"
@@ -588,7 +643,15 @@
       "corretta": "A",
       "curiosita": "le cento novelle del «Decameron» sono raccontate da dieci giovani rifugiati in campagna fuori Firenze.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Boccàccio, Giovanni",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-boccaccio/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Decameron composto 'forse negli anni 1349-53': anno di inizio incerto."
+      }
     },
     {
       "numero": 29,
@@ -603,7 +666,15 @@
       "corretta": "C",
       "curiosita": "a differenza dei crociati nel 1099, Saladino risparmiò in gran parte la popolazione di Gerusalemme.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Saladino",
+        "url": "https://www.treccani.it/enciclopedia/saladino_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Hattin 4 luglio 1187; Gerusalemme 'presa dopo due mesi di assedio, il 2 ottobre'."
+      }
     },
     {
       "numero": 30,
@@ -618,7 +689,15 @@
       "corretta": "C",
       "curiosita": "la regola benedettina è spesso riassunta nel motto «Ora et labora», prega e lavora.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Montecassino",
+        "url": "https://www.treccani.it/enciclopedia/montecassino/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Località raggiunta da s. Benedetto 'verso il 529': anno circa."
+      }
     },
     {
       "numero": 31,
@@ -633,7 +712,15 @@
       "corretta": "D",
       "curiosita": "i legati del papa deposero sull'altare di Santa Sofia la bolla di scomunica contro il patriarca.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Scisma",
+        "url": "https://www.treccani.it/enciclopedia/scisma/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Scomunica reciproca in S. Sofia il 15 luglio 1054. CARTA DOPPIA di 23."
+      }
     },
     {
       "numero": 32,
@@ -648,7 +735,15 @@
       "corretta": "B",
       "curiosita": "l'imperatore attese per tre giorni nella neve davanti al castello di Matilde di Canossa per ottenere la revoca della scomunica.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Canossa",
+        "url": "https://www.treccani.it/enciclopedia/canossa/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Umiliazione di Enrico IV davanti a Gregorio VII nel 1077."
+      }
     },
     {
       "numero": 33,
@@ -663,7 +758,15 @@
       "corretta": "A",
       "curiosita": "i comuni dell'Italia settentrionale si allearono contro la politica imperiale di Federico Barbarossa.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pontida",
+        "url": "https://www.treccani.it/enciclopedia/pontida/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giuramento di Pontida il 7 aprile 1167 (tradizione), degli inviati della prima lega lombarda."
+      }
     },
     {
       "numero": 34,
@@ -678,7 +781,15 @@
       "corretta": "B",
       "curiosita": "Dante ambienta il suo viaggio nell'aldilà nella primavera del 1300, anno del primo Giubileo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Giubileo",
+        "url": "https://www.treccani.it/enciclopedia/giubileo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Il primo anno giubilare fu bandito da Bonifacio VIII nel 1300'."
+      }
     },
     {
       "numero": 35,
@@ -693,7 +804,15 @@
       "corretta": "C",
       "curiosita": "la leggenda dice che a Legnano combatté anche la «Compagnia della Morte», un gruppo di fedelissimi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Legnano",
+        "url": "https://www.treccani.it/enciclopedia/legnano/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Voce sulla città: lo scontro con Barbarossa è del 1176. CARTA DOPPIA di 22."
+      }
     },
     {
       "numero": 36,
@@ -708,22 +827,38 @@
       "corretta": "B",
       "curiosita": "la rivolta scoppiò a Palermo il lunedì di Pasquetta e portò la corona siciliana agli Aragonesi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Vespri siciliani",
+        "url": "https://www.treccani.it/enciclopedia/vespri-siciliani/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Insurrezione del 1282 a Palermo."
+      }
     },
     {
       "numero": 37,
       "epoca": "Medioevo",
-      "titolo": "Battaglia di Poitiers tra Franchi guidati da Carlo Martello e arabi",
+      "titolo": "Battaglia di Poitiers: Carlo Martello ferma l'avanzata araba",
       "opzioni": [
         "680",
-        "732",
+        "733",
         "768",
         "800"
       ],
       "corretta": "B",
       "curiosita": "la vittoria franca arrestò l'espansione musulmana verso l'Europa centro-settentrionale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Carlo Martèllo",
+        "url": "https://www.treccani.it/enciclopedia/carlo-martello/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Battaglia 'combattuta il 17 ott. 733' presso Poitiers."
+      }
     },
     {
       "numero": 38,
@@ -738,7 +873,15 @@
       "corretta": "B",
       "curiosita": "l'opera è uno degli esempi più celebri dell'architettura gotica francese.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Parigi",
+        "url": "https://www.treccani.it/enciclopedia/parigi/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Notre-Dame 'capolavoro dell'architettura gotica francese (1163-1246)': inizio dei lavori 1163."
+      }
     },
     {
       "numero": 39,
@@ -768,7 +911,15 @@
       "corretta": "B",
       "curiosita": "la Cappella Palatina di Palermo, voluta da Ruggero II, unisce elementi bizantini, arabi e normanni.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Ruggèro II re di Sicilia",
+        "url": "https://www.treccani.it/enciclopedia/ruggero-ii-re-di-sicilia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Titolo di re nel 1130, incoronato a Palermo a Natale 1130."
+      }
     },
     {
       "numero": 41,
