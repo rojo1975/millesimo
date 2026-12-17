@@ -2257,12 +2257,20 @@
       "corretta": "D",
       "curiosita": "le rivelazioni sulla profilazione politica costarono a Facebook una multa record dalla FTC e l'audizione di Zuckerberg al Congresso.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Parlamento europeo",
+        "voce": "Risoluzione sull'uso dei dati degli utenti Facebook da parte di Cambridge Analytica (2018/2855(RSP))",
+        "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1559338",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Audizioni del 4 e 25 giugno e 2 luglio 2018; risoluzione adottata a ottobre 2018. La fonte non riporta il giorno in cui lo scandalo è emerso (marzo 2018)."
+      }
     },
     {
       "numero": 102,
       "epoca": "Dal 2000",
-      "titolo": "Viene completata l'installazione del modulo principale della Stazione Spaziale Internazionale (ISS)",
+      "titolo": "Si conclude l'assemblaggio della Stazione Spaziale Internazionale (ISS)",
       "opzioni": [
         "1998",
         "2011",
@@ -2272,7 +2280,15 @@
       "corretta": "B",
       "curiosita": "la ISS è abitata in modo continuo da equipaggi internazionali fin dal novembre 2000.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "International Space Station Final Configuration",
+        "url": "https://www.nasa.gov/image-article/international-space-station-final-configuration",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'NASA and its international partners completed assembly of the ISS in the fall of 2011'."
+      }
     },
     {
       "numero": 103,
@@ -2346,7 +2362,7 @@
     {
       "numero": 106,
       "epoca": "Dal 2000",
-      "titolo": "Il CERN annuncia la scoperta del bosone di Higgs",
+      "titolo": "Il CERN annuncia l'osservazione di una particella compatibile con il bosone di Higgs",
       "opzioni": [
         "2007",
         "2008",
@@ -2356,12 +2372,20 @@
       "corretta": "D",
       "curiosita": "il bosone di Higgs è detto «particella di Dio», soprannome che molti fisici non amano.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CERN",
+        "voce": "CERN experiments observe particle consistent with long-sought Higgs boson",
+        "url": "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Comunicato di Ginevra, 4 luglio 2012: particella compatibile con il bosone di Higgs."
+      }
     },
     {
       "numero": 107,
       "epoca": "Dal 2000",
-      "titolo": "Muore papa Francesco: il conclave elegge Leone XIV, primo papa nato negli Stati Uniti",
+      "titolo": "Muore papa Francesco: il conclave elegge Leone XIV",
       "opzioni": [
         "2025",
         "2026",
@@ -2371,7 +2395,25 @@
       "corretta": "A",
       "curiosita": "Robert Prevost, arcivescovo nato a Chicago, scelse il nome in riferimento a Leone XIII, pontefice della dottrina sociale della Chiesa.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": [
+        {
+          "opera": "Santa Sede",
+          "voce": "Leone XIV",
+          "url": "https://www.vatican.va/content/leo-xiv/fr.html",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Robert Francis Prevost, 8.V.2025, «Habemus Papam»."
+        },
+        {
+          "opera": "Santa Sede",
+          "voce": "Francesco – Elezione",
+          "url": "https://www.vatican.va/content/francesco/it/elezione.index.html",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Fine pontificato di Francesco: 21.IV.2025."
+        }
+      ]
     },
     {
       "numero": 108,
@@ -2386,7 +2428,15 @@
       "corretta": "B",
       "curiosita": "la fascia di totalità, dal Texas al Maine, attraversò Messico, Stati Uniti e Canada: milioni di persone si spostarono per vederla.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "2024 Total Solar Eclipse",
+        "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'On April 8, 2024, a total solar eclipse moved across North America'."
+      }
     },
     {
       "numero": 109,
@@ -2437,7 +2487,7 @@
     {
       "numero": 111,
       "epoca": "Dal 2000",
-      "titolo": "Il Regno Unito autorizza il primo vaccino anti-Covid (Pfizer/BioNTech)",
+      "titolo": "Il Regno Unito autorizza il vaccino anti-Covid Pfizer/BioNTech",
       "opzioni": [
         "2020",
         "2021",
@@ -2447,7 +2497,15 @@
       "corretta": "A",
       "curiosita": "fu il primo Paese occidentale ad approvarlo: pochi giorni dopo iniziò la più rapida campagna di vaccinazione di massa della storia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "OMS",
+        "voce": "Addendum to 23rd WHO Regulatory Update on COVID-19",
+        "url": "https://www.who.int/publications/m/item/1st-technical-brief-regulation-of-covid-19-vaccines",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Documento del 4 dicembre 2020: l'MHRA britannica ha emesso l'autorizzazione d'emergenza per il vaccino Pfizer/BioNTech. Non dice che sia stata la prima in assoluto."
+      }
     },
     {
       "numero": 112,
@@ -2462,7 +2520,15 @@
       "corretta": "B",
       "curiosita": "Londra divenne la prima città a ospitare tre edizioni moderne dei Giochi olimpici estivi (1908, 1948, 2012).",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO",
+        "voce": "London 2012",
+        "url": "https://olympics.com/ioc/london-2012",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi dal 27 luglio al 12 agosto 2012."
+      }
     },
     {
       "numero": 113,
@@ -2479,11 +2545,12 @@
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Cristoforetti, Samantha",
-        "url": "https://www.treccani.it/enciclopedia/samantha-cristoforetti/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce cita la missione dall'aprile 2022 ma non il comando della ISS."
+        "opera": "ESA",
+        "voce": "Samantha returns to Earth",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2022/10/Samantha_returns_to_Earth",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Samantha assumed the role of commander on 28 September' 2022, quinto europeo e prima donna europea al comando della ISS."
       }
     },
     {
@@ -2499,7 +2566,15 @@
       "corretta": "C",
       "curiosita": "nell'incendio di Notre-Dame del 15 aprile crollò la guglia della cattedrale.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "UNESCO – Centro del patrimonio mondiale",
+        "voce": "Notre-Dame fire",
+        "url": "https://whc.unesco.org/en/news/2102/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Incendio la sera del 15 aprile 2019."
+      }
     },
     {
       "numero": 115,
@@ -2514,7 +2589,15 @@
       "corretta": "B",
       "curiosita": "Ingenuity compì i primi voli controllati a motore nell'atmosfera marziana.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Touchdown! NASA's Mars Perseverance Rover Safely Lands on Red Planet",
+        "url": "https://www.nasa.gov/news-release/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Atterraggio il 18 febbraio 2021, con l'elicottero Ingenuity."
+      }
     },
     {
       "numero": 116,
@@ -2552,7 +2635,15 @@
       "corretta": "B",
       "curiosita": "Jorge Mario Bergoglio scelse il nome di Francesco, primo pontefice proveniente dalle Americhe e gesuita.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Santa Sede",
+        "voce": "Biografia del Santo Padre Francesco",
+        "url": "https://www.vatican.va/content/francesco/it/biography/documents/papa-francesco-biografia-bergoglio.html",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Il 13 marzo 2013 ... il cardinale Bergoglio è stato eletto 266° Papa'."
+      }
     },
     {
       "numero": 118,
@@ -2567,7 +2658,15 @@
       "corretta": "D",
       "curiosita": "la finale dei Mondiali 2006 tra Italia e Francia fu decisa ai calci di rigore.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "FIFA",
+        "voce": "Italy conquer the world as Germany wins friends",
+        "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2006germany/news/italy-conquer-the-world-as-germany-wins-friends",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Italia campione del mondo nel 2006, quarto titolo."
+      }
     },
     {
       "numero": 119,
@@ -2605,7 +2704,15 @@
       "corretta": "D",
       "curiosita": "furono fino ad allora i Giochi invernali più costosi della storia, con una spesa stimata oltre i 50 miliardi di dollari.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "CIO",
+        "voce": "Sochi 2014",
+        "url": "https://olympics.com/en/olympic-games/sochi-2014",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Giochi dal 7 al 23 febbraio 2014."
+      }
     }
   ]
 }

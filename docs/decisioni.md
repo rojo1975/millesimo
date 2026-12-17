@@ -156,7 +156,7 @@ Ultimo aggiornamento: 17 dicembre 2026
 - Buddha: ora 560 a.C. circa (Treccani dice «intorno al 560 a.C.»; prima 563 a.C., data tradizionale).
 - Editto di Milano: anno 313 confermato dalle voci Editto e Licinio; titolo ora «Editto di Milano: Costantino dichiara lecita ovunque la religione cristiana». La prima fonte provata, la voce «Costantino», era un'altra persona (fondatore dei pauliciani) e non è stata usata.
 Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). 
-Totale prototipo (120 carte), al 17 dicembre 2026: 90 verificate su Treccani, 11 in «proposta» (fonte trovata ma anno non confermato), 19 senza fonte. Dettaglio per epoca sotto.
+Totale prototipo (120 carte), al 17 dicembre 2026: 103 verificate (90 su Treccani, 13 su fonti istituzionali), 10 in «proposta» (fonte trovata ma anno non confermato), 7 senza fonte. Dettaglio per epoca sotto.
 
 Medioevo: 18 carte su 20 verificate su Treccani, 1 in «proposta», 1 senza fonte. Due carte sono state cambiate in base a Treccani:
 - Boccaccio: ora «inizia a scrivere il Decameron (data incerta)», 1349 (Treccani: «forse negli anni 1349-53»; prima 1348).
@@ -167,7 +167,8 @@ Carte doppie: lo stesso evento compariva due volte (Scisma d'Oriente 23 e 31, Le
 Età moderna: 16 verificate, 4 in «proposta» (Vivaldi, Cook, Gioconda, Encyclopédie: la voce non conferma l'anno della carta).
 Ottocento: 16 verificate, 2 in «proposta» (Mazzini e la Giovine Italia, Nona di Beethoven: Treccani data la composizione 1819-23, non la prima del 1824), 2 senza fonte (Napoleone imperatore, Benz).
 Novecento: 13 verificate, 3 in «proposta» (Einstein 1905, discorso di King, abdicazione di Edoardo VIII), 4 senza fonte (Mondiale 1934, Premi Nobel 1901, Battaglia d'Inghilterra, crollo di Wall Street).
-Dal 2000: 7 verificate, 1 in «proposta» (Cristoforetti al comando della ISS), 12 senza fonte: gli eventi recenti sono poco coperti da Treccani (Cambridge Analytica, ISS, Higgs, Leone XIV, eclissi 2024, vaccino anti-Covid, Londra 2012, Notre-Dame 2019, Perseverance, papa Francesco 2013, Mondiale 2006, Soči). Per questi servono fonti istituzionali (CERN, NASA, Santa Sede, CIO, FIFA, OMS) da aggiungere a `fonti_autorevoli.json`: decisione da prendere.
+Dal 2000: 20 carte su 20 verificate. 7 su Treccani; 13 su fonti istituzionali, perché gli eventi recenti sono poco coperti da Treccani: CERN (Higgs 2012), NASA (ISS 2011, eclissi 2024, Perseverance 2021), Santa Sede (Leone XIV 2025, Francesco 2013), CIO (Londra 2012, Soči 2014), FIFA (Mondiale 2006), OMS (vaccino Pfizer/BioNTech 2020), UNESCO (Notre-Dame 2019), ESA (Cristoforetti 2022), Parlamento europeo (Cambridge Analytica 2018).
+Testi cambiati per aderire alla fonte: Higgs «il CERN annuncia l'osservazione di una particella compatibile con il bosone di Higgs» (4 luglio 2012); ISS «si conclude l'assemblaggio della Stazione Spaziale Internazionale» (la NASA parla di autunno 2011); vaccino «il Regno Unito autorizza il vaccino anti-Covid Pfizer/BioNTech» (la scheda OMS del 4 dicembre 2020 cita l'autorizzazione dell'MHRA, ma non dice che sia stata la prima); Leone XIV senza «primo papa nato negli Stati Uniti» (non è sul sito della Santa Sede). Cambridge Analytica: fonte il Parlamento europeo (risoluzione 2018/2855, audizioni giugno-luglio 2018); la carta resta sul 2018.
 
 Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzione della pila» (1800: scoperta a fine 1799, annuncio il 20 marzo 1800); Bell «presenta la domanda di brevetto» (6 febbraio 1876); Porta Pia «l'esercito italiano occupa Roma» (20 settembre 1870, Roma capitale è del 1871); Topolino «Walt Disney crea Topolino» (1928, la voce non cita Steamboat Willie).
 
@@ -190,4 +191,4 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 20 su 20 dell'Antichità (testi di 4 carte adeguati a Treccani).
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
-- [ ] Per le 19 carte senza fonte e le 11 in «proposta»: scegliere se cercare fonti istituzionali fuori da Treccani (CERN, NASA, Santa Sede, CIO, FIFA, OMS) o cambiare/sostituire le carte.
+- [ ] Per le 7 carte senza fonte (San Francesco, Napoleone imperatore, Benz, Mondiale 1934, Premi Nobel, Battaglia d'Inghilterra, Wall Street) e le 10 in «proposta»: cercare altre fonti autorevoli o cambiare/sostituire le carte.
