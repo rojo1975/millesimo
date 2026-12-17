@@ -1081,24 +1081,24 @@
     {
       "numero": 47,
       "epoca": "Età moderna",
-      "titolo": "Hernán Cortés conquista l'Impero azteco in Messico",
+      "titolo": "Il Sacco di Roma: le truppe imperiali entrano nella città",
       "opzioni": [
-        "1498",
-        "1521",
-        "1533",
-        "1542"
+        "1492",
+        "1509",
+        "1517",
+        "1527"
       ],
-      "corretta": "B",
-      "curiosita": "la caduta di Tenochtitlán segnò la fine dell'Impero azteco e l'inizio della Nuova Spagna.",
+      "corretta": "D",
+      "curiosita": "il papa si rifugiò a Castel Sant'Angelo.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Hernán Cortés",
-        "url": "https://www.treccani.it/enciclopedia/hernan-cortes/",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Roma",
+        "url": "https://www.treccani.it/enciclopedia/roma/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Resa di Città del Messico nel 1521 dopo un lungo assedio."
+        "nota": "'il 6 maggio 1527 Spagnoli e lanzichenecchi luterani entrarono in città. Il papa si rifugiò a Castel Sant'Angelo'."
       }
     },
     {
@@ -1436,25 +1436,35 @@
     {
       "numero": 62,
       "epoca": "Ottocento",
-      "titolo": "Inizia la guerra civile americana",
+      "titolo": "Viene inaugurato il Canale di Suez",
       "opzioni": [
-        "1836",
-        "1846",
-        "1851",
-        "1861"
+        "1869",
+        "1875",
+        "1881",
+        "1890"
       ],
-      "corretta": "D",
-      "curiosita": "la guerra civile americana fece circa 620.000 morti: fu la più sanguinosa della storia degli Stati Uniti.",
+      "corretta": "A",
+      "curiosita": "il progetto era dell'italiano Luigi Negrelli.",
       "livello": 2,
       "delicato": false,
-      "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Secessione",
-        "url": "https://www.treccani.it/enciclopedia/secessione/",
-        "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "Guerra di secessione 'negli anni 1861-65'."
-      }
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Suez",
+          "url": "https://www.treccani.it/enciclopedia/suez/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'Inaugurato il 17 novembre 1869'."
+        },
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Suez, Canale di",
+          "url": "https://www.treccani.it/enciclopedia/canale-di-suez/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Fu inaugurato nel 1869 su progetto dell'italiano L. Negrelli."
+        }
+      ]
     },
     {
       "numero": 63,
@@ -1745,24 +1755,24 @@
     {
       "numero": 75,
       "epoca": "Ottocento",
-      "titolo": "Giuseppe Verdi compone l'Aida per il teatro d'opera del Cairo",
+      "titolo": "Viene inaugurata la prima ferrovia italiana, da Napoli a Portici",
       "opzioni": [
-        "1853",
-        "1871",
-        "1887",
-        "1893"
+        "1839",
+        "1848",
+        "1861",
+        "1870"
       ],
-      "corretta": "B",
-      "curiosita": "l'opera debuttò al Cairo nel dicembre 1871 con scenografie e costumi di grande fasto.",
+      "corretta": "A",
+      "curiosita": "il primo tronco era lungo 8 km e fu aperto sotto Ferdinando II di Borbone.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Aida",
-        "url": "https://www.treccani.it/enciclopedia/aida/",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Ferrovia",
+        "url": "https://www.treccani.it/enciclopedia/ferrovia/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Opera di Verdi 'rappresentata per la prima volta al Cairo nel 1871'."
+        "nota": "'il primo tronco di 8 km, da Napoli a Portici, fu inaugurato nel 1839, sotto il regno di Ferdinando II di Borbone'."
       }
     },
     {
@@ -1985,24 +1995,24 @@
     {
       "numero": 85,
       "epoca": "Novecento",
-      "titolo": "Apertura al traffico del Canale di Panama",
+      "titolo": "Il presidente John F. Kennedy viene assassinato a Dallas",
       "opzioni": [
-        "1910",
-        "1914",
-        "1920",
-        "1926"
+        "1945",
+        "1953",
+        "1960",
+        "1963"
       ],
-      "corretta": "B",
-      "curiosita": "il canale collega l'oceano Atlantico al Pacifico evitando di circumnavigare il Sud America.",
+      "corretta": "D",
+      "curiosita": "Kennedy morì a Dallas, in Texas, il 22 novembre.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Canale di Panama",
-        "url": "https://www.treccani.it/enciclopedia/canale-di-panama/",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Kennedy, John Fitzgerald",
+        "url": "https://www.treccani.it/enciclopedia/john-fitzgerald-kennedy/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Opera completata nel 1914."
+        "nota": "Voce: (Brookline 1917 – Dallas, Texas, 1963); 'l'assassinio di K., avvenuto il 22 novembre'."
       }
     },
     {
@@ -2307,24 +2317,24 @@
     {
       "numero": 99,
       "epoca": "Novecento",
-      "titolo": "Rivoluzione d'ottobre in Russia",
+      "titolo": "Inizia la guerra civile spagnola",
       "opzioni": [
-        "1871",
-        "1905",
-        "1914",
-        "1917"
+        "1918",
+        "1929",
+        "1936",
+        "1945"
       ],
-      "corretta": "D",
-      "curiosita": "avvenne il 25-26 ottobre del calendario giuliano allora in vigore, cioè il 7-8 novembre per il resto del mondo.",
+      "corretta": "C",
+      "curiosita": "la guerra durò fino al 1939 e provocò un milione di morti.",
       "livello": 1,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia",
-        "voce": "ottobre, rivoluzione d'",
-        "url": "https://www.treccani.it/enciclopedia/rivoluzione-d-ottobre/",
+        "voce": "Spagna",
+        "url": "https://www.treccani.it/enciclopedia/spagna/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "'25-26 ottobre 1917, secondo il calendario giuliano ... ossia il 7-8 novembre'."
+        "nota": "'guerra civile (1936-39, un milione di morti)'."
       }
     },
     {
@@ -2376,24 +2386,24 @@
     {
       "numero": 102,
       "epoca": "Dal 2000",
-      "titolo": "Si conclude l'assemblaggio della Stazione Spaziale Internazionale (ISS)",
+      "titolo": "Entrano in circolazione le banconote e le monete in euro",
       "opzioni": [
-        "1998",
-        "2011",
-        "2015",
-        "2020"
+        "2002",
+        "2004",
+        "2007",
+        "2009"
       ],
-      "corretta": "B",
-      "curiosita": "la ISS è abitata in modo continuo da equipaggi internazionali fin dal novembre 2000.",
+      "corretta": "A",
+      "curiosita": "la moneta unica era nata il 1° gennaio 1999.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "NASA",
-        "voce": "International Space Station Final Configuration",
-        "url": "https://www.nasa.gov/image-article/international-space-station-final-configuration",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Euro",
+        "url": "https://www.treccani.it/enciclopedia/euro/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "'NASA and its international partners completed assembly of the ISS in the fall of 2011'."
+        "nota": "'euro dal 1° gennaio 1999 (con entrata in circolazione in forma di banconote a partire dal 1° gennaio 2002)'."
       }
     },
     {
@@ -2422,24 +2432,24 @@
     {
       "numero": 104,
       "epoca": "Dal 2000",
-      "titolo": "Olimpiadi estive di Tokyo (svoltesi nel 2021 a causa della pandemia)",
+      "titolo": "Lehman Brothers chiede le procedure fallimentari",
       "opzioni": [
-        "2016",
-        "2020",
-        "2021",
-        "2024"
+        "2003",
+        "2005",
+        "2006",
+        "2008"
       ],
-      "corretta": "C",
-      "curiosita": "pur mantenendo la denominazione «Tokyo 2020», i Giochi si tennero nell'estate del 2021.",
+      "corretta": "D",
+      "curiosita": "la banca contava 27.000 dipendenti e aveva un portafoglio superiore a 500 miliardi di dollari.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Tokyo",
-        "url": "https://www.treccani.it/enciclopedia/tokyo/",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Lehman Brothers",
+        "url": "https://www.treccani.it/enciclopedia/lehman-brothers/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Giochi olimpici del 2020 'rinviati al 2021 a causa della pandemia'."
+        "nota": "'nel settembre 2008 la L.B. ... si è vista costretta a chiedere l'amministrazione controllata e ad annunciare il ricorso alle procedure fallimentari'."
       }
     },
     {
@@ -2570,24 +2580,24 @@
     {
       "numero": 110,
       "epoca": "Dal 2000",
-      "titolo": "Viene fondato il servizio di microblogging Twitter",
+      "titolo": "Apple realizza l'iPhone",
       "opzioni": [
+        "2001",
         "2004",
-        "2006",
-        "2009",
-        "2012"
+        "2007",
+        "2010"
       ],
-      "corretta": "B",
-      "curiosita": "nato nel 2006, si affermò per i messaggi brevi in tempo reale e per il dibattito pubblico digitale.",
+      "corretta": "C",
+      "curiosita": "unisce tre dispositivi in uno: iPod, internet e telefono cellulare.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Twitter",
-        "url": "https://www.treccani.it/enciclopedia/twitter/",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Iphone",
+        "url": "https://www.treccani.it/enciclopedia/iphone/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Prototipo creato a San Francisco nel marzo 2006."
+        "nota": "'Telefono multimediale realizzato nel 2007 dalla Apple, che integra tre dispositivi: iPod, internet e telefono cellulare'."
       }
     },
     {
@@ -2616,24 +2626,24 @@
     {
       "numero": 112,
       "epoca": "Dal 2000",
-      "titolo": "Olimpiadi estive di Londra",
+      "titolo": "L'uragano Katrina devasta New Orleans",
       "opzioni": [
-        "2004",
-        "2012",
-        "2016",
-        "2020"
+        "2001",
+        "2003",
+        "2005",
+        "2008"
       ],
-      "corretta": "B",
-      "curiosita": "Londra divenne la prima città a ospitare tre edizioni moderne dei Giochi olimpici estivi (1908, 1948, 2012).",
+      "corretta": "C",
+      "curiosita": "New Orleans ha un clima subtropicale con frequenti cicloni durante l'estate.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "CIO",
-        "voce": "London 2012",
-        "url": "https://olympics.com/ioc/london-2012",
+        "opera": "Treccani – Enciclopedia",
+        "voce": "New Orleans",
+        "url": "https://www.treccani.it/enciclopedia/new-orleans/",
         "stato": "verificata",
         "verificata_il": "2026-12-17",
-        "nota": "Giochi dal 27 luglio al 12 agosto 2012."
+        "nota": "'particolarmente violento, nel 2005, Katrina, che ha devastato la città'."
       }
     },
     {
