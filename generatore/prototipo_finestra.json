@@ -886,17 +886,25 @@
     {
       "numero": 39,
       "epoca": "Medioevo",
-      "titolo": "San Francesco d'Assisi riceve l'approvazione orale della sua regola da Innocenzo III",
+      "titolo": "Carlo Magno viene incoronato imperatore a Roma da papa Leone III",
       "opzioni": [
-        "1182",
-        "1209",
-        "1223",
-        "1226"
+        "768",
+        "800",
+        "843",
+        "962"
       ],
       "corretta": "B",
-      "curiosita": "il movimento francescano portò un profondo rinnovamento spirituale legato alla povertà e alla predicazione.",
+      "curiosita": "l'incoronazione avvenne in San Pietro il giorno di Natale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Sacro romano impero",
+        "url": "https://www.treccani.it/enciclopedia/sacro-romano-impero/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'25 dicembre dell'800, quando Carlomagno ricevette la corona in S. Pietro da papa Leone III'."
+      }
     },
     {
       "numero": 40,
@@ -1472,17 +1480,35 @@
     {
       "numero": 65,
       "epoca": "Ottocento",
-      "titolo": "Napoleone Bonaparte viene incoronato imperatore dei Francesi a Parigi",
+      "titolo": "Le Cinque giornate di Milano: la popolazione insorge contro gli austriaci",
       "opzioni": [
-        "1799",
-        "1804",
-        "1814",
-        "1815"
+        "1831",
+        "1848",
+        "1859",
+        "1866"
       ],
       "corretta": "B",
-      "curiosita": "la cerimonia si svolse nella cattedrale di Notre-Dame alla presenza di papa Pio VII.",
+      "curiosita": "la rivolta durò dal 18 al 22 marzo e fu seguita dalla prima guerra d'indipendenza.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Milano, Cinque giornate di",
+          "url": "https://www.treccani.it/enciclopedia/cinque-giornate-di-milano_(Dizionario-di-Storia)/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Lotta del 18-22 marzo 1848 tra popolazione e truppe austriache."
+        },
+        {
+          "opera": "Treccani – Enciclopedia",
+          "voce": "Risorgimento",
+          "url": "https://www.treccani.it/enciclopedia/risorgimento/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "Nel 1848 Carlo Alberto dichiara guerra all'Austria: inizia la prima guerra d'indipendenza."
+        }
+      ]
     },
     {
       "numero": 66,
@@ -1646,17 +1672,25 @@
     {
       "numero": 73,
       "epoca": "Ottocento",
-      "titolo": "Karl Benz brevetta la prima automobile",
+      "titolo": "Charles Darwin pubblica L'origine delle specie",
       "opzioni": [
-        "1875",
-        "1886",
-        "1890",
-        "1893"
+        "1831",
+        "1859",
+        "1871",
+        "1882"
       ],
       "corretta": "B",
-      "curiosita": "nel 1888 Bertha Benz compì il primo lungo viaggio in automobile, senza dirlo al marito.",
+      "curiosita": "il libro espose l'ipotesi dell'evoluzione per selezione naturale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Darwin, Charles Robert",
+        "url": "https://www.treccani.it/enciclopedia/charles-robert-darwin/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'nel 1859 espose questa sua rivoluzionaria ipotesi scientifica nel libro L'origine delle specie'."
+      }
     },
     {
       "numero": 74,
@@ -1822,17 +1856,25 @@
     {
       "numero": 81,
       "epoca": "Novecento",
-      "titolo": "L'Italia vince il suo primo Mondiale di calcio",
+      "titolo": "Cade il Muro di Berlino",
       "opzioni": [
-        "1920",
-        "1923",
-        "1934",
-        "1943"
+        "1961",
+        "1975",
+        "1989",
+        "1991"
       ],
       "corretta": "C",
-      "curiosita": "ai Mondiali del 1934, giocati in Italia, la finale con la Cecoslovacchia fu decisa ai tempi supplementari.",
+      "curiosita": "l'apertura del muro, il 9 novembre, avviò l'assorbimento della Germania Est da parte della Germania Ovest.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Berlino",
+        "url": "https://www.treccani.it/enciclopedia/berlino/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'L'apertura del muro di B. il 9 novembre 1989 diede inizio al processo di assorbimento della RDT da parte della RFG'."
+      }
     },
     {
       "numero": 82,
@@ -2064,17 +2106,25 @@
     {
       "numero": 92,
       "epoca": "Novecento",
-      "titolo": "Assegnati per la prima volta i Premi Nobel",
+      "titolo": "L'Apollo 11 porta i primi uomini sulla Luna",
       "opzioni": [
-        "1883",
-        "1889",
-        "1895",
-        "1901"
+        "1948",
+        "1957",
+        "1963",
+        "1969"
       ],
       "corretta": "D",
-      "curiosita": "i primi premi furono consegnati a Stoccolma e Oslo il 10 dicembre, anniversario della morte di Alfred Nobel.",
+      "curiosita": "il 20 luglio il modulo lunare si posò sul Mare della Tranquillità e ne scese Neil Armstrong.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Luna",
+        "url": "https://www.treccani.it/enciclopedia/luna/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'il 20 luglio 1969 il modulo lunare dell'Apollo 11 si posò sul Mare Tranquillitatis'."
+      }
     },
     {
       "numero": 93,
@@ -2102,17 +2152,25 @@
     {
       "numero": 94,
       "epoca": "Novecento",
-      "titolo": "Battaglia d'Inghilterra nei cieli britannici",
+      "titolo": "Il Titanic affonda nell'Atlantico settentrionale",
       "opzioni": [
-        "1927",
-        "1940",
-        "1948",
-        "1953"
+        "1898",
+        "1912",
+        "1920",
+        "1931"
       ],
       "corretta": "B",
-      "curiosita": "la Royal Air Force respinse l'offensiva della Luftwaffe tedesca, impedendo l'invasione della Gran Bretagna.",
+      "curiosita": "urtò un iceberg nel viaggio inaugurale e morirono circa 1500 persone.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "Titanic",
+        "url": "https://www.treccani.it/enciclopedia/titanic/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'contro un iceberg nel viaggio inaugurale (Atlantico settentrionale, 14 aprile 1912) con la perdita di circa 1500 persone'."
+      }
     },
     {
       "numero": 95,
@@ -2209,17 +2267,25 @@
     {
       "numero": 99,
       "epoca": "Novecento",
-      "titolo": "Crollo della Borsa di Wall Street",
+      "titolo": "Rivoluzione d'ottobre in Russia",
       "opzioni": [
-        "1912",
+        "1871",
+        "1905",
         "1914",
-        "1923",
-        "1929"
+        "1917"
       ],
       "corretta": "D",
-      "curiosita": "il crollo di Wall Street iniziò il «giovedì nero», il 24 ottobre 1929.",
+      "curiosita": "avvenne il 25-26 ottobre del calendario giuliano allora in vigore, cioè il 7-8 novembre per il resto del mondo.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia",
+        "voce": "ottobre, rivoluzione d'",
+        "url": "https://www.treccani.it/enciclopedia/rivoluzione-d-ottobre/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'25-26 ottobre 1917, secondo il calendario giuliano ... ossia il 7-8 novembre'."
+      }
     },
     {
       "numero": 100,
