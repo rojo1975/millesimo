@@ -3456,12 +3456,12 @@
       "epoca": "Novecento",
       "titolo": "Grazia Deledda vince il Premio Nobel per la letteratura",
       "opzioni": [
-        "1920",
         "1926",
+        "1931",
         "1932",
         "1936"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la scrittrice sarda fu la prima donna italiana a ricevere il Premio Nobel.",
       "livello": 2,
       "delicato": false
@@ -3546,12 +3546,12 @@
       "epoca": "Novecento",
       "titolo": "Amelia Earhart compie la prima trasvolata atlantica in solitaria di una donna",
       "opzioni": [
-        "1928",
         "1932",
+        "1936",
         "1939",
         "1944"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "a causa del maltempo Earhart atterrò in un pascolo dell'Irlanda del Nord invece che a Parigi.",
       "livello": 2,
       "delicato": false
@@ -3652,11 +3652,11 @@
       "titolo": "Firma del Patto Molotov-Ribbentrop tra Germania e Unione Sovietica",
       "opzioni": [
         "1925",
-        "1939",
-        "1946",
-        "1949"
+        "1929",
+        "1932",
+        "1939"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "l'accordo di non aggressione conteneva un protocollo segreto per la spartizione dell'Europa orientale.",
       "livello": 2,
       "delicato": false
@@ -3666,12 +3666,12 @@
       "epoca": "Novecento",
       "titolo": "Battaglia d'Inghilterra nei cieli britannici",
       "opzioni": [
-        "1927",
         "1940",
         "1948",
-        "1953"
+        "1954",
+        "1956"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la Royal Air Force respinse l'offensiva della Luftwaffe tedesca, impedendo l'invasione della Gran Bretagna.",
       "livello": 2,
       "delicato": false
@@ -3756,12 +3756,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene lanciato il primo iPhone da Apple",
       "opzioni": [
+        "2003",
         "2004",
-        "2007",
-        "2009",
-        "2010"
+        "2005",
+        "2007"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il dispositivo contribuì a diffondere su larga scala gli smartphone touchscreen moderni.",
       "livello": 1,
       "delicato": false
@@ -3772,11 +3772,11 @@
       "titolo": "Crisi finanziaria globale innescata dal collasso di Lehman Brothers",
       "opzioni": [
         "2001",
+        "2005",
         "2008",
-        "2011",
         "2015"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "il fallimento della banca d'investimento nel settembre 2008 aggravò una crisi bancaria e creditizia mondiale.",
       "livello": 2,
       "delicato": false
@@ -3786,12 +3786,12 @@
       "epoca": "Dal 2000",
       "titolo": "Il CERN annuncia la scoperta del bosone di Higgs",
       "opzioni": [
-        "2008",
         "2012",
         "2015",
+        "2016",
         "2019"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la particella era stata prevista teoricamente decenni prima per spiegare l'origine della massa delle particelle elementari.",
       "livello": 2,
       "delicato": false
@@ -3801,12 +3801,12 @@
       "epoca": "Dal 2000",
       "titolo": "Papa Francesco viene eletto vescovo di Roma",
       "opzioni": [
-        "2005",
         "2013",
         "2016",
-        "2020"
+        "2020",
+        "2021"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "Jorge Mario Bergoglio scelse il nome di Francesco, primo pontefice proveniente dalle Americhe e gesuita.",
       "livello": 1,
       "delicato": false
@@ -3817,11 +3817,11 @@
       "titolo": "Esposizione universale di Milano dedicata a «Nutrire il Pianeta, Energia per la Vita»",
       "opzioni": [
         "2008",
-        "2015",
-        "2018",
-        "2020"
+        "2010",
+        "2012",
+        "2015"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "l'Expo si svolse da maggio a ottobre 2015 con la partecipazione di oltre 140 Paesi e organizzazioni.",
       "livello": 2,
       "delicato": false
@@ -3832,11 +3832,11 @@
       "titolo": "L'OMS dichiara l'emergenza sanitaria internazionale e poi la pandemia di COVID-19",
       "opzioni": [
         "2017",
+        "2018",
         "2020",
-        "2021",
-        "2022"
+        "2021"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "la pandemia causata dal virus SARS-CoV-2 trasformò profondamente abitudini, sanità ed economia.",
       "livello": 1,
       "delicato": true
@@ -3847,11 +3847,11 @@
       "titolo": "La missione spaziale Artemis 1 compie il volo di prova senza equipaggio intorno alla Luna",
       "opzioni": [
         "2018",
-        "2022",
-        "2024",
-        "2025"
+        "2019",
+        "2020",
+        "2022"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il volo testò il razzo SLS e la capsula Orion nell'ambito del programma lunare NASA.",
       "livello": 3,
       "delicato": false
@@ -3861,12 +3861,12 @@
       "epoca": "Dal 2000",
       "titolo": "L'Italia vince i Campionati mondiali di calcio in Germania",
       "opzioni": [
-        "1994",
         "2006",
         "2010",
-        "2014"
+        "2014",
+        "2018"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "gli azzurri guidati da Marcello Lippi conquistarono il quarto titolo mondiale battendo la Francia ai rigori a Berlino.",
       "livello": 1,
       "delicato": false
@@ -3876,12 +3876,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene completato il Progetto Genoma Umano con la sequenza di riferimento",
       "opzioni": [
+        "1994",
         "1996",
-        "2003",
-        "2007",
-        "2012"
+        "1999",
+        "2003"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la collaborazione scientifica internazionale mappò il patrimonio genetico umano.",
       "livello": 2,
       "delicato": false
@@ -3891,12 +3891,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene fondato il social network Facebook",
       "opzioni": [
+        "1999",
         "2001",
-        "2004",
-        "2006",
-        "2009"
+        "2002",
+        "2004"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "nacque inizialmente in ambito universitario negli Stati Uniti prima di diffondersi a livello globale.",
       "livello": 1,
       "delicato": false
@@ -3907,11 +3907,11 @@
       "titolo": "L'Italia adotta la legge Cirinnà sulle unioni civili tra persone dello stesso sesso",
       "opzioni": [
         "2010",
+        "2013",
         "2016",
-        "2019",
         "2022"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "la legge introdusse l'istituto delle unioni civili e disciplinò le convivenze di fatto.",
       "livello": 3,
       "delicato": false
@@ -3922,11 +3922,11 @@
       "titolo": "Viene inaugurata la linea ferroviaria ad alta velocità in Italia tra Milano e Bologna",
       "opzioni": [
         "2001",
+        "2004",
         "2008",
-        "2012",
         "2015"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "la tratta fu un passaggio chiave nello sviluppo della rete ad alta velocità italiana.",
       "livello": 3,
       "delicato": false
@@ -3936,12 +3936,12 @@
       "epoca": "Dal 2000",
       "titolo": "Terremoto e tsunami devastano il Nord-Est del Giappone e colpiscono la centrale di Fukushima",
       "opzioni": [
-        "2004",
-        "2011",
-        "2014",
-        "2018"
+        "2003",
+        "2005",
+        "2009",
+        "2011"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il sisma dell'11 marzo 2011 provocò un grave incidente nucleare e una vasta tragedia umanitaria.",
       "livello": 1,
       "delicato": true
@@ -3952,11 +3952,11 @@
       "titolo": "Viene completata l'installazione del modulo principale della Stazione Spaziale Internazionale (ISS)",
       "opzioni": [
         "1998",
-        "2011",
-        "2015",
-        "2020"
+        "2002",
+        "2007",
+        "2011"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la ISS è abitata in modo continuo da equipaggi internazionali fin dal novembre 2000.",
       "livello": 2,
       "delicato": false
@@ -3966,12 +3966,12 @@
       "epoca": "Dal 2000",
       "titolo": "L'Unione astronomica internazionale riclassifica Plutone come pianeta nano",
       "opzioni": [
-        "2001",
         "2006",
         "2010",
+        "2011",
         "2015"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la decisione stabilì nuovi criteri per definire i pianeti del Sistema Solare.",
       "livello": 2,
       "delicato": false
@@ -3981,12 +3981,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene fondato il servizio di streaming musicale Spotify",
       "opzioni": [
+        "2000",
         "2003",
         "2006",
-        "2009",
-        "2012"
+        "2009"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "nata in Svezia, la piattaforma ha contribuito a cambiare le modalità di ascolto e distribuzione musicale.",
       "livello": 2,
       "delicato": false
@@ -3996,12 +3996,12 @@
       "epoca": "Dal 2000",
       "titolo": "Barack Obama viene eletto presidente degli Stati Uniti",
       "opzioni": [
-        "2004",
         "2008",
-        "2012",
-        "2016"
+        "2011",
+        "2013",
+        "2014"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "fu il primo presidente afroamericano della storia degli Stati Uniti.",
       "livello": 1,
       "delicato": false
@@ -4011,12 +4011,12 @@
       "epoca": "Dal 2000",
       "titolo": "La sonda New Horizons compie il primo sorvolo ravvicinato di Plutone",
       "opzioni": [
-        "2006",
         "2015",
         "2018",
-        "2021"
+        "2021",
+        "2024"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la missione fornì le prime immagini dettagliate della superficie di Plutone e della sua luna Caronte.",
       "livello": 3,
       "delicato": false
@@ -4027,11 +4027,11 @@
       "titolo": "L'astronauta italiana Samantha Cristoforetti diventa la prima donna europea al comando della ISS",
       "opzioni": [
         "2014",
-        "2022",
-        "2023",
-        "2024"
+        "2020",
+        "2021",
+        "2022"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "Cristoforetti aveva già battuto in precedenza il record di permanenza femminile in orbita per un singolo volo.",
       "livello": 2,
       "delicato": false
@@ -4041,12 +4041,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene pubblicato il primo modello della famiglia di intelligenza artificiale GPT da OpenAI",
       "opzioni": [
-        "2014",
-        "2018",
-        "2020",
-        "2022"
+        "2013",
+        "2015",
+        "2016",
+        "2018"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "l'architettura basata su transformer ha accelerato la diffusione dei modelli linguistici di grandi dimensioni.",
       "livello": 2,
       "delicato": false
@@ -4057,11 +4057,11 @@
       "titolo": "La sonda DART della NASA impatta contro l'asteroide Dimorphos in un test di difesa planetaria",
       "opzioni": [
         "2018",
-        "2022",
-        "2023",
-        "2024"
+        "2020",
+        "2021",
+        "2022"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "fu la prima missione dimostrativa volta a modificare deliberatamente la traiettoria di un corpo celeste.",
       "livello": 3,
       "delicato": false
@@ -4071,12 +4071,12 @@
       "epoca": "Dal 2000",
       "titolo": "Terremoto di magnitudo 6,3 colpisce L'Aquila e l'Abruzzo",
       "opzioni": [
+        "2002",
         "2004",
-        "2009",
-        "2012",
-        "2016"
+        "2006",
+        "2009"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il sisma del 6 aprile 2009 causò 309 vittime e ingenti danni al centro storico e al patrimonio culturale.",
       "livello": 2,
       "delicato": true
@@ -4087,11 +4087,11 @@
       "titolo": "Una serie di forti terremoti colpisce l'Emilia-Romagna e la Lombardia",
       "opzioni": [
         "2006",
+        "2008",
         "2012",
-        "2016",
         "2020"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "le scosse di maggio 2012 colpirono aree industriali e agricole e danneggiarono chiese e monumenti storici.",
       "livello": 2,
       "delicato": true
@@ -4101,12 +4101,12 @@
       "epoca": "Dal 2000",
       "titolo": "Il telescopio spaziale Hubble celebra il suo venticinquesimo anno di attività in orbita",
       "opzioni": [
-        "2005",
-        "2015",
-        "2020",
-        "2025"
+        "2006",
+        "2007",
+        "2011",
+        "2015"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "lanciato nel 1990, Hubble ha trasformato l'astronomia osservativa con immagini profonde del cosmo.",
       "livello": 3,
       "delicato": false
@@ -4116,12 +4116,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene lanciato il primo tablet iPad da Apple",
       "opzioni": [
-        "2007",
         "2010",
         "2012",
+        "2013",
         "2015"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il dispositivo contribuì a rilanciare la categoria dei tablet moderni per lettura, intrattenimento e lavoro.",
       "livello": 2,
       "delicato": false
@@ -4132,11 +4132,11 @@
       "titolo": "Il rover Perseverance della NASA atterra su Marte insieme all'elicottero Ingenuity",
       "opzioni": [
         "2012",
+        "2020",
         "2021",
-        "2022",
         "2023"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "Ingenuity compì i primi voli controllati a motore nell'atmosfera marziana.",
       "livello": 2,
       "delicato": false
@@ -4147,11 +4147,11 @@
       "titolo": "Viene siglata l'adesione di Svezia e Finlandia alla NATO",
       "opzioni": [
         "2014",
-        "2023",
-        "2024",
-        "2025"
+        "2021",
+        "2022",
+        "2023"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la Finlandia entrò ufficialmente nell'alleanza nel 2023 e la Svezia seguì nel 2024 dopo il completamento delle ratifiche.",
       "livello": 3,
       "delicato": false
@@ -4162,11 +4162,11 @@
       "titolo": "Viene completato il tunnel di base del San Gottardo in Svizzera (apertura al traffico)",
       "opzioni": [
         "2010",
-        "2016",
-        "2019",
-        "2021"
+        "2011",
+        "2013",
+        "2016"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "con oltre 57 chilometri di lunghezza, è il tunnel ferroviario più lungo e profondo del mondo.",
       "livello": 3,
       "delicato": false
@@ -4176,12 +4176,12 @@
       "epoca": "Dal 2000",
       "titolo": "Olimpiadi estive di Atene riportano i Giochi in Grecia",
       "opzioni": [
+        "1996",
         "2000",
         "2004",
-        "2008",
-        "2012"
+        "2008"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "i Giochi tornarono ad Atene a oltre un secolo dalla prima edizione moderna del 1896.",
       "livello": 2,
       "delicato": false
@@ -4191,12 +4191,12 @@
       "epoca": "Dal 2000",
       "titolo": "Olimpiadi estive di Londra",
       "opzioni": [
+        "2002",
         "2004",
-        "2012",
-        "2016",
-        "2020"
+        "2007",
+        "2012"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "Londra divenne la prima città a ospitare tre edizioni moderne dei Giochi olimpici estivi (1908, 1948, 2012).",
       "livello": 2,
       "delicato": false
@@ -4221,12 +4221,12 @@
       "epoca": "Dal 2000",
       "titolo": "Inaugurazione del grattacielo Burj Khalifa a Dubai, l'edificio più alto del mondo",
       "opzioni": [
-        "2005",
         "2010",
         "2014",
+        "2015",
         "2018"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "con i suoi quasi 828 metri di altezza, ha stabilito un nuovo primato nell'architettura in altezza.",
       "livello": 2,
       "delicato": false
@@ -4236,12 +4236,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene lanciato il servizio di messaggistica istantanea WhatsApp",
       "opzioni": [
+        "2004",
         "2005",
-        "2009",
-        "2012",
-        "2014"
+        "2006",
+        "2009"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il servizio ha contribuito a sostituire gli SMS tradizionali con la messaggistica su dati mobili.",
       "livello": 1,
       "delicato": false
@@ -4251,12 +4251,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene fondata la piattaforma video TikTok (origine cinese Douyin nel 2016 e lancio globale)",
       "opzioni": [
-        "2012",
-        "2016",
-        "2018",
-        "2020"
+        "2011",
+        "2013",
+        "2015",
+        "2016"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la piattaforma ha popolarizzato su scala globale il formato dei video brevi verticali.",
       "livello": 2,
       "delicato": false
@@ -4266,12 +4266,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene annunciata la prima osservazione diretta delle onde gravitazionali da parte di LIGO",
       "opzioni": [
-        "2009",
         "2016",
         "2019",
-        "2022"
+        "2022",
+        "2023"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la rilevazione confermò una previsione della relatività generale formulata da Einstein un secolo prima.",
       "livello": 3,
       "delicato": false
@@ -4281,12 +4281,12 @@
       "epoca": "Dal 2000",
       "titolo": "Incendio della cattedrale di Notre-Dame a Parigi",
       "opzioni": [
+        "2014",
         "2015",
         "2019",
-        "2021",
-        "2024"
+        "2021"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "le fiamme distrussero la guglia e gran parte del tetto ligneo, avviando un vasto cantiere di restauro.",
       "livello": 1,
       "delicato": true
@@ -4297,11 +4297,11 @@
       "titolo": "Morte della regina Elisabetta II del Regno Unito",
       "opzioni": [
         "2018",
+        "2020",
         "2022",
-        "2023",
-        "2024"
+        "2023"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "Elisabetta II è stata la sovrana britannica più longeva sul trono, regnando per settant'anni.",
       "livello": 1,
       "delicato": false
@@ -4312,11 +4312,11 @@
       "titolo": "Il telescopio spaziale James Webb diffonde le sue prime immagini operative a colori",
       "opzioni": [
         "2018",
-        "2022",
-        "2023",
-        "2024"
+        "2020",
+        "2021",
+        "2022"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "le immagini mostrarono nebulose, galassie lontane ed esopianeti con un dettaglio senza precedenti nell'infrarosso.",
       "livello": 2,
       "delicato": false
@@ -4341,12 +4341,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene pubblicato il primo libro della saga di Harry Potter (Harry Potter e la pietra filosofale)",
       "opzioni": [
-        "1994",
         "1997",
-        "2000",
-        "2001"
+        "1999",
+        "2001",
+        "2002"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il romanzo di J.K. Rowling diede origine a uno dei fenomeni editoriali e cinematografici più popolari.",
       "livello": 1,
       "delicato": false
@@ -4356,12 +4356,12 @@
       "epoca": "Dal 2000",
       "titolo": "La missione spaziale cinese Chang'e 4 effettua il primo allunaggio morbido sulla faccia nascosta della Luna",
       "opzioni": [
-        "2013",
         "2019",
         "2020",
-        "2024"
+        "2024",
+        "2025"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il lander era accompagnato dal rover Yutu-2 per esplorare il cratere Von Kármán.",
       "livello": 3,
       "delicato": false
@@ -4372,11 +4372,11 @@
       "titolo": "Viene completato il grande ponte marittimo Hong Kong–Zhuhai–Macao (apertura)",
       "opzioni": [
         "2012",
-        "2018",
-        "2020",
-        "2022"
+        "2014",
+        "2016",
+        "2018"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il collegamento combina ponti strallati e un tunnel sottomarino attraverso il delta del Fiume delle Perle.",
       "livello": 3,
       "delicato": false
@@ -4401,12 +4401,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene approvata la legge in Italia sull'introduzione dell'educazione civica obbligatoria nelle scuole",
       "opzioni": [
-        "2015",
         "2019",
         "2021",
-        "2023"
+        "2023",
+        "2024"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la legge ha reintrodotto l'insegnamento trasversale dell'educazione civica nei cicli scolastici.",
       "livello": 3,
       "delicato": false
@@ -4417,11 +4417,11 @@
       "titolo": "La sonda Parker Solar Probe diventa il primo manufatto umano a toccare la corona solare",
       "opzioni": [
         "2018",
-        "2021",
-        "2023",
-        "2024"
+        "2019",
+        "2020",
+        "2021"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la NASA annunciò nel dicembre 2021 il passaggio attraverso la corona esterna del Sole.",
       "livello": 3,
       "delicato": false
@@ -4431,12 +4431,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene fondato il servizio di microblogging Twitter",
       "opzioni": [
-        "2004",
         "2006",
+        "2008",
         "2009",
         "2012"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "nato nel 2006, si affermò per i messaggi brevi in tempo reale e per il dibattito pubblico digitale.",
       "livello": 2,
       "delicato": false
@@ -4446,12 +4446,12 @@
       "epoca": "Dal 2000",
       "titolo": "Il ciclone / uragano Katrina devasta New Orleans e la costa del Golfo degli Stati Uniti",
       "opzioni": [
-        "2001",
         "2005",
         "2008",
+        "2009",
         "2012"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la rottura degli argini causò gravissimi allagamenti a New Orleans nell'agosto 2005.",
       "livello": 2,
       "delicato": true
@@ -4461,12 +4461,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene lanciato il primo satellite di navigazione europeo Galileo (GIOVE-A)",
       "opzioni": [
-        "2002",
         "2005",
+        "2008",
         "2011",
         "2016"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il satellite sperimentale aprì la strada alla costellazione europea di geolocalizzazione.",
       "livello": 3,
       "delicato": false
@@ -4476,12 +4476,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene inaugurata la Biblioteca Alessandrina in Egitto, erede ideale dell'antica biblioteca di Alessandria",
       "opzioni": [
+        "1993",
         "1995",
-        "2002",
-        "2006",
-        "2011"
+        "1998",
+        "2002"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il moderno complesso culturale e bibliotecario si affaccia sul porto orientale della città.",
       "livello": 3,
       "delicato": false
@@ -4492,11 +4492,11 @@
       "titolo": "Viene ratificato il Protocollo di Kyoto per la riduzione delle emissioni di gas serra (entrata in vigore)",
       "opzioni": [
         "1997",
+        "1998",
         "2005",
-        "2012",
         "2015"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "firmato nel 1997, entrò in vigore nel febbraio 2005 dopo il raggiungimento delle soglie di ratifica.",
       "livello": 3,
       "delicato": false

@@ -1494,12 +1494,12 @@
       "epoca": "Ottocento",
       "titolo": "Alexander Graham Bell presenta la domanda di brevetto per il telefono",
       "opzioni": [
-        "1858",
         "1876",
         "1886",
-        "1889"
+        "1889",
+        "1894"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "nel 2002 la Camera degli Stati Uniti ha riconosciuto i meriti di Antonio Meucci nell'invenzione del telefono.",
       "livello": 2,
       "delicato": false,
@@ -1517,12 +1517,12 @@
       "epoca": "Ottocento",
       "titolo": "Le Cinque giornate di Milano: la popolazione insorge contro gli austriaci",
       "opzioni": [
+        "1830",
         "1831",
-        "1848",
-        "1859",
-        "1866"
+        "1837",
+        "1848"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la rivolta durò dal 18 al 22 marzo e fu seguita dalla prima guerra d'indipendenza.",
       "livello": 1,
       "delicato": false,
@@ -1596,12 +1596,12 @@
       "epoca": "Ottocento",
       "titolo": "I fratelli Lumière proiettano pubblicamente i primi film a Parigi",
       "opzioni": [
+        "1880",
+        "1887",
         "1888",
-        "1895",
-        "1902",
-        "1908"
+        "1895"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il cinematografo dei fratelli Lumière segnò la nascita del cinema come spettacolo pubblico.",
       "livello": 1,
       "delicato": false,
@@ -1712,11 +1712,11 @@
       "titolo": "Charles Darwin pubblica L'origine delle specie",
       "opzioni": [
         "1831",
-        "1859",
-        "1871",
-        "1882"
+        "1836",
+        "1847",
+        "1859"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il libro espose l'ipotesi dell'evoluzione per selezione naturale.",
       "livello": 2,
       "delicato": false,
@@ -1734,12 +1734,12 @@
       "epoca": "Ottocento",
       "titolo": "Unificazione della Germania e proclamazione del Secondo Reich a Versailles",
       "opzioni": [
+        "1852",
+        "1854",
         "1862",
-        "1871",
-        "1888",
-        "1890"
+        "1871"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "guidata da Otto von Bismarck, la Germania divenne una grande potenza industriale e militare europea.",
       "livello": 2,
       "delicato": false,
@@ -1780,12 +1780,12 @@
       "epoca": "Ottocento",
       "titolo": "Fondazione della Croce Rossa da parte di Henry Dunant",
       "opzioni": [
+        "1855",
         "1859",
         "1863",
-        "1871",
         "1881"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "nata a Ginevra, l'organizzazione si diffuse rapidamente per assistere i feriti nei conflitti.",
       "livello": 2,
       "delicato": false,
@@ -1803,12 +1803,12 @@
       "epoca": "Ottocento",
       "titolo": "Giovanni Verga pubblica i Malavoglia",
       "opzioni": [
-        "1866",
         "1881",
         "1889",
+        "1896",
         "1898"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il romanzo è il capolavoro del verismo italiano ed è ambientato nel villaggio di Aci Trezza.",
       "livello": 2,
       "delicato": false,
@@ -1827,11 +1827,11 @@
       "titolo": "Il compositore Giuseppe Verdi muore a Milano",
       "opzioni": [
         "1887",
-        "1901",
-        "1904",
-        "1911"
+        "1891",
+        "1898",
+        "1901"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "i suoi funerali a Milano radunarono una folla immensa e spontanea.",
       "livello": 2,
       "delicato": false,
@@ -1918,12 +1918,12 @@
       "epoca": "Novecento",
       "titolo": "I fratelli Wright compiono il primo volo controllato e motorizzato a Kitty Hawk",
       "opzioni": [
+        "1892",
         "1896",
-        "1903",
-        "1909",
-        "1914"
+        "1897",
+        "1903"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "il volo durò pochi secondi ma inaugurò l'era dell'aviazione a motore.",
       "livello": 1,
       "delicato": false,
@@ -2181,12 +2181,12 @@
       "epoca": "Novecento",
       "titolo": "Primavera di Praga",
       "opzioni": [
-        "1959",
         "1968",
         "1972",
+        "1977",
         "1981"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "la Primavera di Praga fu fermata in agosto dai carri armati del Patto di Varsavia.",
       "livello": 2,
       "delicato": false,
@@ -2204,12 +2204,12 @@
       "epoca": "Novecento",
       "titolo": "Il Titanic affonda nell'Atlantico settentrionale",
       "opzioni": [
-        "1898",
         "1912",
         "1920",
+        "1926",
         "1931"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "urtò un iceberg nel viaggio inaugurale e morirono circa 1500 persone.",
       "livello": 2,
       "delicato": false,
@@ -2342,12 +2342,12 @@
       "epoca": "Novecento",
       "titolo": "Armistizio di Cassibile",
       "opzioni": [
+        "1926",
         "1929",
-        "1943",
-        "1946",
-        "1960"
+        "1940",
+        "1943"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "l'armistizio di Cassibile fu firmato il 3 settembre, ma reso noto solo l'8, causando il caos nell'esercito italiano.",
       "livello": 2,
       "delicato": false,
@@ -2537,11 +2537,11 @@
       "titolo": "Un'eclissi solare totale attraversa il Nord America",
       "opzioni": [
         "2021",
-        "2024",
-        "2025",
-        "2026"
+        "2022",
+        "2023",
+        "2024"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "la fascia di totalità, dal Texas al Maine, attraversò Messico, Stati Uniti e Canada: milioni di persone si spostarono per vederla.",
       "livello": 2,
       "delicato": false,
@@ -2559,12 +2559,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene fondato il social network Facebook",
       "opzioni": [
+        "1999",
         "2001",
-        "2004",
-        "2006",
-        "2009"
+        "2002",
+        "2004"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "nacque inizialmente in ambito universitario negli Stati Uniti prima di diffondersi a livello globale.",
       "livello": 1,
       "delicato": false,
@@ -2652,11 +2652,11 @@
       "titolo": "L'astronauta italiana Samantha Cristoforetti diventa la prima donna europea al comando della ISS",
       "opzioni": [
         "2014",
-        "2022",
-        "2023",
-        "2024"
+        "2020",
+        "2021",
+        "2022"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "Cristoforetti aveva già battuto in precedenza il record di permanenza femminile in orbita per un singolo volo.",
       "livello": 2,
       "delicato": false,
@@ -2698,11 +2698,11 @@
       "titolo": "Il rover Perseverance della NASA atterra su Marte insieme all'elicottero Ingenuity",
       "opzioni": [
         "2012",
-        "2021",
-        "2022",
-        "2023"
+        "2019",
+        "2020",
+        "2021"
       ],
-      "corretta": "B",
+      "corretta": "D",
       "curiosita": "Ingenuity compì i primi voli controllati a motore nell'atmosfera marziana.",
       "livello": 2,
       "delicato": false,
@@ -2720,12 +2720,12 @@
       "epoca": "Dal 2000",
       "titolo": "Viene pubblicato il primo libro della saga di Harry Potter (Harry Potter e la pietra filosofale)",
       "opzioni": [
+        "1993",
         "1994",
         "1997",
-        "2000",
-        "2001"
+        "2000"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "il romanzo di J.K. Rowling diede origine a uno dei fenomeni editoriali e cinematografici più popolari.",
       "livello": 1,
       "delicato": false,
@@ -2744,11 +2744,11 @@
       "titolo": "Papa Francesco viene eletto vescovo di Roma",
       "opzioni": [
         "2005",
+        "2006",
         "2013",
-        "2016",
-        "2020"
+        "2016"
       ],
-      "corretta": "B",
+      "corretta": "C",
       "curiosita": "Jorge Mario Bergoglio scelse il nome di Francesco, primo pontefice proveniente dalle Americhe e gesuita.",
       "livello": 1,
       "delicato": false,

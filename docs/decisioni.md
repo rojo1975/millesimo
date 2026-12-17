@@ -183,6 +183,18 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 
 **Perché.** Il registro è il riferimento delle scelte: il repository deve rispecchiarlo, non il contrario. Richiesto da Giovanni il 17 dicembre 2026, dopo che l'avanzamento delle fonti era stato pubblicato su GitHub prima di aggiornare il progetto.
 
+## D18 · Lettere delle risposte giuste bilanciate nei JSON, per le carte di oggi e di domani
+
+**Decisione.**
+- Ogni file di carte con risposte A–D ha le quattro lettere al 25% (±1 carta). Il 17 dicembre 2026 sono stati bilanciati `prototipo_finestra.json` (prima A 22%, B 40%, C 22%, D 16%) e i tre `millesimo_bilanciato_*.json` (per il file 601-900 prima A 9%, B 73%, C 11%, D 7%). Ora ogni lettera ha 30 carte su 120 nel prototipo e 75 su 300 in ciascuno degli altri tre.
+- Nuovo script `generatore/bilancia_lettere.py`: mostra la distribuzione e con `--scrivi` la riporta al 25%. Le carte con una lettera già in quota restano come sono; le altre vengono spostate su una lettera sotto quota con la stessa funzione `ribilancia` del generatore (date sbagliate alla stessa distanza, specchiate prima o dopo, sempre in ordine crescente; solo se serve, distanze ritoccate di poco). Anno e fatto della carta non cambiano. È ripetibile: su un file già bilanciato non cambia niente.
+- `genera_carte.py` ora guarda le lettere nel JSON: se sono entro il 25% ±5 punti le lascia come sono, altrimenti avvisa («Lettere delle risposte giuste sbilanciate…») e le sposta a caso nel PDF come prima.
+- Regola di lavoro: ogni volta che si aggiungono o si cambiano carte si lancia `bilancia_lettere.py --scrivi` sul file.
+
+**Perché.** Con una lettera giusta nel 40–70% dei casi nella vecchia modalità A–D si indovina senza conoscere la storia: era già il problema dei 601-900 originali (D14). Nella Finestra le lettere non si usano, ma i dati restano coerenti se si riprende la modalità classica o si usano le carte nelle espansioni. Lo spostamento a caso del solo PDF non sistemava i file, quindi chi li apriva o li filtrava vedeva ancora l'errore.
+
+**Limiti.** Alcune carte di anni vicini al 2025 non possono avere tutti gli errori dopo la risposta: lì si usano date sbagliate prima. Nei file restano anche alcune date sbagliate nel futuro (2026–2029) che c'erano già: sono solo date errate, non risposte.
+
 ---
 
 ## Questioni aperte
@@ -194,6 +206,6 @@ Testi cambiati in base a Treccani in questa tornata: Volta «annuncia l'invenzio
 - [ ] Carte campione definitive e commissione delle sei incisioni.
 - [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 120 su 120 il 17 dicembre 2026; restano le carte degli altri file di fatti.
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
-- [ ] Ribilanciare le lettere delle risposte giuste se si userà ancora la modalità A–D (oggi B è la più frequente).
+- [x] Ribilanciare le lettere delle risposte giuste (D18): fatto il 17 dicembre 2026 su prototipo e 900 fatti; da ripetere a ogni nuova carta con `bilancia_lettere.py`.
 - [ ] Rigenerare i PDF di stampa quando il mazzo del prototipo è definitivo (`genera_carte.py` e `materiali_finestra.py`, comandi nel README). I cinque PDF vecchi sono stati cancellati dal repository il 17 dicembre 2026, su richiesta di Giovanni, perché non riflettevano i testi cambiati e le carte sostituite.
 - [x] Anni uguali nel prototipo: nove coppie risolte il 17 dicembre 2026 sostituendo una carta per coppia (vedi «Terza tornata»). Da ricontrollare ogni volta che si cambia o si aggiunge una carta.

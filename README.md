@@ -37,6 +37,16 @@ Il repository non contiene PDF di stampa: si generano con gli script (vedi sotto
 - `tessere_monete.pdf`: pagine 1–2 fronte/retro, pagina 3 solo fronte
 - `regolamento.pdf`: una pagina A4
 
+## Lettere delle risposte A–D
+
+Le quattro lettere devono essere al 25% in ogni file di carte. Dopo aver aggiunto o cambiato carte:
+
+```bash
+cd generatore
+python bilancia_lettere.py prototipo_finestra.json            # mostra la distribuzione
+python bilancia_lettere.py prototipo_finestra.json --scrivi   # la riporta al 25%
+```
+
 ## Rigenerare carte e materiali
 
 Serve Python 3 con reportlab.

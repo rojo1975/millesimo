@@ -20,6 +20,9 @@ MILLESIMO · LA FINESTRA · come generare il prototipo
    - tessere_monete.pdf   pagine 1-2 fronte/retro, pagina 3 solo fronte
    - regolamento.pdf
 
+Dopo aver aggiunto o cambiato carte, bilancia le lettere delle risposte giuste (A-D al 25%):
+   python bilancia_lettere.py prototipo_finestra.json --scrivi
+
 Il vecchio gioco con le date A-D funziona ancora:
    python genera_carte.py millesimo_bilanciato_1_300.json -m classico
    Ora la risposta giusta viene spostata in una posizione casuale (A, B, C o D)

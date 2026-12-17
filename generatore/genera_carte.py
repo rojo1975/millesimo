@@ -837,10 +837,12 @@ def _da_astro(a):
     return a if a > 0 else a - 1
 
 
-def ribilancia(opts, letter, rng):
+def ribilancia(opts, letter, rng, posizione=None):
     """Sposta la risposta giusta in una posizione casuale (A-D) mantenendo la difficoltà:
     le date sbagliate restano alla stessa distanza dall'anno giusto, ma alcune vengono
-    specchiate prima o dopo. Le date restano in ordine crescente sulla carta."""
+    specchiate prima o dopo. Le date restano in ordine crescente sulla carta.
+    Con `posizione` (0-3 = A-D) la risposta giusta va proprio in quella posizione; se non è
+    possibile (per esempio oltre ANNO_MAX) restituisce le opzioni invariate."""
     anni = {L: anno_numerico(v) for L, v in opts.items()}
     if any(v is None for v in anni.values()):
         return opts, letter
@@ -860,12 +862,17 @@ def ribilancia(opts, letter, rng):
 
     posizioni = [0, 1, 2, 3]
     rng.shuffle(posizioni)
+    if posizione is not None:
+        posizioni = [posizione]
     for k in posizioni:              # k = quante date sbagliate stanno prima di quella giusta
-        for _ in range(6):
+        for tent in range(6 if posizione is None else 120):
             d = dist[:]
+            if tent >= 60:        # posizione imposta e specchiatura impossibile (date a pari distanza,
+                                  # oppure oltre ANNO_MAX): distanze ritoccate di poco
+                d = [max(1, x + rng.randint(-max(1, x // 4), max(1, x // 4))) for x in d]
             rng.shuffle(d)
             nuovi = [giusto - x for x in d[:k]] + [giusto + x for x in d[k:]]
-            if max(nuovi) <= ANNO_MAX and len(set(nuovi)) == 3:
+            if max(nuovi) <= ANNO_MAX and len(set(nuovi)) == 3 and giusto not in nuovi:
                 break
         else:
             continue
@@ -884,11 +891,26 @@ def carica(path, inizio, auto_dc):
     if not isinstance(dati, list) or not dati:
         sys.exit('Il JSON deve essere una lista di carte (o {"carte": [...]}) e non può essere vuoto.')
     carte, problemi = [], []
+    # lettere delle risposte giuste già bilanciate nel JSON (25% ±5 punti): le lascia come sono,
+    # altrimenti avvisa e le sposta a caso (vedi bilancia_lettere.py per bilanciarle nel file)
+    lett = [str(r.get('corretta', '')).strip().upper() for r in dati
+            if isinstance(r, dict) and 'opzioni' in r]
+    lett = [x for x in lett if x in ('A', 'B', 'C', 'D')]
+    ribil_prima = RIBILANCIA[0]
+    if lett:
+        perc = {L: 100.0 * lett.count(L) / len(lett) for L in 'ABCD'}
+        if max(abs(p - 25.0) for p in perc.values()) <= 5.0:
+            RIBILANCIA[0] = False
+        elif RIBILANCIA[0]:
+            warn('Lettere delle risposte giuste sbilanciate (%s): le sposto a caso nel PDF; '
+                 'per sistemarle nel JSON usa bilancia_lettere.py'
+                 % ', '.join('%s %.0f%%' % (L, perc[L]) for L in 'ABCD'))
     for i, raw in enumerate(dati):
         try:
             carte.append(normalizza_carta(raw, i, inizio, auto_dc))
         except ValueError as e:
             problemi.append(str(e))
+    RIBILANCIA[0] = ribil_prima
     if problemi:
         sys.exit('Ho trovato errori nel JSON:\n  - ' + '\n  - '.join(problemi))
     nums = [c['n'] for c in carte]
