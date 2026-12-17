@@ -36,7 +36,14 @@
       "corretta": "B",
       "curiosita": "la cupola in calcestruzzo non armato del Pantheon resta la più grande del mondo nel suo genere.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Pantheon",
+        "url": "https://www.treccani.it/enciclopedia/pantheon/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: Treccani cita la ricostruzione sotto Adriano ma non la data (125 sulla carta; di solito si indica 126-128). Da decidere."
+      }
     },
     {
       "numero": 3,
@@ -96,7 +103,15 @@
       "corretta": "C",
       "curiosita": "l'Eneide era quasi finita: Virgilio chiese che il manoscritto incompiuto venisse bruciato, ma Augusto lo fece salvare e pubblicare.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Virgìlio Maróne, Publio",
+        "url": "https://www.treccani.it/enciclopedia/publio-virgilio-marone/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Poeta latino (Andes 70 a.C. – Brindisi 19 a.C.)."
+      }
     },
     {
       "numero": 6,
@@ -134,7 +149,15 @@
       "corretta": "B",
       "curiosita": "all'ingresso dell'Accademia di Platone, secondo una tradizione tarda, era scritto «Non entri chi non è geometra».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Platóne",
+        "url": "https://www.treccani.it/enciclopedia/platone/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Tornato ad Atene, P. vi fondò (387)' l'Accademia."
+      }
     },
     {
       "numero": 8,
@@ -149,7 +172,15 @@
       "corretta": "C",
       "curiosita": "abbandonò le conquiste orientali di Traiano e rinforzò i confini: in Britannia fece costruire il famoso vallo che porta il suo nome.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Adriano",
+        "url": "https://www.treccani.it/enciclopedia/adriano_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Imperatore dal 117 al 138; Traiano muore il 7 o 8 agosto 117."
+      }
     },
     {
       "numero": 9,
@@ -164,7 +195,15 @@
       "corretta": "A",
       "curiosita": "Alessandro Magno morì a Babilonia a circa 32 anni e il suo impero si divise tra i generali, detti Diadochi.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Alessandro Magno",
+        "url": "https://www.treccani.it/enciclopedia/alessandro-magno_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Re di Macedonia (Pella 356 – Babilonia 323 a.C.)."
+      }
     },
     {
       "numero": 10,
@@ -179,7 +218,15 @@
       "corretta": "A",
       "curiosita": "il Vallo di Adriano era lungo circa 117 chilometri e segnava il confine settentrionale della Britannia romana.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Adriano (Vallo di Adriano)",
+        "url": "https://www.treccani.it/enciclopedia/adriano_(Dizionario-di-Storia)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Vallo 'costruito nella Britannia da A. fra il 122 e il 127'."
+      }
     },
     {
       "numero": 11,
@@ -194,7 +241,14 @@
       "corretta": "A",
       "curiosita": "molti storici dubitano che l'«Editto» di Milano fosse un vero editto: sarebbe stato un accordo tra Costantino e Licinio.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Costantino",
+        "url": "https://www.treccani.it/enciclopedia/costantino/",
+        "stato": "proposta",
+        "nota": "NON TROVATO: nella voce non compare il 313 né l'Editto di Milano. Serve un'altra fonte."
+      }
     },
     {
       "numero": 12,
@@ -209,7 +263,15 @@
       "corretta": "C",
       "curiosita": "la tregua durò poco: pochi anni dopo Atene lanciò la disastrosa spedizione in Sicilia.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Nìcia",
+        "url": "https://www.treccani.it/enciclopedia/nicia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Tregua di Lachete nel 423, 'nel 421 la cosiddetta pace di Nicia'."
+      }
     },
     {
       "numero": 13,
@@ -224,7 +286,15 @@
       "corretta": "B",
       "curiosita": "il generale germanico Odoacre depose il giovane imperatore e inviò le insegne imperiali a Costantinopoli.",
       "livello": 1,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Rómolo Augùstolo",
+        "url": "https://www.treccani.it/enciclopedia/romolo-augustolo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Ultimo imperatore d'Occidente (475-476 d.C.), deposto da Odoacre: il 476 si ricava dalla fine del regno; la voce non cita la data della deposizione."
+      }
     },
     {
       "numero": 14,
@@ -239,7 +309,14 @@
       "corretta": "B",
       "curiosita": "sotto Traiano l'Impero romano raggiunse la sua massima estensione territoriale.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia Italiana",
+        "voce": "Traiano",
+        "url": "https://www.treccani.it/enciclopedia/traiano_(Enciclopedia-Italiana)/",
+        "stato": "proposta",
+        "nota": "ANNO NON CONFERMATO: la voce data l'inizio della campagna nel 105, ma non il 106 della conquista."
+      }
     },
     {
       "numero": 15,
@@ -254,7 +331,14 @@
       "corretta": "B",
       "curiosita": "il termine «Buddha» significa «il Risvegliato» e indica chi ha raggiunto l'illuminazione.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Buddha",
+        "url": "https://www.treccani.it/enciclopedia/buddha/",
+        "stato": "proposta",
+        "nota": "DISCREPANZA: Treccani dice 'intorno al 560 a.C.', la carta dice 563 a.C. (data tradizionale). Da decidere."
+      }
     },
     {
       "numero": 16,
@@ -269,7 +353,15 @@
       "corretta": "C",
       "curiosita": "Augusto governò Roma per oltre quarant'anni, trasformando la Repubblica in Principato senza mai farsi chiamare re.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Augusto, Gaio Giulio Cesare Ottaviano",
+        "url": "https://www.treccani.it/enciclopedia/gaio-giulio-cesare-ottaviano-augusto/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Nel 14 d.C., A. morì a Nola'. La successione di Tiberio non è stata controllata nella voce."
+      }
     },
     {
       "numero": 17,
@@ -284,7 +376,15 @@
       "corretta": "B",
       "curiosita": "l'inaugurazione durò cento giorni con giochi gladiatori, cacce e spettacoli organizzati dall'imperatore Tito.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Colosseo",
+        "url": "https://www.treccani.it/enciclopedia/colosseo/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Anfiteatro Flavio 'inaugurato da Tito nell'80 d.C.'."
+      }
     },
     {
       "numero": 18,
@@ -299,7 +399,15 @@
       "corretta": "B",
       "curiosita": "la prima gara olimpica fu una corsa di circa 192 metri, vinta secondo la tradizione dal cuoco Corebo di Elide.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Olimpia",
+        "url": "https://www.treccani.it/enciclopedia/olimpia/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'La celebrazione della prima olimpiade fu fissata al 776 a.C.' (data tradizionale)."
+      }
     },
     {
       "numero": 19,
@@ -314,7 +422,15 @@
       "corretta": "A",
       "curiosita": "la disfatta e la perdita delle insegne romane resero inevitabile lo scontro finale tra Cesare e Pompeo.",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Crasso, Marco Licinio",
+        "url": "https://www.treccani.it/enciclopedia/marco-licinio-crasso/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Morto nel 53 a.C. (campagna contro i Parti); la voce non è stata controllata sul nome «Carre» né sul triumvirato."
+      }
     },
     {
       "numero": 20,
@@ -329,7 +445,15 @@
       "corretta": "C",
       "curiosita": "secondo la tradizione cristiana prima della battaglia Costantino ebbe la visione del simbolo di Cristo con il motto «In hoc signo vinces».",
       "livello": 2,
-      "delicato": false
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Massènzio",
+        "url": "https://www.treccani.it/enciclopedia/massenzio/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Costantino nel 312 scende in Italia, Massenzio lo affronta 'presso il ponte Milvio' ed è vinto."
+      }
     },
     {
       "numero": 21,
