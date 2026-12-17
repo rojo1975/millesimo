@@ -26,23 +26,24 @@
     {
       "numero": 2,
       "epoca": "Antichità",
-      "titolo": "Inaugurazione del Pantheon di Adriano a Roma (ricostruzione)",
+      "titolo": "Agrippa completa la costruzione del primo Pantheon a Roma",
       "opzioni": [
-        "92",
-        "125",
-        "158",
-        "184"
+        "64 a.C.",
+        "25 a.C.",
+        "27 d.C.",
+        "80"
       ],
       "corretta": "B",
-      "curiosita": "la cupola in calcestruzzo non armato del Pantheon resta la più grande del mondo nel suo genere.",
+      "curiosita": "il Pantheon di Agrippa fu rifatto sotto Adriano: l'edificio che vediamo oggi è quello adrianeo.",
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
+        "opera": "Treccani – Enciclopedia Italiana",
         "voce": "Pantheon",
-        "url": "https://www.treccani.it/enciclopedia/pantheon/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: Treccani cita la ricostruzione sotto Adriano ma non la data (125 sulla carta; di solito si indica 126-128). Da decidere."
+        "url": "https://www.treccani.it/enciclopedia/pantheon_(Enciclopedia-Italiana)/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Dione Cassio scrive che nel 25 a.C. Agrippa completò la costruzione'; la voce dice che fu poi rifatto da Adriano, senza anno."
       }
     },
     {
@@ -71,10 +72,10 @@
     {
       "numero": 4,
       "epoca": "Antichità",
-      "titolo": "Costruzione della Grande Piramide di Cheope a Giza",
+      "titolo": "Inizia il regno del faraone Cheope, costruttore della Grande Piramide",
       "opzioni": [
         "2780 a.C.",
-        "2560 a.C.",
+        "2589 a.C.",
         "2340 a.C.",
         "2120 a.C."
       ],
@@ -83,11 +84,12 @@
       "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Chèope",
+        "opera": "Treccani – Dizionario di Storia",
+        "voce": "Cheope",
         "url": "https://www.treccani.it/enciclopedia/cheope/",
-        "stato": "proposta",
-        "nota": "DISCREPANZA: Treccani (Dizionario di Storia) data il regno di Cheope al 2589-2566 a.C. ca.; la carta dice 2560 a.C. e la voce non data la costruzione. Da decidere con Giovanni."
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Regno 2589-2566 a.C. circa; 'a lui si deve la più grande delle piramidi di Giza'. Anno circa; la voce non data la costruzione."
       }
     },
     {
@@ -231,7 +233,7 @@
     {
       "numero": 11,
       "epoca": "Antichità",
-      "titolo": "Editto di Milano sulla libertà di culto",
+      "titolo": "Editto di Milano: Costantino dichiara lecita ovunque la religione cristiana",
       "opzioni": [
         "313",
         "378",
@@ -242,13 +244,24 @@
       "curiosita": "molti storici dubitano che l'«Editto» di Milano fosse un vero editto: sarebbe stato un accordo tra Costantino e Licinio.",
       "livello": 2,
       "delicato": false,
-      "fonte": {
-        "opera": "Treccani – Enciclopedia on line",
-        "voce": "Costantino",
-        "url": "https://www.treccani.it/enciclopedia/costantino/",
-        "stato": "proposta",
-        "nota": "NON TROVATO: nella voce non compare il 313 né l'Editto di Milano. Serve un'altra fonte."
-      }
+      "fonte": [
+        {
+          "opera": "Treccani – Enciclopedia on line",
+          "voce": "Editto",
+          "url": "https://www.treccani.it/enciclopedia/editto/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'L'editto di Milano del 313 d.C., con cui Costantino dichiarava ovunque lecita la professione della religione cristiana'."
+        },
+        {
+          "opera": "Treccani – Enciclopedia on line",
+          "voce": "Licinio",
+          "url": "https://www.treccani.it/enciclopedia/licinio/",
+          "stato": "verificata",
+          "verificata_il": "2026-12-17",
+          "nota": "'Frutto dell'accordo fu la promulgazione a Milano (313) del celebre editto di tolleranza verso i cristiani'."
+        }
+      ]
     },
     {
       "numero": 12,
@@ -299,10 +312,10 @@
     {
       "numero": 14,
       "epoca": "Antichità",
-      "titolo": "Traiano conquista la Dacia",
+      "titolo": "Inizia la seconda guerra dacica di Traiano",
       "opzioni": [
         "48",
-        "106",
+        "105",
         "145",
         "159"
       ],
@@ -314,17 +327,18 @@
         "opera": "Treccani – Enciclopedia Italiana",
         "voce": "Traiano",
         "url": "https://www.treccani.it/enciclopedia/traiano_(Enciclopedia-Italiana)/",
-        "stato": "proposta",
-        "nota": "ANNO NON CONFERMATO: la voce data l'inizio della campagna nel 105, ma non il 106 della conquista."
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "Seconda guerra dacica: 'la campagna si inizia nel 105'. La voce non data la conquista."
       }
     },
     {
       "numero": 15,
       "epoca": "Antichità",
-      "titolo": "Nascita di Siddhartha Gautama, il Buddha (datazione tradizionale)",
+      "titolo": "Nascita di Siddhartha Gautama, il Buddha (data approssimativa)",
       "opzioni": [
         "624 a.C.",
-        "563 a.C.",
+        "560 a.C.",
         "512 a.C.",
         "460 a.C."
       ],
@@ -336,8 +350,9 @@
         "opera": "Treccani – Enciclopedia on line",
         "voce": "Buddha",
         "url": "https://www.treccani.it/enciclopedia/buddha/",
-        "stato": "proposta",
-        "nota": "DISCREPANZA: Treccani dice 'intorno al 560 a.C.', la carta dice 563 a.C. (data tradizionale). Da decidere."
+        "stato": "verificata",
+        "verificata_il": "2026-12-17",
+        "nota": "'Nato intorno al 560 a.C. a Kapilavastu'; anno circa."
       }
     },
     {

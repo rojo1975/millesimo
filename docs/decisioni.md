@@ -149,13 +149,13 @@ Ultimo aggiornamento: 17 dicembre 2026
 - Fonti generali per epoca, come nel documento di verifica originale: non permettono di controllare una singola carta.
 - La ricerca automatica su Wikipedia di `verifica_fonti.py`: non è una fonte professionale e sbaglia abbinamenti (la carta 1, le prime Olimpiadi del 776 a.C., era abbinata alla voce sulle Olimpiadi di Pechino 2008). Resta solo come strumento per trovare spunti.
 
-**Stato al 17 dicembre 2026.** Formato e controlli pronti. Antichità: 15 carte su 20 verificate su Treccani. Le 5 in «proposta» non sono confermate dalla fonte:
-- Piramide di Cheope (carta 2560 a.C.): Treccani data il regno al 2589-2566 a.C. e non la costruzione.
-- Pantheon (carta 125): Treccani cita la ricostruzione sotto Adriano senza anno.
-- Traiano e la Dacia (carta 106): la voce data l'inizio della campagna al 105, non la conquista.
-- Buddha (carta 563 a.C., data tradizionale): Treccani dice «intorno al 560 a.C.».
-- Editto di Milano (carta 313): nella voce Costantino non compaiono né l'anno né l'editto.
-Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). Le altre epoche sono ancora da fare.
+**Stato al 17 dicembre 2026.** Formato e controlli pronti. Antichità: 20 carte su 20 verificate su Treccani. Per 4 carte il testo e l'anno sono stati cambiati su richiesta di Giovanni, in base a quello che riporta Treccani:
+- Piramide di Cheope: ora «Inizia il regno del faraone Cheope, costruttore della Grande Piramide», 2589 a.C. circa (Treccani data il regno al 2589-2566 a.C. e non la costruzione; prima 2560 a.C.).
+- Pantheon: ora «Agrippa completa la costruzione del primo Pantheon a Roma», 25 a.C. (Treccani riporta Dione Cassio; per l'edificio di Adriano non dà nessun anno; prima 125). La curiosità è stata cambiata di conseguenza.
+- Traiano: ora «Inizia la seconda guerra dacica di Traiano», 105 (Treccani data l'inizio della campagna, non la conquista; prima 106).
+- Buddha: ora 560 a.C. circa (Treccani dice «intorno al 560 a.C.»; prima 563 a.C., data tradizionale).
+- Editto di Milano: anno 313 confermato dalle voci Editto e Licinio; titolo ora «Editto di Milano: Costantino dichiara lecita ovunque la religione cristiana». La prima fonte provata, la voce «Costantino», era un'altra persona (fondatore dei pauliciani) e non è stata usata.
+Le curiosità non sono coperte dalla fonte. Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 ricavato dalla fine del regno 475-476), Augusto (morte 14 d.C., successione di Tiberio non controllata), Crasso (53 a.C., non controllati Carre e triumvirato). Le altre epoche sono ancora da fare.
 
 **Metodo.** Le voci si aprono con il browser integrato (accesso a treccani.it concesso), leggendo il testo di ogni voce e cercando l'anno: la ricerca web non restituisce pagine Treccani o Britannica e l'apertura diretta dei link è bloccata. Il titolo della voce va controllato, perché il nome da solo può dare un'altra pagina (`/virgilio/` è il comune di Mantova).
 
@@ -174,5 +174,5 @@ Tre verifiche sono parziali e hanno la nota nel JSON: Romolo Augustolo (476 rica
 - [ ] Verificare il marchio «Millesimo» per giochi e giocattoli su UIBM ed EUIPO.
 - [ ] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento.
 - [ ] Carte campione definitive e commissione delle sei incisioni.
-- [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 15 su 20 dell'Antichità.
-- [ ] Decidere le 5 carte Antichità non confermate da Treccani (Cheope, Pantheon, Traiano e la Dacia, Buddha, Editto di Milano): cambiare il testo o l'anno, oppure cercare un'altra fonte autorevole (D16).
+- [ ] Trovare e verificare una fonte autorevole per ogni carta, a partire dalle 120 del prototipo (D16): fatte 20 su 20 dell'Antichità (testi di 4 carte adeguati a Treccani).
+- [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
