@@ -57,7 +57,7 @@ cd generatore
 pip install -r requirements.txt
 
 # 1. il mazzo da 220 carte è già in prototipo_finestra.json (fonte verificata per ogni carta).
-#    Un secondo mazzo autonomo da 220 carte (da verificare) è in mazzo_storia_2.json (D24).
+#    Un secondo mazzo autonomo da 220 carte, con fonti verificate, è in mazzo_storia_2.json (D24, D25).
 #    Per estrarre un altro mazzo dai 900 fatti (non sovrascrivere prototipo_finestra.json):
 # python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o mazzo_estratto.json
 
