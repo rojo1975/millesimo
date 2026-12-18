@@ -14,7 +14,7 @@ Il sottotitolo non nomina la storia di proposito: lo stesso gioco funziona con q
 
 | Cartella | Cosa contiene |
 | --- | --- |
-| `docs/` | Registro delle decisioni (`decisioni.md`), analisi dei concorrenti e proposta di gioco, regole |
+| `docs/` | Registro delle decisioni (`decisioni.md`), analisi dei concorrenti e proposta di gioco, analisi di mercato e verdetto sui due mazzi (`analisi-mercato-e-mazzi.md`), regole |
 | `generatore/` | Script Python che producono carte e materiali stampabili, i 900 fatti in JSON, le verifiche delle fonti, i font |
 | `originali/` | Materiali della prima versione (gioco a date A–D): regolamento, modalità aggiuntive, carte, scatola, identità visiva |
 | `app/` | App web locale per gestire le carte nei JSON (avvio: `python app/app.py`, istruzioni in `app/LEGGIMI.md`) |

@@ -2,7 +2,7 @@
 
 Ogni scelta importante sul gioco, con il motivo e le alternative scartate. Il file si aggiorna a ogni modifica importante: le decisioni nuove vanno in fondo, quelle superate restano con la nota «superata da».
 
-Ultimo aggiornamento: 17 dicembre 2026
+Ultimo aggiornamento: 18 dicembre 2026
 
 ---
 
@@ -305,11 +305,48 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 **Terzo mazzo.** Prima del secondo mazzo, tolto quanto era già nella base, i 900 fatti davano 455 eventi senza temi delicati e 505 con. Il secondo mazzo ne usa 220: per un terzo ne restano circa 285 con i temi delicati (stima, non controllata evento per evento), contro i 220 necessari, ma con due limiti: «Dal 2000» ha al massimo 26 anni per mazzo e ogni carta va verificata come le altre. Da fare: scegliere i fatti, cercare carte nuove se «Dal 2000» non basta, verificare le fonti (D16).
 
+## D26 · Analisi di mercato e verdetto sui due mazzi (18 dicembre 2026)
+
+**Decisione.** Nessuna modifica a regole e carte per ora. Si adotta il verdetto del rapporto «Millesimo: analisi di mercato e verdetto sui due mazzi» (documento nel progetto, copia in `docs/analisi-mercato-e-mazzi.md`): il gioco ha le basi del successo e i due mazzi da 220 carte vanno bene come scatola base e prima espansione, ma prima della stampa si fanno i playtest su tre varianti di regola e si ritoccano circa 45 carte (il 10%). Richiesto da Giovanni il 18 dicembre 2026 («rianalizza tutto e effettua una ricerca approfondita»).
+
+**Concorrenti trovati.**
+- Hitster (Jumbo, 2022): 308 carte musicali, 2-10 giocatori, 16+, app Spotify; il comunicato Jumbo di settembre 2026 dichiara oltre 10 milioni di copie, oltre 50 paesi e oltre 100 versioni (cifra dell'editore, non verificata); nella lista di raccomandazione del Spiel des Jahres 2023; edizioni italiane (Radio Italia, Rock).
+- Timeline (Asmodee, 2012): 110 carte, 2-8 giocatori, 8+, circa 10 edizioni tematiche, 9,99-14,99 € in Italia; BGG 6,5 su 10; nessun totale di vendita dichiarato. Timeline Twist (2023) è la versione cooperativa.
+- Anno Domini (Abacus, 1998; in Italia dV Giochi): 336-340 carte per set, molti set, bluff e sfida.
+- Wits & Wagers (oltre 3 milioni secondo un negozio) e Smart10 (oltre 1 milione e 18 lingue secondo l'editore): quiz in cui tutti rispondono insieme.
+- Prima o Dopo (Treccani, 2025): 210 domande sugli anni 1925-2024, versione digitale per le scuole, edizione promozionale con commerciale annunciata. È il concorrente più vicino per pubblico e tema.
+- Mercato italiano: giocattoli +6% a valore nel 2025 (ItaliaOggi); giochi da tavolo tra le categorie centrali; adolescenti e adulti comprano di più (Circana); circa il 30% dei giocattoli del primo semestre 2025 era su licenza (Assogiocattoli). Nessun dato trovato su vendite per titolo in Italia, costi di produzione e crowdfunding.
+
+**Elementi di successo.** Sette caratteristiche su dieci piene (spiegabile in un minuto, non serve l'anno esatto, tutti giocano ogni carta, turno breve, si impara, carte che si correggono da sole, linea espandibile), tre parziali (partita di 15-20 minuti, tensione a ogni carta, prezzo 15-20 €). Mancano un gancio emotivo (Hitster ha la musica), un marchio e un bilanciamento provato.
+
+**Dati sui due mazzi (220 + 220 carte).**
+- Epoche Base 39/38/39/38/40/26, Storia 2 39/41/40/38/37/25 (Antichità, Medioevo, Età moderna, Ottocento, Novecento, Dal 2000). Livelli 1/2/3: Base 29/169/22, Storia 2 24/142/54. Carte dopo il 1800: 204 su 440 (46%).
+- Area geografica (stima ±5 punti, liste a mano): Italia e Roma antica 35%, resto d'Europa 41%, fuori Europa e globale 25%.
+- Donne protagoniste: 12 carte su 440 (2,7%). 66 anni in comune tra i due mazzi, 374 anni distinti su 440 carte.
+- Punti deboli: Antichità e Medioevo quasi sempre facili (distanza mediana dalla carta più vicina 1062 e 418 anni; solo 2% e 4% di carte tese); carta 320 doppione della 173 (Versailles 1682); Galileo tre volte (49, 57, 58) e Napoleone cinque; Storia 2 con 54 carte di livello 3 contro 22; storia extraeuropea antica quasi assente; «Dal 2000» con 51 carte su 26 anni nei due mazzi insieme.
+
+**Rischio principale: l'epoca basta.** Modello: errore di stima uniforme entro ±N anni, finestra di tre carte, estrazioni casuali. Chi sa solo l'epoca piazza giusto l'88-89% delle carte (caso 25%); ±400 anni 69%, ±200 78%, ±100 87%, ±50 92%, ±25 96%. Con quattro giocatori alla pari (±100) ognuno vince il 25%, la partita dura in media 11,9 turni e nel 58% dei casi si arriva al pareggio a 7 monete con turni supplementari. Un esperto (±25) contro ±100/±250/±600 vince l'82%; un ±50 contro ±100/±150/±900 il 64%. Finestre da 4, 5 o 6 carte non aiutano (epoca sola: 85%, 82%, 79%).
+
+**Correzioni da mettere alla prova (nessuna decisa).**
+1. Pescare nella stessa epoca di una carta della finestra (simboli già presenti, D23): epoca sola 56%, ±100 anni 64%, ±50 74%, ±25 83%; pareggi a 7 dal 58% al 31%, partita da 11,9 a 10,3 turni; esperto 84%.
+2. Spareggio con l'anno scritto: pareggio a 7 risolto da una carta in più, vince il più vicino; elimina i turni supplementari.
+3. Puntata (D7) come regola base, da confrontare con il gioco senza.
+
+**Ritocchi proposti alle carte (da fare dopo i playtest):** sostituire la 320; ridurre Galileo e Napoleone; almeno 20-30 carte con protagoniste donne; circa 15 carte extraeuropee per Antichità e Medioevo; segnare Storia 2 «per esperti» o ribilanciare i livelli. Circa 45 sostituzioni, ciascuna con fonte verificata (D16), anni distinti e lettere bilanciate (D18).
+
+**Soglie di riuscita proposte per il playtest (da confermare):** partita tra 12 e 20 minuti; meno di 1 partita su 6 con pareggio; nessun giocatore con più del 60% di vittorie a parità di gruppo. Cinque gruppi: famiglia con ragazzi di 10-14 anni, amici adulti, esperti di storia, insegnanti, serata con 5-6 giocatori; tre partite per variante.
+
+**Perché.** Stampare 440 carte prima di sapere se la regola produce partite tese e brevi significherebbe rischiare di rifarle. Le simulazioni usano un modello semplice (errore uniforme, nessuna conoscenza reale) e indicano la direzione del problema, non la sua misura: la misura la danno i playtest.
+
+**Limiti della ricerca.** Cifre di vendita da comunicati, schede di negozi o editori, non verificate in modo indipendente; solo il comunicato Jumbo è stato aperto per intero. Mancano vendite di Timeline e Anno Domini, prezzi italiani di Hitster, dati su crowdfunding e distribuzione italiana.
+
 ---
 
 ## Questioni aperte
 
-- [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra (D5).
+- [ ] Playtest su 5 gruppi con tre varianti di regola (attuale, pesca nella stessa epoca, spareggio con l'anno scritto) e soglie di D26: secondi per turno, minuti per partita, pareggi, chi vince, se il Lettore stringe troppo la finestra (D5).
+- [ ] Ritoccare circa 45 carte (D26): carta 320 doppione della 173, Galileo e Napoleone, donne, storia extraeuropea antica e medievale, livelli di Storia 2.
+- [ ] Raccogliere dati mancanti prima di fissare prezzo e tiratura (D26): vendite di Timeline e Anno Domini, prezzi italiani di Hitster, costi di produzione, crowdfunding, distribuzione italiana.
 - [ ] Confermare l'età in scatola (D9).
 - [x] Portare il mazzo del prototipo a 220 carte (D21): fatto il 17 dicembre 2026, 100 carte nuove con fonte verificata, anni tutti diversi e lettere A–D bilanciate.
 - [x] Verificare le fonti delle 220 carte di `mazzo_storia_2.json` (D24, regole di D16) e controllare la carta 439 (Giubileo): fatto il 17 dicembre 2026 (D25).
