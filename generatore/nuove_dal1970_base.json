@@ -1,0 +1,221 @@
+{
+  "nota": "Nove carte nuove per l'epoca «Dal 1970» del mazzo base (D27, D28). Prenderanno i numeri delle nove carte che escono dal mazzo base; fino ad allora sono numerate 1001-1009.",
+  "carte": [
+    {
+      "numero": 1001,
+      "epoca": "Dal 1970",
+      "titolo": "Le truppe nordvietnamite conquistano Saigon: finisce la guerra del Vietnam",
+      "breve": "Caduta di Saigon",
+      "opzioni": [
+        "1968",
+        "1973",
+        "1975",
+        "1979"
+      ],
+      "corretta": "C",
+      "curiosita": "L'anno dopo nacque la Repubblica Socialista del Vietnam, che riuniva Nord e Sud.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Vietnam",
+        "url": "https://www.treccani.it/enciclopedia/vietnam/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«fino alla conquista di Saigon da parte delle truppe del governo rivoluzionario provvisorio e di quelle del Vietnam del Nord (aprile 1975)»; Repubblica Socialista proclamata nel 1976."
+      }
+    },
+    {
+      "numero": 1002,
+      "epoca": "Dal 1970",
+      "titolo": "Nasce in Inghilterra Louise Brown, la prima bambina concepita con la fecondazione in vitro",
+      "breve": "Nasce Louise Brown",
+      "opzioni": [
+        "1971",
+        "1978",
+        "1985",
+        "1990"
+      ],
+      "corretta": "B",
+      "curiosita": "Fu il risultato del lavoro del biologo Robert Edwards e del medico Patrick Steptoe; da allora milioni di bambini sono nati con questa tecnica.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Edwards, Robert Geoffrey",
+        "url": "https://www.treccani.it/enciclopedia/robert-geoffrey-edwards/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "La collaborazione con P. Steptoe «portò nel 1978 al successo della fecondazione di un ovocito umano in vitro, grazie alla quale venne alla luce Louise Brown»."
+      }
+    },
+    {
+      "numero": 1003,
+      "epoca": "Dal 1970",
+      "titolo": "Margaret Thatcher diventa primo ministro del Regno Unito",
+      "breve": "Thatcher primo ministro",
+      "opzioni": [
+        "1974",
+        "1979",
+        "1983",
+        "1987"
+      ],
+      "corretta": "B",
+      "curiosita": "Guidava il Partito conservatore dal 1975; il suo governo puntò su tagli alla spesa pubblica e privatizzazioni.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Thatcher, Margaret Hilda",
+        "url": "https://www.treccani.it/enciclopedia/margaret-hilda-thatcher/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«leader del Conservative Party dal 1975, divenne primo ministro nel 1979»."
+      }
+    },
+    {
+      "numero": 1004,
+      "epoca": "Dal 1970",
+      "titolo": "L'Italia di Enzo Bearzot vince la Coppa del mondo di calcio",
+      "breve": "Italia campione del mondo",
+      "opzioni": [
+        "1974",
+        "1978",
+        "1982",
+        "1990"
+      ],
+      "corretta": "C",
+      "curiosita": "Bearzot, ex mediano di Torino e Inter, guidò la nazionale dal 1977 al 1986.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Bearzot, Enzo",
+        "url": "https://www.treccani.it/enciclopedia/enzo-bearzot/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«dal 1977 al 1986 commissario della nazionale di calcio che ha guidato alla conquista della Coppa del mondo nel 1982»."
+      }
+    },
+    {
+      "numero": 1005,
+      "epoca": "Dal 1970",
+      "titolo": "Sally Ride è la prima donna statunitense a volare nello spazio, a bordo dello Shuttle Challenger",
+      "breve": "Sally Ride nello spazio",
+      "opzioni": [
+        "1983",
+        "1986",
+        "1988",
+        "1989"
+      ],
+      "corretta": "A",
+      "curiosita": "Fisica di formazione, durante la missione usò il braccio robotico dello Shuttle per rilasciare satelliti.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "NASA",
+        "voce": "Former Astronaut Sally Ride",
+        "url": "https://www.nasa.gov/former-astronaut-sally-ride/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "18 giugno 1983, missione STS-7 dello Shuttle Challenger. Il braccio robotico è citato nella pagina NASA «Who Was Sally Ride?»."
+      }
+    },
+    {
+      "numero": 1006,
+      "epoca": "Dal 1970",
+      "titolo": "Rita Levi-Montalcini riceve il premio Nobel per la medicina",
+      "breve": "Nobel a Levi-Montalcini",
+      "opzioni": [
+        "1977",
+        "1980",
+        "1981",
+        "1986"
+      ],
+      "corretta": "D",
+      "curiosita": "Il premio, condiviso con Stanley Cohen, riconobbe la scoperta del fattore di crescita nervoso (NGF).",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Levi-Montalcini, Rita",
+        "url": "https://www.treccani.it/enciclopedia/rita-levi-montalcini/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«Con Stanley Cohen [...] è stata insignita nel 1986 del premio Nobel per la fisiologia o la medicina»."
+      }
+    },
+    {
+      "numero": 1007,
+      "epoca": "Dal 1970",
+      "titolo": "Nelson Mandela viene liberato dopo decenni di prigionia",
+      "breve": "Mandela liberato",
+      "opzioni": [
+        "1990",
+        "1993",
+        "1994",
+        "1996"
+      ],
+      "corretta": "A",
+      "curiosita": "Tre anni dopo ricevette il Nobel per la pace insieme a F.W. de Klerk; nel 1994 fu eletto presidente del Sudafrica.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Mandela, Nelson Rolihlahla",
+        "url": "https://www.treccani.it/enciclopedia/nelson-rolihlahla-mandela/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«Liberato nel febbr. 1990»; condannato all'ergastolo nel 1964."
+      }
+    },
+    {
+      "numero": 1008,
+      "epoca": "Dal 1970",
+      "titolo": "Si dissolve l'Unione Sovietica",
+      "breve": "Fine dell'URSS",
+      "opzioni": [
+        "1991",
+        "1992",
+        "1994",
+        "1997"
+      ],
+      "corretta": "A",
+      "curiosita": "Pochi mesi prima, in agosto, un colpo di Stato contro Gorbačëv era fallito per la resistenza delle forze democratiche.",
+      "livello": 1,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "URSS",
+        "url": "https://www.treccani.it/enciclopedia/urss/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«dissoltosi nel 1991»; voce Gorbačëv: «dissoluzione dell'URSS (dicembre 1991)»; colpo di Stato fallito nell'agosto 1991."
+      }
+    },
+    {
+      "numero": 1009,
+      "epoca": "Dal 1970",
+      "titolo": "Firma del Trattato di Maastricht sull'Unione Europea",
+      "breve": "Trattato di Maastricht",
+      "opzioni": [
+        "1986",
+        "1988",
+        "1990",
+        "1992"
+      ],
+      "corretta": "D",
+      "curiosita": "Il trattato fu firmato il 7 febbraio nella città olandese di Maastricht.",
+      "livello": 2,
+      "delicato": false,
+      "fonte": {
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Maastricht",
+        "url": "https://www.treccani.it/enciclopedia/maastricht/",
+        "stato": "verificata",
+        "verificata_il": "2026-12-18",
+        "nota": "«Per il Trattato sull'Unione Europea firmato a M. il 7 febbraio 1992»."
+      }
+    }
+  ]
+}

@@ -113,7 +113,7 @@ EPOCHS = {
     'ETÀ MODERNA': dict(name='Età moderna', color=HexColor('#1F7A8C'), icon='bussola'),
     'OTTOCENTO': dict(name='Ottocento', color=HexColor('#4F7D3A'), icon='lampadina'),
     'NOVECENTO': dict(name='Novecento', color=HexColor('#2B5FA8'), icon='aereo'),
-    'DAL 1970': dict(name='Dal 1970', color=HexColor('#C2185B'), icon='smartphone'),   # D27: simbolo da rivedere
+    'DAL 1970': dict(name='Dal 1970', color=HexColor('#C2185B'), icon='computer'),   # D28: monitor con piede
 }
 
 WARNINGS = []
@@ -337,6 +337,10 @@ def icon(c, kind, cx, cy, s, color, lw=1.9):
            ('L', 13.8, 13.8), ('L', 13.8, 18.6), ('L', 16.3, 20.2), ('L', 16.3, 21.7), ('L', 12, 20.6), ('L', 7.7, 21.7),
            ('L', 7.7, 20.2), ('L', 10.2, 18.6), ('L', 10.2, 13.8), ('L', 2.5, 16.2), ('L', 2.5, 14), ('L', 10.2, 9.4),
            ('L', 10.2, 5.2), ('C', 10.2, 3.8, 10.8, 2.8, 12, 2.8)], close=True)
+    elif kind == 'computer':          # D28: monitor con piede, simbolo di «Dal 1970»
+        c.roundRect(3, 3.5, 18, 12.5, 1.8, stroke=1, fill=0)
+        P([('M', 12, 16), ('L', 12, 19.2)])
+        P([('M', 7.5, 20.2), ('L', 16.5, 20.2)])
     elif kind == 'smartphone':
         c.roundRect(7, 2.5, 10, 19, 2.6, stroke=1, fill=0)
         P([('M', 10.5, 5), ('L', 13.5, 5)])

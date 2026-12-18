@@ -377,13 +377,23 @@ Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli
 - Scegliere nome e simbolo definitivi dell'ultima epoca (lo smartphone rappresenta poco gli anni '70-'90; D20).
 - Decidere nel playtest: come si sceglie l'epoca (dado o scelta a turno), quanto dura un capitolo (3 turni o un giro di Lettori), spareggio scritto o a voce. Poi riscrivere il regolamento.
 
+## D28 · Simbolo «computer» per «Dal 1970» e nove carte nuove per il mazzo base
+
+**Decisione.**
+- Il simbolo di «Dal 1970» è un **computer** (monitor con piede), al posto dello smartphone, su richiesta di Giovanni (18 dicembre 2026). Rappresenta tutto il periodo, dai personal computer degli anni '70-'80 a oggi, ha lo stesso tratto degli altri cinque simboli (D20) e si legge anche a 3,6 mm. Alternative disegnate e scartate: computer con tastiera (la tastiera si perde a 3,6 mm), portatile (meno adatto agli anni '70-'80), microchip (i piedini si impastano piccoli), satellite (troppo sottile), floppy disk (poco riconoscibile per i ragazzi).
+- Nove carte nuove per «Dal 1970» nel mazzo base, tutte tra il 1975 e il 1992, in `generatore/nuove_dal1970_base.json` (numerate 1001-1009 finché non entrano nel mazzo), tutte con fonte verificata (8 Treccani, 1 NASA) e anni non presenti nel mazzo base: caduta di Saigon 1975 (voce Vietnam); nascita di Louise Brown con la fecondazione in vitro 1978 (voce Edwards); Margaret Thatcher primo ministro 1979; l'Italia di Bearzot vince la Coppa del mondo 1982 (voce Bearzot); Sally Ride prima donna statunitense nello spazio 1983 (NASA); Nobel a Rita Levi-Montalcini 1986; Mandela liberato 1990; dissoluzione dell'URSS 1991 (voci URSS e Gorbačëv); Trattato di Maastricht 1992. Quattro hanno una donna come protagonista. Lettere A 3, B 2, C 2, D 2.
+- Testi allineati alle fonti: Thatcher senza «prima donna» (la voce non lo dice); Mandela senza «27 anni» (la voce non dà l'anno dell'arresto); Italia 1982 senza «in Spagna» (la voce Bearzot non nomina il paese). Scartati perché la fonte non dava l'anno: microprocessore Intel 1971 (Treccani: «all'inizio degli anni 1970»). Scartati per anni già usati nel mazzo base: pecora Dolly (1997, come Harry Potter).
+
+**Proposta per le nove carte che escono** (da confermare): con le nove nuove ogni epoca va a 36-37 carte (Antichità 37, Medioevo 37, Età moderna 37, Ottocento 36, Novecento 36, Dal 1970 37). Escono soggetti ripetuti: 125 nascita di Alessandro Magno e 14 seconda guerra dacica di Traiano (Antichità); 141 morte di Maometto (Medioevo); 57 Galileo osserva il cielo con il telescopio, 1609, quasi doppione della 49, e 43 Dieta di Worms, secondo Lutero (Età moderna); 180 morte di Napoleone e 188 accordi di Plombières (Ottocento); 78 morte di Verdi e 90 incendio del Reichstag, stesso anno e tema di Hitler cancelliere in Storia 2 (Novecento). Le carte nuove prendono i loro numeri; poi si ribilanciano le lettere del mazzo (D18).
+
 ---
 
 ## Questioni aperte
 
 - [ ] Playtest su 5 gruppi con la regola a capitoli (D27) e la regola facile, con le soglie di D26: secondi per turno, minuti per partita, pareggi, chi vince, risposte giuste per epoca, se il Lettore stringe troppo la finestra (D5). Decidere scelta dell'epoca, durata del capitolo e forma dello spareggio, poi riscrivere il regolamento.
 - [ ] Scrivere il metodo per la scelta delle carte (griglia per epoca, tema, area, protagonista, livello, con quote) e cercare i fatti nuovi per «Dal 1970», soprattutto 1970–1999 (D27).
-- [ ] Nome e simbolo definitivi dell'ultima epoca «Dal 1970» (D27, D20).
+- [ ] Nome definitivo dell'ultima epoca «Dal 1970» (D27); simbolo scelto: computer (D28).
+- [ ] Confermare le nove carte che escono dal mazzo base e inserire le nove nuove (D28); poi le 11-12 carte «Dal 1970» per Storia 2.
 - [ ] Ritoccare circa 45 carte (D26): carta 320 doppione della 173, Galileo e Napoleone, donne, storia extraeuropea antica e medievale, livelli di Storia 2.
 - [ ] Raccogliere dati mancanti prima di fissare prezzo e tiratura (D26): vendite di Timeline e Anno Domini, prezzi italiani di Hitster, costi di produzione, crowdfunding, distribuzione italiana.
 - [ ] Confermare l'età in scatola (D9).
