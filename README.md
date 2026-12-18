@@ -95,7 +95,7 @@ La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora spo
 
 ## Note sui dati
 
-Epoche per anno (quando il JSON non le indica): Antichità fino al 476, Medioevo 477–1452, Età moderna 1453–1799, Ottocento 1800–1900, Novecento 1901–1999, «Dal 2000» dal 2000 in poi. Il 2000 è «Dal 2000» perché lo dice il nome dell'epoca (D23).
+Epoche per anno: Antichità fino al 476, Medioevo 477–1452, Età moderna 1453–1799, Ottocento 1800–1900, Novecento 1901–1969, «Dal 1970» dal 1970 in poi (D23, confini aggiornati da D27). Se il JSON indica un'epoca diversa da quella dell'anno, generatore e app lo segnalano.
 
 ## Licenze
 

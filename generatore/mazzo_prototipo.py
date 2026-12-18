@@ -17,7 +17,7 @@ import json
 import random
 import sys
 
-EPOCHE = ['Antichità', 'Medioevo', 'Età moderna', 'Ottocento', 'Novecento', 'Dal 2000']
+EPOCHE = ['Antichità', 'Medioevo', 'Età moderna', 'Ottocento', 'Novecento', 'Dal 1970']
 
 
 def main():

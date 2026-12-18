@@ -253,7 +253,7 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 **Da fare.** Controllare su UIBM e EUIPO eSearch lo stato dei due marchi italiani; se il marchio 1993 è scaduto si può procedere; altrimenti valutare un accordo o un nome diverso per il prodotto fisico. Depositare «Millesimo» nelle classi 28, 16 e 41 (e 9 per l'app) solo dopo.
 
-## D23 · Regola delle epoche e date sbagliate nel futuro tolte
+## D23 · Regola delle epoche e date sbagliate nel futuro tolte (confini di Novecento e ultima epoca superati da D27)
 
 **Decisione.**
 - Epoche ricavate dall'anno: Antichità fino al 476, Medioevo 477–1452, Età moderna 1453–1799, Ottocento 1800–1900, Novecento 1901–1999, «Dal 2000» dal 2000 in poi. Il 2000 sta in «Dal 2000» perché lo dice il nome dell'epoca; l'Età moderna comincia con il 1453, la caduta di Costantinopoli (scelto da Giovanni il 17 dicembre 2026; proposto era il 1492, convenzione scolastica italiana). Prima il generatore metteva il 2000 nel Novecento e l'Età moderna al 1500.
@@ -340,11 +340,50 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 **Limiti della ricerca.** Cifre di vendita da comunicati, schede di negozi o editori, non verificate in modo indipendente; solo il comunicato Jumbo è stato aperto per intero. Mancano vendite di Timeline e Anno Domini, prezzi italiani di Hitster, dati su crowdfunding e distribuzione italiana.
 
+## D27 · Regola a capitoli e nuovi confini delle epoche: l'ultima epoca è «Dal 1970»
+
+**Decisione.**
+- La regola da provare nei playtest come regola normale è **a capitoli**: le carte stanno nella scatola in sei pile, una per epoca; per 3 turni finestra e fatti da piazzare vengono dalla stessa epoca, poi si cambia epoca (scelta con un dado a sei facce, provvisorio). Il turno (Leggi, Scegli, Gira, Sposta) e il punteggio restano quelli di D3 e D4. Il pareggio a 7 monete si risolve con lo spareggio dell'anno scritto: il Lettore legge un fatto della pila del capitolo e vince chi scrive l'anno più vicino. Le regole attuali, con il mazzo mescolato e la finestra mista, restano come «regola facile» per famiglie e bambini. Proposta da Claude e accolta da Giovanni il 18 dicembre 2026; il regolamento si riscrive dopo aver deciso i punti provvisori.
+- Il mazzo resta uno solo con carte di tutte le epoche (scelta di Giovanni): i capitoli cambiano solo come si pescano le carte.
+- Nuovi confini delle epoche (ipotesi 1, scelta da Giovanni il 18 dicembre 2026): Antichità fino al 476, Medioevo 477–1452, Età moderna 1453–1799, Ottocento 1800–1900, **Novecento 1901–1969**, **«Dal 1970» dal 1970 in poi** (nome provvisorio). Sostituisce l'ultima parte della regola di D23 (Novecento fino al 1999, «Dal 2000»).
+
+**Perché la regola a capitoli.** Con la finestra mista chi conosce solo l'epoca di un fatto lo piazza giusto l'84-89% delle volte, tutti segnano quasi a ogni turno e la partita si decide al pareggio (D26). Simulazioni del 18 dicembre 2026 (modello: errore proporzionale alla distanza da oggi, 4 giocatori, vittoria a 7):
+
+| Variante | Chi sa solo l'epoca indovina | Turni per partita | Partite con pareggio a 7 |
+| --- | --- | --- | --- |
+| Regole attuali | 84% | 25,5 | 85% |
+| Il Lettore pesca finché l'epoca coincide con una carta della finestra | 60% | 9,4 (14 carte pescate a turno) | 47% |
+| Il Lettore pesca 3 carte e legge quella di un'epoca nella finestra | 69% | 14,1 | 69% |
+| Nessuna moneta se indovinano tutti | 84% | 74 | 14% |
+| Mazzo solo dal 1800 | 58% | 13,7 | 67% |
+| A capitoli | 38% | 8,6 | 32% |
+
+Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli: la conoscenza conta, ma non basta sapere l'epoca. Le cifre indicano la direzione, non la misura; la danno i playtest.
+
+**Lati negativi accettati.** Preparazione più lunga (sei pile, scatola con sei scomparti); una regola in più; fortuna del capitolo (in 8-9 turni escono circa tre epoche); si perdono i confronti tra epoche lontane; i giocatori deboli indovinano il 40-60% (per loro c'è la regola facile).
+
+**Perché i nuovi confini.** Con il dado ogni epoca esce con la stessa frequenza, quindi le pile devono avere circa lo stesso numero di carte: la pila più piccola decide quando le carte si ripetono (con 26 carte dopo circa 9 partite, con 39 dopo circa 13). Con anni tutti diversi in ogni mazzo (D16) «Dal 2000» non può superare 26-27 carte. Ipotesi valutate:
+- ultima epoca dal 1980: 38 anni, appena sufficienti per 37 carte, nessun margine;
+- confini storici (1789, 1914, 1980): Novecento svuotato (34 e 30 carte), Ottocento gonfiato (44 e 46), nomi non più coerenti con i secoli;
+- **ultima epoca dal 1970**: 57 anni, margine per 37 carte e per gli anni futuri; le altre epoche non cambiano.
+
+**Fatto il 18 dicembre 2026.**
+- Generatore (`genera_carte.py`) e app: nuova epoca «Dal 1970» (colore e simbolo dello smartphone per ora); i nomi vecchi «Dal 2000» nei JSON valgono come «Dal 1970». Nuovo controllo: se l'epoca scritta nel JSON non corrisponde all'anno, generatore e app lo segnalano.
+- Epoche ricalcolate dai nuovi confini in `prototipo_finestra.json` (28 carte in «Dal 1970»: 26 ex «Dal 2000» e 2 ex Novecento, cioè Muro di Berlino 1989 e Harry Potter 1997), in `mazzo_storia_2.json` (25) e nei tre `millesimo_bilanciato_*` (50, 50, 55). I file originali `millesimo_carte_*` non sono stati toccati.
+- Distribuzione: base Antichità 39, Medioevo 38, Età moderna 39, Ottocento 38, Novecento 38, Dal 1970 28; Storia 2 39, 41, 40, 38, 37, 25.
+
+**Da fare.**
+- Tra il 1970 e il 1999 i due mazzi hanno solo 2 carte su 440 e i fatti di riserva ne hanno 4: servono fatti nuovi. Per avere circa 37 carte per epoca, «Dal 1970» ha bisogno di circa 8-9 carte in più nel base e 11-12 in Storia 2, e altrettante escono dalle epoche più piene. Le sostituzioni si fanno insieme ai ritocchi di D26 (doppione 320, Galileo, Napoleone, donne, storia extraeuropea), seguendo la griglia del metodo (epoca, tema, area, protagonista, livello) ancora da scrivere.
+- Scegliere nome e simbolo definitivi dell'ultima epoca (lo smartphone rappresenta poco gli anni '70-'90; D20).
+- Decidere nel playtest: come si sceglie l'epoca (dado o scelta a turno), quanto dura un capitolo (3 turni o un giro di Lettori), spareggio scritto o a voce. Poi riscrivere il regolamento.
+
 ---
 
 ## Questioni aperte
 
-- [ ] Playtest su 5 gruppi con tre varianti di regola (attuale, pesca nella stessa epoca, spareggio con l'anno scritto) e soglie di D26: secondi per turno, minuti per partita, pareggi, chi vince, se il Lettore stringe troppo la finestra (D5).
+- [ ] Playtest su 5 gruppi con la regola a capitoli (D27) e la regola facile, con le soglie di D26: secondi per turno, minuti per partita, pareggi, chi vince, risposte giuste per epoca, se il Lettore stringe troppo la finestra (D5). Decidere scelta dell'epoca, durata del capitolo e forma dello spareggio, poi riscrivere il regolamento.
+- [ ] Scrivere il metodo per la scelta delle carte (griglia per epoca, tema, area, protagonista, livello, con quote) e cercare i fatti nuovi per «Dal 1970», soprattutto 1970–1999 (D27).
+- [ ] Nome e simbolo definitivi dell'ultima epoca «Dal 1970» (D27, D20).
 - [ ] Ritoccare circa 45 carte (D26): carta 320 doppione della 173, Galileo e Napoleone, donne, storia extraeuropea antica e medievale, livelli di Storia 2.
 - [ ] Raccogliere dati mancanti prima di fissare prezzo e tiratura (D26): vendite di Timeline e Anno Domini, prezzi italiani di Hitster, costi di produzione, crowdfunding, distribuzione italiana.
 - [ ] Confermare l'età in scatola (D9).

@@ -113,7 +113,7 @@ EPOCHS = {
     'ETÀ MODERNA': dict(name='Età moderna', color=HexColor('#1F7A8C'), icon='bussola'),
     'OTTOCENTO': dict(name='Ottocento', color=HexColor('#4F7D3A'), icon='lampadina'),
     'NOVECENTO': dict(name='Novecento', color=HexColor('#2B5FA8'), icon='aereo'),
-    'DAL 2000 A OGGI': dict(name='Dal 2000', color=HexColor('#C2185B'), icon='smartphone'),
+    'DAL 1970': dict(name='Dal 1970', color=HexColor('#C2185B'), icon='smartphone'),   # D27: simbolo da rivedere
 }
 
 WARNINGS = []
@@ -622,8 +622,10 @@ def _senza_accenti(s):
 
 EPOCA_ALIAS = {
     'antichita': 'ANTICHITÀ', 'medioevo': 'MEDIOEVO', 'eta moderna': 'ETÀ MODERNA',
-    'ottocento': 'OTTOCENTO', 'novecento': 'NOVECENTO', 'dal 2000': 'DAL 2000 A OGGI',
-    'dal 2000 a oggi': 'DAL 2000 A OGGI', '2000': 'DAL 2000 A OGGI',
+    'ottocento': 'OTTOCENTO', 'novecento': 'NOVECENTO', 'dal 1970': 'DAL 1970',
+    'dal 1970 a oggi': 'DAL 1970',
+    # nome dell'ultima epoca prima di D27: le carte «Dal 2000» stanno tutte in «Dal 1970»
+    'dal 2000': 'DAL 1970', 'dal 2000 a oggi': 'DAL 1970', '2000': 'DAL 1970',
 }
 
 
@@ -647,9 +649,9 @@ def epoca_da_anno(n):
         return 'ETÀ MODERNA'
     if n <= 1900:
         return 'OTTOCENTO'
-    if n < 2000:              # il 2000 è già «Dal 2000» (come dice il nome dell'epoca)
+    if n < 1970:              # D27: l'ultima epoca comincia nel 1970 (prima era «Dal 2000»)
         return 'NOVECENTO'
-    return 'DAL 2000 A OGGI'
+    return 'DAL 1970'
 
 
 def normalizza_carta(raw, idx, inizio, auto_dc):
@@ -711,7 +713,7 @@ def normalizza_carta(raw, idx, inizio, auto_dc):
     if raw.get('epoca'):
         epoca = EPOCA_ALIAS.get(_senza_accenti(str(raw['epoca'])))
         if not epoca:
-            errori.append('epoca "%s" non riconosciuta (Antichità, Medioevo, Età moderna, Ottocento, Novecento, Dal 2000)'
+            errori.append('epoca "%s" non riconosciuta (Antichità, Medioevo, Età moderna, Ottocento, Novecento, Dal 1970)'
                           % raw['epoca'])
     elif anno is not None:
         n = anno_numerico(anno)
@@ -719,6 +721,11 @@ def normalizza_carta(raw, idx, inizio, auto_dc):
             errori.append('non riesco a ricavare l\'epoca dall\'anno "%s": indicala con "epoca"' % anno)
         else:
             epoca = epoca_da_anno(n)
+    if epoca and anno is not None and raw.get('epoca'):
+        n_anno = anno_numerico(anno)
+        if n_anno is not None and epoca_da_anno(n_anno) != epoca:
+            warn('%s (%s): epoca «%s» ma l\'anno %s è «%s» (regola delle epoche, D23 e D27)'
+                 % (etichetta, titolo[:40], raw['epoca'], anno, EPOCHS[epoca_da_anno(n_anno)]['name']))
     livello = raw.get('livello')
     if livello is not None:
         if livello not in (1, 2, 3):

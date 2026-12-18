@@ -37,7 +37,7 @@ app = Flask(__name__)
 app.json.ensure_ascii = False
 app.json.sort_keys = False
 
-EPOCHE = ['Antichità', 'Medioevo', 'Età moderna', 'Ottocento', 'Novecento', 'Dal 2000']
+EPOCHE = ['Antichità', 'Medioevo', 'Età moderna', 'Ottocento', 'Novecento', 'Dal 1970']
 CAMPI_FONTE = ('opera', 'voce', 'url', 'stato', 'verificata_il', 'nota')
 ANNO_CORRENTE = datetime.date.today().year
 
@@ -124,6 +124,11 @@ def problemi_carta(raw, norm, errore):
             futuri = [o for o, n in zip(ops, nums) if n > ANNO_CORRENTE]
             if futuri:
                 p.append(('avviso', 'date nel futuro: %s' % ', '.join(futuri)))
+    if norm and raw.get('epoca'):
+        n_anno = g.anno_numerico(norm['year'] or '')
+        if n_anno is not None and g.epoca_da_anno(n_anno) != norm['epoch']:
+            p.append(('avviso', 'epoca «%s» ma l\'anno è «%s» (D23, D27)'
+                      % (raw['epoca'], g.EPOCHS[g.epoca_da_anno(n_anno)]['name'])))
     if norm:
         stato = g.stato_fonte(norm)
         if stato == 'mancante':
