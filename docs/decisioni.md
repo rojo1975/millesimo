@@ -307,7 +307,7 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 ## D26 · Analisi di mercato e verdetto sui due mazzi (18 dicembre 2026)
 
-**Decisione.** Nessuna modifica a regole e carte per ora. Si adotta il verdetto del rapporto «Millesimo: analisi di mercato e verdetto sui due mazzi» (documento nel progetto, copia in `docs/analisi-mercato-e-mazzi.md`): il gioco ha le basi del successo e i due mazzi da 220 carte vanno bene come scatola base e prima espansione, ma prima della stampa si fanno i playtest su tre varianti di regola e si ritoccano circa 45 carte (il 10%). Richiesto da Giovanni il 18 dicembre 2026 («rianalizza tutto e effettua una ricerca approfondita»).
+**Decisione.** Nessuna modifica a regole e carte per ora. Si adotta il verdetto del rapporto «Millesimo: analisi di mercato e verdetto sui due mazzi» (documento nel progetto, copia nel file di progetto `millesimo/Analisi Dic 2026.md`; la copia nel repository è stata tolta il 18 dicembre 2026 su richiesta di Giovanni): il gioco ha le basi del successo e i due mazzi da 220 carte vanno bene come scatola base e prima espansione, ma prima della stampa si fanno i playtest su tre varianti di regola e si ritoccano circa 45 carte (il 10%). Richiesto da Giovanni il 18 dicembre 2026 («rianalizza tutto e effettua una ricerca approfondita»).
 
 **Concorrenti trovati.**
 - Hitster (Jumbo, 2022): 308 carte musicali, 2-10 giocatori, 16+, app Spotify; il comunicato Jumbo di settembre 2026 dichiara oltre 10 milioni di copie, oltre 50 paesi e oltre 100 versioni (cifra dell'editore, non verificata); nella lista di raccomandazione del Spiel des Jahres 2023; edizioni italiane (Radio Italia, Rock).
