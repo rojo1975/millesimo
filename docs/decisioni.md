@@ -388,6 +388,29 @@ Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli
 
 **Fatto il 18 dicembre 2026.** Le nove carte nuove sono in `prototipo_finestra.json` con i numeri delle carte uscite (14 Saigon, 43 Louise Brown, 57 Thatcher, 78 Italia 1982, 90 Sally Ride, 125 Levi-Montalcini, 141 Mandela, 180 URSS, 188 Maastricht); il file `nuove_dal1970_base.json` è stato tolto. Mazzo base: 220 carte, 220 anni diversi, 220 fonti verificate; Antichità 37, Medioevo 37, Età moderna 37, Ottocento 36, Novecento 36, Dal 1970 37; lettere A–D 55 ciascuna (una carta spostata da `bilancia_lettere.py`); livelli 32 / 168 / 20; nessun errore nei controlli dell'app.
 
+## D29 · Storia 2: dodici carte «Dal 1970» al posto di dodici carte delle epoche più piene
+
+**Decisione.** Su richiesta di Giovanni (18 dicembre 2026) in `mazzo_storia_2.json` dodici carte nuove dell'epoca «Dal 1970», tutte tra il 1974 e il 1998, hanno preso il posto di dodici carte delle epoche più piene, con gli stessi numeri. Tutte con fonte verificata (11 Treccani, 1 CERN), anni non presenti in Storia 2, eventi non presenti nel mazzo base.
+
+| Numero | Esce | Entra | Fonte |
+| --- | --- | --- | --- |
+| 236 | Legge Ortensia (287 a.C.) | Rivoluzione dei garofani in Portogallo (1974) | Treccani, Portogallo |
+| 241 | Mario sconfigge i Teutoni ad Aquae Sextiae (102 a.C.) | La NASA lancia le sonde Voyager (1977) | Treccani, Voyager |
+| 269 | Ugo Capeto re di Francia (987) | Elezione di Giovanni Paolo II (1978) | Treccani, Giovanni Paolo II |
+| 272 | Domesday Book (1086) | Nilde Iotti presidente della Camera (1979) | Treccani, Iotti |
+| 286 | Battaglia della Meloria (1284) | Nasce Solidarność (1980) | Treccani, Solidarność |
+| 296 | Jacquerie (1358) | Apple lancia il Macintosh (1984) | Treccani, Apple |
+| 317 | Luigi XIV re a quattro anni (1643) | Gorbačëv segretario generale del PCUS (1985) | Treccani, Gorbačëv |
+| 320 | Luigi XIV trasferisce la corte a Versailles (1682, doppione della 173 del base) | Benazir Bhutto primo ministro del Pakistan (1988) | Treccani, Bhutto |
+| 324 | Atto di Unione tra Inghilterra e Scozia (1707) | Prima proposta del World Wide Web al CERN (1989) | CERN, A short history of the Web |
+| 342 | Il Clermont di Fulton (1807) | Nobel per la pace a Aung San Suu Kyi (1991) | Treccani, Aung San Suu Kyi |
+| 372 | Affare Dreyfus (1894) | Nobel per la letteratura a Wisława Szymborska (1996) | Treccani, Szymborska |
+| 414 | Rivoluzione culturale di Mao (1966; Mao era in due carte) | Page e Brin fondano Google (1998) | Treccani, Google |
+
+**Perché queste uscite.** Undici erano di livello 3 e poco note (Storia 2 era il mazzo più difficile, D26), una era il doppione di Versailles (D26) e una ripeteva Mao. Restano le carte extraeuropee e quelle con donne protagoniste delle epoche antiche e medievali.
+
+**Risultato.** 220 carte, 220 anni diversi, 220 fonti verificate; Antichità 37, Medioevo 37, Età moderna 37, Ottocento 36, Novecento 36, Dal 1970 37 (come il mazzo base); livelli 27 / 148 / 45 (prima 24 / 142 / 54); lettere A–D 55 ciascuna (7 carte spostate da `bilancia_lettere.py`); nessun errore nei controlli dell'app. Quattro carte nuove hanno una donna come protagonista (Iotti, Bhutto, Suu Kyi, Szymborska).
+
 ---
 
 ## Questioni aperte
@@ -396,7 +419,7 @@ Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli
 - [ ] Scrivere il metodo per la scelta delle carte (griglia per epoca, tema, area, protagonista, livello, con quote) e cercare i fatti nuovi per «Dal 1970», soprattutto 1970–1999 (D27).
 - [ ] Nome definitivo dell'ultima epoca «Dal 1970» (D27); simbolo scelto: computer (D28).
 - [x] Nove carte nuove «Dal 1970» nel mazzo base al posto di nove soggetti ripetuti: fatto il 18 dicembre 2026 (D28).
-- [ ] Carte «Dal 1970» per Storia 2: circa 12 in più (ora 25), al posto di altrettante delle epoche più piene (D27).
+- [x] Carte «Dal 1970» per Storia 2: fatto il 18 dicembre 2026, 12 carte nuove al posto di 12 delle epoche più piene (D29).
 - [ ] Ritoccare circa 45 carte (D26): carta 320 doppione della 173, Galileo e Napoleone, donne, storia extraeuropea antica e medievale, livelli di Storia 2.
 - [ ] Raccogliere dati mancanti prima di fissare prezzo e tiratura (D26): vendite di Timeline e Anno Domini, prezzi italiani di Hitster, costi di produzione, crowdfunding, distribuzione italiana.
 - [ ] Confermare l'età in scatola (D9).

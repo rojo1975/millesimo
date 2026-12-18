@@ -347,25 +347,26 @@
     },
     {
       "numero": 236,
-      "epoca": "Antichità",
-      "titolo": "La legge Ortensia equipara i plebisciti alle leggi dello Stato",
+      "epoca": "Dal 1970",
+      "titolo": "In Portogallo la «rivoluzione dei garofani» depone la dittatura",
+      "breve": "Rivoluzione dei garofani",
       "opzioni": [
-        "368 a.C.",
-        "326 a.C.",
-        "287 a.C.",
-        "241 a.C."
+        "1968",
+        "1971",
+        "1974",
+        "1979"
       ],
       "corretta": "C",
-      "curiosita": "la legge vietò di ridurre in schiavitù per debiti i cittadini romani liberi.",
-      "livello": 3,
+      "curiosita": "Il 25 aprile un gruppo di ufficiali progressisti depose Caetano e il presidente Tomás.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
-        "voce": "L espansione della repubblica",
-        "url": "https://www.treccani.it/enciclopedia/l-espansione-della-repubblica_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Portogallo",
+        "url": "https://www.treccani.it/enciclopedia/portogallo/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "Legge Ortensia varata nel 287 a.C. dopo un'altra secessione della plebe. (Corretta la carta precedente sul nexum: la voce data la legge Poetelia tra il 326 e il 313 a.C.)"
+        "verificata_il": "2026-12-18",
+        "nota": "«Il 25 aprile 1974 alcuni ufficiali progressisti [...] deposero Caetano e il presidente Tomás (‘rivoluzione dei garofani’)»."
       }
     },
     {
@@ -462,25 +463,26 @@
     },
     {
       "numero": 241,
-      "epoca": "Antichità",
-      "titolo": "Gaio Mario sconfigge i Teutoni ad Aquae Sextiae",
+      "epoca": "Dal 1970",
+      "titolo": "La NASA lancia le sonde Voyager verso i pianeti esterni",
+      "breve": "Lancio delle Voyager",
       "opzioni": [
-        "133 a.C.",
-        "126 a.C.",
-        "102 a.C.",
-        "70 a.C."
+        "1969",
+        "1977",
+        "1983",
+        "1986"
       ],
-      "corretta": "C",
-      "curiosita": "Gaio Mario riformò l'esercito romano aprendolo anche ai nullatenenti, che ricevevano paga ed equipaggiamento dallo Stato.",
-      "livello": 3,
+      "corretta": "B",
+      "curiosita": "Alimentate da generatori a radioisotopi, hanno esplorato i pianeti esterni e molti loro satelliti.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia on line",
-        "voce": "Teutoni",
-        "url": "https://www.treccani.it/enciclopedia/teutoni",
+        "voce": "Voyager",
+        "url": "https://www.treccani.it/enciclopedia/voyager/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 102 a.C.."
+        "verificata_il": "2026-12-18",
+        "nota": "«sonde spaziali della NASA (V. I e V. II), lanciate nel 1977»"
       }
     },
     {
@@ -1106,25 +1108,26 @@
     },
     {
       "numero": 269,
-      "epoca": "Medioevo",
-      "titolo": "Ugo Capeto diventa re di Francia",
+      "epoca": "Dal 1970",
+      "titolo": "Karol Wojtyła viene eletto papa con il nome di Giovanni Paolo II",
+      "breve": "Elezione di Giovanni Paolo II",
       "opzioni": [
-        "943",
-        "958",
-        "973",
-        "987"
+        "1972",
+        "1978",
+        "1981",
+        "1985"
       ],
-      "corretta": "D",
-      "curiosita": "con Ugo Capeto iniziò la dinastia capetingia, che regnò in Francia in linea diretta o collaterale fino al 1848.",
-      "livello": 3,
+      "corretta": "B",
+      "curiosita": "Era arcivescovo di Cracovia: fu eletto il 16 ottobre, succedendo a Giovanni Paolo I.",
+      "livello": 1,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Francia",
-        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Giovanni Paolo II",
+        "url": "https://www.treccani.it/enciclopedia/giovanni-paolo-ii/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 987."
+        "verificata_il": "2026-12-18",
+        "nota": "«Eletto papa il 16 ottobre 1978, succedendo a Giovanni Paolo I»"
       }
     },
     {
@@ -1175,25 +1178,26 @@
     },
     {
       "numero": 272,
-      "epoca": "Medioevo",
-      "titolo": "Completato in Inghilterra il Domesday Book",
+      "epoca": "Dal 1970",
+      "titolo": "Nilde Iotti viene eletta presidente della Camera dei deputati",
+      "breve": "Iotti presidente della Camera",
       "opzioni": [
-        "1045",
-        "1052",
-        "1086",
-        "1119"
+        "1972",
+        "1976",
+        "1979",
+        "1987"
       ],
       "corretta": "C",
-      "curiosita": "il Domesday Book fu un grande censimento delle terre e dei beni del regno ordinato da Guglielmo il Conquistatore.",
-      "livello": 3,
+      "curiosita": "Mantenne la carica fino al 1992; era stata eletta all'Assemblea costituente nel 1946.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Gran bretagna",
-        "url": "https://www.treccani.it/enciclopedia/gran-bretagna_(Enciclopedia-Italiana)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Iotti, Nilde",
+        "url": "https://www.treccani.it/enciclopedia/nilde-iotti/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 1086."
+        "verificata_il": "2026-12-18",
+        "nota": "«Nel giugno 1979 fu eletta presidente della Camera dei deputati, carica che mantenne fino all'apr. 1992»"
       }
     },
     {
@@ -1497,25 +1501,26 @@
     },
     {
       "numero": 286,
-      "epoca": "Medioevo",
-      "titolo": "Battaglia navale della Meloria tra Genova e Pisa",
+      "epoca": "Dal 1970",
+      "titolo": "In Polonia nasce Solidarność, il primo sindacato libero di un paese comunista",
+      "breve": "Nasce Solidarność",
       "opzioni": [
-        "1256",
-        "1276",
-        "1284",
-        "1311"
+        "1975",
+        "1980",
+        "1983",
+        "1989"
       ],
-      "corretta": "C",
-      "curiosita": "la sconfitta della Meloria segnò l'inizio del declino marittimo della Repubblica di Pisa.",
-      "livello": 3,
+      "corretta": "B",
+      "curiosita": "Nacque dagli scioperi operai dei cantieri navali di Danzica, guidati da Lech Wałęsa.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia on line",
-        "voce": "Genova",
-        "url": "https://www.treccani.it/enciclopedia/genova",
+        "voce": "Solidarność",
+        "url": "https://www.treccani.it/enciclopedia/solidarnosc/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 1284."
+        "verificata_il": "2026-12-18",
+        "nota": "«Sindacato libero che si costituì nella Polonia comunista nel 1980, in seguito agli scioperi operai dei cantieri di Danzica»"
       }
     },
     {
@@ -1727,25 +1732,26 @@
     },
     {
       "numero": 296,
-      "epoca": "Medioevo",
-      "titolo": "Scoppia la Jacquerie, rivolta contadina in Francia durante la guerra dei Cent'anni",
+      "epoca": "Dal 1970",
+      "titolo": "Apple lancia il Macintosh, il computer con interfaccia grafica e mouse",
+      "breve": "Esce il Macintosh",
       "opzioni": [
-        "1328",
-        "1358",
-        "1381",
-        "1413"
+        "1977",
+        "1981",
+        "1984",
+        "1990"
       ],
-      "corretta": "B",
-      "curiosita": "fu una violenta insurrezione contadina scoppiata nel nord della Francia.",
-      "livello": 3,
+      "corretta": "C",
+      "curiosita": "Apple era stata fondata nel 1976 da Steve Jobs e Steve Wozniak.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Dizionario di Storia",
-        "voce": "Jacquerie",
-        "url": "https://www.treccani.it/enciclopedia/jacquerie_(Dizionario-di-Storia)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Apple®",
+        "url": "https://www.treccani.it/enciclopedia/apple/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce data la Jacquerie al 1358."
+        "verificata_il": "2026-12-18",
+        "nota": "«Nel 1984 ha lanciato il Macintosh, primo computer a essere dotato di un'interfaccia grafica e di un mouse»"
       }
     },
     {
@@ -2210,25 +2216,26 @@
     },
     {
       "numero": 317,
-      "epoca": "Età moderna",
-      "titolo": "Luigi XIV diventa re di Francia a soli quattro anni",
+      "epoca": "Dal 1970",
+      "titolo": "Michail Gorbačëv diventa segretario generale del Partito comunista sovietico",
+      "breve": "Gorbačëv al potere",
       "opzioni": [
-        "1605",
-        "1620",
-        "1632",
-        "1643"
+        "1979",
+        "1982",
+        "1985",
+        "1988"
       ],
-      "corretta": "D",
-      "curiosita": "Luigi XIV regnò 72 anni, il regno più lungo di un sovrano europeo.",
-      "livello": 3,
+      "corretta": "C",
+      "curiosita": "Le sue parole d'ordine furono glasnost («trasparenza») e perestrojka («ristrutturazione»).",
+      "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Francia",
-        "url": "https://www.treccani.it/enciclopedia/francia_(Enciclopedia-Italiana)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Gorbačëv, Michail Sergeevič",
+        "url": "https://www.treccani.it/enciclopedia/michail-sergeevic-gorbacev/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 1643."
+        "verificata_il": "2026-12-18",
+        "nota": "«nel 1985 ne divenne segretario generale»"
       }
     },
     {
@@ -2279,25 +2286,26 @@
     },
     {
       "numero": 320,
-      "epoca": "Età moderna",
-      "titolo": "Luigi XIV trasferisce la corte nella Reggia di Versailles",
+      "epoca": "Dal 1970",
+      "titolo": "Benazir Bhutto diventa primo ministro del Pakistan, prima donna alla guida di un governo in un paese islamico",
+      "breve": "Bhutto primo ministro",
       "opzioni": [
-        "1682",
-        "1700",
-        "1703",
-        "1736"
+        "1980",
+        "1984",
+        "1988",
+        "1993"
       ],
-      "corretta": "A",
-      "curiosita": "il palazzo divenne il centro del potere assoluto del Re Sole e dell'etichetta di corte.",
+      "corretta": "C",
+      "curiosita": "Era tornata in Pakistan nel 1986 dopo due anni di esilio in Gran Bretagna.",
       "livello": 2,
       "delicato": false,
       "fonte": {
         "opera": "Treccani – Enciclopedia on line",
-        "voce": "Reggia di versailles",
-        "url": "https://www.treccani.it/enciclopedia/reggia-di-versailles",
+        "voce": "Bhutto, Benazir",
+        "url": "https://www.treccani.it/enciclopedia/benazir-bhutto/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce riporta Versailles residenza reale nel 1682."
+        "verificata_il": "2026-12-18",
+        "nota": "Elezioni del novembre 1988, poi la nomina «a primo ministro, prima donna a ricoprire tale carica in un paese islamico»."
       }
     },
     {
@@ -2371,25 +2379,26 @@
     },
     {
       "numero": 324,
-      "epoca": "Età moderna",
-      "titolo": "Atto di Unione tra Inghilterra e Scozia",
+      "epoca": "Dal 1970",
+      "titolo": "Al CERN di Ginevra Tim Berners-Lee scrive la prima proposta del World Wide Web",
+      "breve": "Nasce il World Wide Web",
       "opzioni": [
-        "1707",
-        "1711",
-        "1720",
-        "1742"
+        "1983",
+        "1986",
+        "1989",
+        "1995"
       ],
-      "corretta": "A",
-      "curiosita": "con l'Atto di Unione nacque il Regno di Gran Bretagna.",
-      "livello": 3,
+      "corretta": "C",
+      "curiosita": "Alla fine dell'anno successivo il primo server e il primo browser funzionavano già al CERN.",
+      "livello": 1,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Inghilterra",
-        "url": "https://www.treccani.it/enciclopedia/inghilterra_(Enciclopedia-Italiana)",
+        "opera": "CERN",
+        "voce": "A short history of the Web",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 1707."
+        "verificata_il": "2026-12-18",
+        "nota": "«Tim Berners-Lee wrote the first proposal for the World Wide Web in March 1989»; primo server e browser alla fine del 1990."
       }
     },
     {
@@ -2785,25 +2794,26 @@
     },
     {
       "numero": 342,
-      "epoca": "Ottocento",
-      "titolo": "Il battello a vapore Clermont di Robert Fulton compie il primo viaggio commerciale sul fiume Hudson",
+      "epoca": "Dal 1970",
+      "titolo": "Aung San Suu Kyi riceve il premio Nobel per la pace",
+      "breve": "Nobel a Aung San Suu Kyi",
       "opzioni": [
-        "1796",
-        "1800",
-        "1803",
-        "1807"
+        "1987",
+        "1991",
+        "1995",
+        "1999"
       ],
-      "corretta": "D",
-      "curiosita": "il battello «Clermont» navigò sul fiume Hudson tra New York e Albany.",
-      "livello": 3,
+      "corretta": "B",
+      "curiosita": "Era il simbolo dell'opposizione non violenta al regime militare della Birmania.",
+      "livello": 2,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Robert fulton",
-        "url": "https://www.treccani.it/enciclopedia/robert-fulton_(Enciclopedia-Italiana)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Aung San Suu Kyi",
+        "url": "https://www.treccani.it/enciclopedia/aung-san-suu-kyi/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce riporta il primo viaggio del Clermont nel 1807."
+        "verificata_il": "2026-12-18",
+        "nota": "«Nel 1991 ha ricevuto il premio Nobel per la pace»"
       }
     },
     {
@@ -3475,25 +3485,26 @@
     },
     {
       "numero": 372,
-      "epoca": "Ottocento",
-      "titolo": "Inizia l'affare Dreyfus in Francia",
+      "epoca": "Dal 1970",
+      "titolo": "La poetessa polacca Wisława Szymborska riceve il premio Nobel per la letteratura",
+      "breve": "Nobel a Szymborska",
       "opzioni": [
-        "1883",
-        "1886",
-        "1892",
-        "1894"
+        "1990",
+        "1993",
+        "1996",
+        "2000"
       ],
-      "corretta": "D",
-      "curiosita": "il caso Dreyfus fu denunciato da Émile Zola con il celebre articolo «J'accuse».",
+      "corretta": "C",
+      "curiosita": "Viveva a Cracovia dal 1931; le sue poesie sono molto lette anche in Italia.",
       "livello": 3,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Enciclopedia Italiana",
-        "voce": "Dreyfus, Alfred",
-        "url": "https://www.treccani.it/enciclopedia/alfred-dreyfus_(Enciclopedia-Italiana)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Szymborska, Wisława",
+        "url": "https://www.treccani.it/enciclopedia/wislawa-szymborska/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'inizio dell'affare Dreyfus nell'autunno 1894."
+        "verificata_il": "2026-12-18",
+        "nota": "«Nel 1996 ha ricevuto il premio Nobel per la letteratura»"
       }
     },
     {
@@ -4441,25 +4452,26 @@
     },
     {
       "numero": 414,
-      "epoca": "Novecento",
-      "titolo": "Inizia in Cina la Rivoluzione culturale lanciata da Mao Zedong",
+      "epoca": "Dal 1970",
+      "titolo": "Larry Page e Sergey Brin fondano Google",
+      "breve": "Nasce Google",
       "opzioni": [
-        "1952",
-        "1959",
-        "1966",
-        "1970"
+        "1994",
+        "1996",
+        "1998",
+        "2001"
       ],
       "corretta": "C",
-      "curiosita": "il movimento mobilitò le Guardie Rosse e sconvolse per dieci anni la società e la cultura cinese.",
-      "livello": 2,
+      "curiosita": "Il motore di ricerca premiava le pagine con più collegamenti da siti rilevanti.",
+      "livello": 1,
       "delicato": false,
       "fonte": {
-        "opera": "Treccani – Storia della civiltà europea a cura di Umberto Eco",
-        "voce": "Mao zedong e la rivoluzione culturale",
-        "url": "https://www.treccani.it/enciclopedia/mao-zedong-e-la-rivoluzione-culturale_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)",
+        "opera": "Treccani – Enciclopedia on line",
+        "voce": "Google®",
+        "url": "https://www.treccani.it/enciclopedia/google/",
         "stato": "verificata",
-        "verificata_il": "2026-12-17",
-        "nota": "La voce colloca l'evento nel 1966."
+        "verificata_il": "2026-12-18",
+        "nota": "«società fondata nel sett. 1998 da L. Page (n. 1972) e S. Brin (n. 1973)»"
       }
     },
     {
@@ -4513,12 +4525,12 @@
       "epoca": "Dal 1970",
       "titolo": "Viene inaugurata la Biblioteca Alessandrina in Egitto, erede ideale dell'antica biblioteca di Alessandria",
       "opzioni": [
-        "1995",
         "2002",
         "2006",
+        "2009",
         "2011"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "il moderno complesso culturale e bibliotecario si affaccia sul porto orientale della città.",
       "livello": 3,
       "delicato": false,
@@ -4651,12 +4663,12 @@
       "epoca": "Dal 1970",
       "titolo": "Barack Obama viene eletto presidente degli Stati Uniti",
       "opzioni": [
-        "2003",
         "2008",
         "2012",
+        "2013",
         "2014"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "Obama è stato il primo presidente afroamericano degli Stati Uniti.",
       "livello": 1,
       "delicato": false,
@@ -4881,12 +4893,12 @@
       "epoca": "Dal 1970",
       "titolo": "Pubblicata la prima immagine diretta dell'ombra di un buco nero (Event Horizon Telescope)",
       "opzioni": [
-        "2016",
         "2019",
         "2021",
+        "2022",
         "2023"
       ],
-      "corretta": "B",
+      "corretta": "A",
       "curiosita": "l'immagine ritraeva il buco nero supermassiccio al centro della galassia M87.",
       "livello": 2,
       "delicato": false,
@@ -4904,12 +4916,12 @@
       "epoca": "Dal 1970",
       "titolo": "La SpaceX porta per la prima volta astronauti sulla ISS con una capsula privata (missione Demo-2)",
       "opzioni": [
-        "2018",
-        "2019",
         "2020",
-        "2022"
+        "2021",
+        "2022",
+        "2023"
       ],
-      "corretta": "C",
+      "corretta": "A",
       "curiosita": "fu il primo lancio spaziale con equipaggio dagli Stati Uniti dal ritiro delle navette, avvenuto nel 2011.",
       "livello": 2,
       "delicato": false,
@@ -4927,12 +4939,12 @@
       "epoca": "Dal 1970",
       "titolo": "Lancio del telescopio spaziale James Webb",
       "opzioni": [
-        "2018",
-        "2019",
         "2021",
-        "2022"
+        "2022",
+        "2023",
+        "2024"
       ],
-      "corretta": "C",
+      "corretta": "A",
       "curiosita": "il James Webb osserva l'universo nell'infrarosso da circa 1,5 milioni di chilometri dalla Terra.",
       "livello": 2,
       "delicato": false,
@@ -4975,10 +4987,10 @@
       "opzioni": [
         "2020",
         "2021",
-        "2023",
-        "2024"
+        "2022",
+        "2023"
       ],
-      "corretta": "C",
+      "corretta": "D",
       "curiosita": "il sisma di magnitudo 7,8 causò oltre 50 000 vittime: la zona si trova all'incrocio tra le placche anatolica, arabica e africana.",
       "livello": 2,
       "delicato": false,
@@ -4996,12 +5008,12 @@
       "epoca": "Dal 1970",
       "titolo": "Olimpiadi estive di Parigi",
       "opzioni": [
-        "2019",
+        "2020",
+        "2022",
         "2023",
-        "2024",
-        "2025"
+        "2024"
       ],
-      "corretta": "C",
+      "corretta": "D",
       "curiosita": "la cerimonia di apertura delle Olimpiadi di Parigi 2024 si svolse lungo la Senna anziché in uno stadio.",
       "livello": 1,
       "delicato": false,
