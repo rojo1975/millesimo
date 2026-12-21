@@ -203,6 +203,61 @@ def T(c, s, x, y, font, size, color, align='l', sp=0.0, alpha=1.0):
     c.restoreState()
 
 
+_INCHIOSTRO = {}
+
+
+def _limiti_glifi(font, s):
+    """Limiti reali dell'inchiostro di una stringa, in unità del font: (sinistra, destra, basso, alto, unità per em)."""
+    chiave = (font, s)
+    if chiave in _INCHIOSTRO:
+        return _INCHIOSTRO[chiave]
+    try:
+        from fontTools.ttLib import TTFont as _FT
+        from fontTools.pens.boundsPen import BoundsPen
+    except ImportError:
+        # senza fontTools: larghezza tipografica e altezza delle maiuscole del font (meno preciso)
+        face = pdfmetrics.getFont(font).face
+        w = pdfmetrics.stringWidth(s, font, 1000)
+        ris = (0, w, 0, getattr(face, 'capHeight', 700) or 700, 1000)
+        _INCHIOSTRO[chiave] = ris
+        return ris
+    nome_file = pdfmetrics.getFont(font).face.filename
+    ft = _INCHIOSTRO.get(('file', nome_file))
+    if ft is None:
+        ft = _FT(nome_file, lazy=True)
+        _INCHIOSTRO[('file', nome_file)] = ft
+    gs, cmap, hmtx = ft.getGlyphSet(), ft.getBestCmap(), ft['hmtx']
+    x, sx, dx, bx, ax = 0, None, None, None, None
+    for ch in s:
+        nome = cmap.get(ord(ch))
+        if nome is None:
+            continue
+        pen = BoundsPen(gs)
+        gs[nome].draw(pen)
+        if pen.bounds:
+            x0, y0, x1, y1 = pen.bounds
+            sx = x + x0 if sx is None else min(sx, x + x0)
+            dx = x + x1 if dx is None else max(dx, x + x1)
+            bx = y0 if bx is None else min(bx, y0)
+            ax = y1 if ax is None else max(ax, y1)
+        x += hmtx[nome][0]
+    ris = (sx or 0, dx or x, bx or 0, ax or 0, ft['head'].unitsPerEm)
+    _INCHIOSTRO[chiave] = ris
+    return ris
+
+
+def T_centro(c, s, cx, cy, font, size, color):
+    """Scrive `s` con l'inchiostro centrato in orizzontale e in verticale sul punto (cx, cy).
+
+    Serve per lettere e numeri dentro cerchi e tessere: usa i contorni reali dei glifi,
+    non la larghezza tipografica né la linea di base."""
+    sx, dx, bx, ax, em = _limiti_glifi(font, s)
+    k = size / em / M                       # da unità del font a mm
+    x = cx - (sx + dx) / 2 * k
+    y = cy + (bx + ax) / 2 * k              # y verso il basso: la linea di base sta sotto il centro
+    T(c, s, x, y, font, size, color)
+
+
 def wrap(s, font, size, width_mm):
     return simpleSplit(s, font, size, width_mm * M)
 
@@ -536,7 +591,7 @@ def draw_front(c, card, x0, y0, edge, mode):
             py = top + i * (ph + gap)
             rect(c, x0 + 5.5, py, CW - 11, ph, fill=IVORY, stroke=col, lw=0.3, r=2.4)
             circle(c, x0 + 5.5 + 3.8, py + ph / 2, 2.2, fill=col)
-            T(c, L_, x0 + 5.5 + 3.8, py + ph / 2 + 0.74, 'Pop-Bold', 6.0, WHITE, align='c')
+            T_centro(c, L_, x0 + 5.5 + 3.8, py + ph / 2, 'Pop-Bold', 6.0, WHITE)
             testo = card['opts'][L_]
             size_o = 9.0
             while text_w(testo, 'Pop-Med', size_o) > CW - 11 - 13 and size_o > 6:
@@ -594,7 +649,7 @@ def draw_back(c, card, x0, y0, edge, mode):
     T(c, 'RISPOSTA GIUSTA' if mode == 'classico' else 'ANNO ESATTO', cx, y0 + 39.6, 'Pop', 4.6, GREY, align='c', sp=0.9)
     if mode == 'classico' and card.get('letter'):
         circle(c, cx, y0 + 45.8, 2.9, fill=col)
-        T(c, card['letter'], cx, y0 + 46.9, 'Pop-Bold', 8.0, WHITE, align='c')
+        T_centro(c, card['letter'], cx, y0 + 45.8, 'Pop-Bold', 8.0, WHITE)
     line(c, cx - 22, y0 + 52.8, cx + 22, y0 + 52.8, col, 0.3)
     T(c, 'LO SAPEVI CHE…', cx, y0 + 57.6, 'Pop-Med', 4.8, col, align='c', sp=0.9)
     fact = card.get('fact') or ''

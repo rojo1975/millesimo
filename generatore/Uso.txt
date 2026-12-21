@@ -2,7 +2,7 @@ MILLESIMO · LA FINESTRA · come generare il prototipo
 ====================================================
 
 0) Una sola volta
-   pip install reportlab
+   pip install reportlab fonttools
 
 1) Il mazzo del prototipo (220 carte) è già pronto in prototipo_finestra.json, con fonte verificata per ogni carta.
    Per estrarne uno nuovo dai 900 fatti (120 carte: 20 per epoca, prima i livelli 1-2, senza temi delicati):

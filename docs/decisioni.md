@@ -432,6 +432,14 @@ In `materiali_finestra.py` la funzione `logo()` sceglie da sola la versione in b
 
 **Da fare.** Prova di stampa (`prova_stampa_logo.pdf`, tutte le misure da 3 a 30 mm su fondo chiaro e scuro) e controllo alla distanza di gioco. Valutare con il consulente di marchi (D22) il deposito del segno insieme al nome.
 
+## D31 · Lettere e numeri dentro cerchi e tessere: centrati in orizzontale e in verticale
+
+**Decisione.** Regola grafica chiesta da Giovanni il 21 dicembre 2026: ogni lettera o numero dentro un cerchio (o dentro una tessera) è centrato in orizzontale e in verticale sulla forma. Vale per tutta la grafica generata, oggi e in futuro.
+
+**Come.** Nuova funzione `T_centro()` in `genera_carte.py`: legge i contorni reali dei glifi dal file del font (con fontTools) e mette al centro della forma l'inchiostro della scritta, non la linea di base né la larghezza tipografica. Se fontTools manca usa l'altezza delle maiuscole del font (meno preciso). Applicata a: cerchi A–D della plancia e scritte «1ª/2ª/3ª carta»; tessere A–D; numeri dei quattro passi nel promemoria della plancia e nel regolamento; cerchi A–D e anni senza suffisso nell'esempio del regolamento; lettere delle opzioni e della risposta nella vecchia modalità A–D delle carte. `fonttools` aggiunto ai requisiti (`generatore/requirements.txt`, che conteneva per errore la riga «pip install reportlab», e `app/requirements.txt`).
+
+**Perché.** Con la linea di base calcolata a occhio le lettere risultavano un po' basse nei cerchi della plancia; con la scritta centrata sull'inchiostro il risultato è corretto per ogni font e ogni misura.
+
 ---
 
 ## Questioni aperte

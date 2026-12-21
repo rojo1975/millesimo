@@ -21,7 +21,7 @@ import os
 import random
 
 import genera_carte as g
-from genera_carte import M, NAVY, IVORY, WHITE, GREY, GREY_L, EPOCHS, T, rect, circle, line, icon, text_w, wrap
+from genera_carte import M, NAVY, IVORY, WHITE, GREY, GREY_L, EPOCHS, T, T_centro, rect, circle, line, icon, text_w, wrap
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor, Color
 
@@ -124,7 +124,7 @@ def disegna_plancia(c, x0, y0):
     for i, L in enumerate('ABCD'):
         zc = x + ZONA / 2
         circle(c, zc, ys + SLOT_H / 2 - 4, 11, fill=NAVY)
-        T(c, L, zc, ys + SLOT_H / 2 + 3.2, 'Pop-Bold', 26, IVORY, align='c')
+        T_centro(c, L, zc, ys + SLOT_H / 2 - 4, 'Pop-Bold', 26, IVORY)
         T(c, LABEL[L].upper(), zc, ys + SLOT_H / 2 + 14, 'Pop-Med', 6.6, GREY, align='c', sp=1.2)
         x += ZONA
         if i < 3:
@@ -134,8 +134,8 @@ def disegna_plancia(c, x0, y0):
             c.setStrokeColor(LINEN)
             c.setLineWidth(0.6)
             c.circle(x + SLOT_W / 2, ys + SLOT_H / 2 - 4, 16, stroke=1, fill=0)
-            T(c, ['1ª carta', '2ª carta', '3ª carta'][i], x + SLOT_W / 2, ys + SLOT_H / 2 - 2.6, 'Cardo', 11,
-              GREY_L, align='c')
+            T_centro(c, ['1ª carta', '2ª carta', '3ª carta'][i], x + SLOT_W / 2, ys + SLOT_H / 2 - 4, 'Cardo', 11,
+                     GREY_L)
             T(c, 'LATO ANNO IN ALTO', x + SLOT_W / 2, ys + SLOT_H - 8, 'Pop', 5.2, GREY_L, align='c', sp=0.8)
             x += SLOT_W
     # fascia delle epoche
@@ -157,7 +157,7 @@ def promemoria(c, x0, y0, w):
     for i, (tit, txt) in enumerate(passi):
         x = x0 + i * (cw + 8)
         circle(c, x + 5, y0 + 11, 5, fill=OCRA)
-        T(c, str(i + 1), x + 5, y0 + 13.3, 'Pop-Bold', 10, NAVY, align='c')
+        T_centro(c, str(i + 1), x + 5, y0 + 11, 'Pop-Bold', 10, NAVY)
         T(c, tit, x + 13, y0 + 13.6, 'Cardo', 15, NAVY)
         paragrafo(c, txt, x, y0 + 24, cw, size=9.6)
     y = y0 + 50
@@ -230,7 +230,7 @@ def tessere_monete(out_dir, anni):
                 if lato == 'fronte':
                     rect(c, x, y, TS, TS, fill=col, r=3.2)
                     rect(c, x + 1.6, y + 1.6, TS - 3.2, TS - 3.2, stroke=Color(1, 1, 1, alpha=0.55), lw=0.25, r=2.2)
-                    T(c, L, x + TS / 2, y + TS / 2 + 5.4, 'Pop-Bold', 38, WHITE, align='c')
+                    T_centro(c, L, x + TS / 2, y + TS / 2, 'Pop-Bold', 38, WHITE)
                     icon(c, EPOCHS[k]['icon'], x + TS - 5.6, y + 5.6, 4.2, WHITE, lw=2.0)
                     T(c, LABEL[L].upper(), x + TS / 2, y + TS - 3.4, 'Pop-Med', 5, WHITE, align='c', sp=0.9)
                 else:
@@ -312,7 +312,7 @@ def regolamento(out_dir, n_carte=220):
     zx = sx + 4
     for i, L in enumerate('ABCD'):
         circle(c, zx + 4.2, sy + 24, 4.2, fill=NAVY)
-        T(c, L, zx + 4.2, sy + 25.6, 'Pop-Bold', 9, IVORY, align='c')
+        T_centro(c, L, zx + 4.2, sy + 24, 'Pop-Bold', 9, IVORY)
         zx += 8.4 + 1.2
         if i < 3:
             num, suf, k = anni[i]
@@ -323,8 +323,10 @@ def regolamento(out_dir, n_carte=220):
             c.setLineWidth(0.3)
             c.setFillColor(IVORY)
             c.circle(zx + 7.8, sy + 24, 6, stroke=1, fill=1)
-            T(c, num, zx + 7.8, sy + 25.2 if not suf else sy + 24.4, 'Cardo', 8.5 if len(num) < 4 else 7.6,
-              NAVY, align='c')
+            if suf:
+                T(c, num, zx + 7.8, sy + 24.4, 'Cardo', 8.5 if len(num) < 4 else 7.6, NAVY, align='c')
+            else:
+                T_centro(c, num, zx + 7.8, sy + 24, 'Cardo', 8.5 if len(num) < 4 else 7.6, NAVY)
             if suf:
                 T(c, suf, zx + 7.8, sy + 27.6, 'Cardo', 4.4, NAVY, align='c')
             zx += 15.6 + 1.2
@@ -350,7 +352,7 @@ def regolamento(out_dir, n_carte=220):
         x = X + (i % 2) * (cw + 8)
         yy = y0 + (i // 2) * 31
         circle(c, x + 4.2, yy + 3.6, 4.2, fill=OCRA)
-        T(c, str(i + 1), x + 4.2, yy + 5.5, 'Pop-Bold', 8.5, NAVY, align='c')
+        T_centro(c, str(i + 1), x + 4.2, yy + 3.6, 'Pop-Bold', 8.5, NAVY)
         T(c, tit, x + 11, yy + 5.6, 'Cardo', 13, NAVY)
         paragrafo(c, txt, x + 11, yy + 12, cw - 11)
     y = y0 + 64

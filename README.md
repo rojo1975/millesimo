@@ -50,7 +50,7 @@ python bilancia_lettere.py prototipo_finestra.json --scrivi   # la riporta al 25
 
 ## Rigenerare carte e materiali
 
-Serve Python 3 con reportlab.
+Serve Python 3 con reportlab e fonttools (per centrare lettere e numeri nei cerchi).
 
 ```bash
 cd generatore
