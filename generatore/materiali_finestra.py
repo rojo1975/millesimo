@@ -38,22 +38,56 @@ def nuova(path, w, h, titolo):
     return c
 
 
-def logo(c, cx, cy, r, sw=None, scuro=False):
-    """Il segno: sei archi d'epoca e quattro punti, uno ocra."""
-    sw = sw or r * 0.22
+def _punto(cx, cy, r, ang):
+    """Punto sul cerchio: 0° = ore 12, senso orario (coordinate con y verso il basso)."""
+    a = math.radians(ang - 90)
+    return cx + r * math.cos(a), cy + r * math.sin(a)
+
+
+def _arco(c, cx, cy, r, a0, a1, col, sw):
+    c.setStrokeColor(col)
     c.setLineWidth(sw)
     c.setLineCap(0)
+    p = c.beginPath()
+    p.moveTo(*_punto(cx, cy, r, a0))
+    for k in range(1, 41):
+        p.lineTo(*_punto(cx, cy, r, a0 + (a1 - a0) * k / 40))
+    c.drawPath(p, stroke=1, fill=0)
+
+
+def logo(c, cx, cy, r, sw=None, scuro=False, piccolo=None):
+    """Il segno (D30): l'anello delle sei epoche e, al centro, la Finestra.
+
+    Versione normale (diametro da 10 mm in su): tre carte in fila e una carta
+    ocra inclinata che scende nello spazio tra la seconda e la terza.
+    Versione piccola (sotto i 10 mm): anello più spesso e quattro carte dritte,
+    la terza ocra e un po' sollevata. `piccolo=None` sceglie da solo in base alla misura.
+    """
+    col = IVORY if scuro else NAVY
+    if piccolo is None:
+        piccolo = 2 * r < 10
+    if piccolo:
+        for i, k in enumerate(ERE):
+            _arco(c, cx, cy, r * 0.86, i * 60 + 7, i * 60 + 53, EPOCHS[k]['color'], sw or r * 0.26)
+        w, h, gap = r * 0.22, r * 0.46, r * 0.07
+        for i in range(4):
+            x = cx - (2 * w + 1.5 * gap) + i * (w + gap)
+            y = cy - h / 2 + (-r * 0.08 if i == 2 else 0)
+            rect(c, x, y, w, h, fill=OCRA if i == 2 else col, r=r * 0.04)
+        return
     for i, k in enumerate(ERE):
-        c.setStrokeColor(EPOCHS[k]['color'])
-        start = 90 - i * 60 - 4          # in senso orario da ore 12
-        p = c.beginPath()
-        p.arc(cx - r, cy - r, cx + r, cy + r, startAng=-start, extent=52)
-        c.drawPath(p, stroke=1, fill=0)
-    d = r * 0.27
-    pts = [(-d, -d), (d, -d), (-d, d), (d, d)]
-    for j, (dx, dy) in enumerate(pts):
-        col = OCRA if j == 1 else (IVORY if scuro else NAVY)
-        circle(c, cx + dx, cy + dy, r * 0.19, fill=col)
+        _arco(c, cx, cy, r * 0.9, i * 60 + 5, i * 60 + 55, EPOCHS[k]['color'], sw or r * 0.16)
+    s = r * 1.3                       # scala del gruppo di carte
+    w, h, gap = s * 0.20, s * 0.34, s * 0.16
+    y0 = cy - r * 0.06 - h / 2 + s * 0.16
+    xs = [cx - (1.5 * w + gap) + i * (w + gap) for i in range(3)]
+    for x in xs:
+        rect(c, x, y0, w, h, fill=col, r=s * 0.035)
+    c.saveState()
+    c.translate(xs[1] + w + gap / 2, y0 - h * 0.42)
+    c.rotate(-14)
+    rect(c, -w * 0.45, -h * 0.45, w * 0.9, h * 0.9, fill=OCRA, r=s * 0.03)
+    c.restoreState()
 
 
 def paragrafo(c, testo, x, y, w, font='Pop', size=8.2, col=NAVY, lead=1.42):

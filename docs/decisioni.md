@@ -2,7 +2,7 @@
 
 Ogni scelta importante sul gioco, con il motivo e le alternative scartate. Il file si aggiorna a ogni modifica importante: le decisioni nuove vanno in fondo, quelle superate restano con la nota «superata da».
 
-Ultimo aggiornamento: 18 dicembre 2026
+Ultimo aggiornamento: 21 dicembre 2026
 
 ---
 
@@ -411,6 +411,27 @@ Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli
 
 **Risultato.** 220 carte, 220 anni diversi, 220 fonti verificate; Antichità 37, Medioevo 37, Età moderna 37, Ottocento 36, Novecento 36, Dal 1970 37 (come il mazzo base); livelli 27 / 148 / 45 (prima 24 / 142 / 54); lettere A–D 55 ciascuna (7 carte spostate da `bilancia_lettere.py`); nessun errore nei controlli dell'app. Quattro carte nuove hanno una donna come protagonista (Iotti, Bhutto, Suu Kyi, Szymborska).
 
+## D30 · Nuovo logo: l'anello delle epoche e la Finestra, in due versioni
+
+**Decisione.** Il segno di Millesimo resta un cerchio (scelto da Giovanni il 21 dicembre 2026), ma al centro i quattro punti diventano la Finestra:
+- **versione normale** (diametro da 10 mm in su: scatola, regolamento, plancia, tessere): l'anello delle sei epoche nei loro colori e, al centro, tre carte in fila con una carta ocra inclinata che scende nello spazio tra la seconda e la terza;
+- **versione piccola** (sotto i 10 mm: dorso, angolo delle carte, icone): anello più spesso, quattro carte dritte in fila, la terza ocra e un po' sollevata.
+
+In `materiali_finestra.py` la funzione `logo()` sceglie da sola la versione in base alla misura (si può forzare con `piccolo=True/False`). Oggi il logo si stampa a 10 mm (plancia), 13 mm (retro delle tessere) e 18 mm (regolamento), quindi sempre nella versione normale.
+
+**Perché.**
+- Il logo mostra la mossa del gioco (la carta che va al suo posto) e richiama il sottotitolo «Ogni anno al suo posto».
+- Il cerchio tiene il legame con il nome e con le monete (D4, D10).
+- Allontana il segno dagli spicchi colorati di Trivial Pursuit, che il cerchio a sei archi con quattro punti poteva ricordare.
+
+**Alternative valutate e scartate.**
+- Esagono (a sei lati o pieno): sei lati per sei epoche e legame con il dado dei capitoli, ma perde la moneta, è un'immagine molto usata nei giochi di strategia (Catan), la versione piena sembra un cubo o un dado e non toglie il richiamo a Trivial Pursuit.
+- Zigrinatura (bordo di moneta a 72 tacche colorate), Conio (zigrinatura con la Finestra), Spirale delle epoche: eleganti, ma meno leggibili sotto i 6 mm (la spirale sembra un cerchio rotto).
+- Sei anelli intrecciati: troppo simili ai cerchi olimpici.
+- Finestra con tre barre verticali: non si capiva che fossero carte (osservazione di Giovanni); sostituite da tre rettangoli verticali con angoli arrotondati.
+
+**Da fare.** Prova di stampa (`prova_stampa_logo.pdf`, tutte le misure da 3 a 30 mm su fondo chiaro e scuro) e controllo alla distanza di gioco. Valutare con il consulente di marchi (D22) il deposito del segno insieme al nome.
+
 ---
 
 ## Questioni aperte
@@ -430,6 +451,7 @@ Con giocatori di livello diverso l'esperto vince il 70% delle partite a capitoli
 - [x] Incoerenza nei dati: «Olimpiadi di Sydney» (2000) è classificata «Dal 2000», mentre il generatore assegna il 2000 al Novecento: risolta il 17 dicembre 2026 con la regola delle epoche di D23 (il 2000 sta in «Dal 2000»); corrette anche altre 4 epoche sbagliate nel prototipo.
 - [x] Date sbagliate nel futuro nelle opzioni (carta 107 e altre 3 nei file da 300): tolte il 17 dicembre 2026 (D23).
 - [ ] Carte campione definitive e commissione delle sei incisioni.
+- [ ] Prova di stampa del nuovo logo a tutte le misure (D30).
 - [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 220 su 220 il 17 dicembre 2026; restano da verificare i fatti dei tre file da 300 che non sono entrati nel mazzo.
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
 - [x] Ribilanciare le lettere delle risposte giuste (D18): fatto il 17 dicembre 2026 su prototipo e 900 fatti; da ripetere a ogni nuova carta con `bilancia_lettere.py`.
