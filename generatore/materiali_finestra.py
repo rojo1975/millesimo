@@ -8,6 +8,7 @@ Produce, nella cartella indicata:
   plancia_A3.pdf            plancia (A3 orizzontale) con il promemoria del turno
   plancia_2xA4.pdf          la stessa plancia in due metà A4 da incollare
   tessere_monete.pdf        24 tessere A-D (fronte/retro) e 42 monete
+  carte_epoca.pdf           6 carte epoca (fronte/retro), una per capitolo (D32)
   regolamento.pdf           il regolamento in una pagina A4
 
 USO
@@ -148,10 +149,10 @@ def disegna_plancia(c, x0, y0):
 def promemoria(c, x0, y0, w):
     T(c, 'UN TURNO IN QUATTRO PASSI', x0, y0, 'Pop-Med', 7.2, GREY, sp=1.4)
     passi = [
-        ('Leggi', 'Il Lettore pesca e legge il fatto ad alta voce. L’anno è sul retro: gioca anche lui.'),
+        ('Leggi', 'Il Lettore prende un fatto dalla pila dell’epoca e lo legge. L’anno è sul retro: gioca anche lui.'),
         ('Scegli', 'In 10 secondi ognuno posa coperta una tessera A, B, C o D. Si girano tutte insieme.'),
         ('Gira', 'Si scopre l’anno. Chi ha indovinato prende 1 moneta; se è l’unico, ne prende 2.'),
-        ('Sposta', 'La carta entra nella finestra. Il Lettore ne toglie una a scelta. Il mazzo passa a sinistra.'),
+        ('Sposta', 'La carta entra nella finestra. Il Lettore ne toglie una a scelta. Il ruolo passa a sinistra.'),
     ]
     cw = (w - 3 * 8) / 4
     for i, (tit, txt) in enumerate(passi):
@@ -162,9 +163,10 @@ def promemoria(c, x0, y0, w):
         paragrafo(c, txt, x, y0 + 24, cw, size=9.6)
     y = y0 + 50
     line(c, x0, y, x0 + w, y, LINEN, 0.4)
-    T(c, 'Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori).', x0, y + 8, 'Cardo', 12, NAVY)
-    T(c, 'Stesso anno di una carta della finestra: valgono entrambi gli spazi accanto.', x0 + w, y + 8,
-      'Pop', 7.6, GREY, align='r')
+    T(c, 'Ogni 3 turni girate una nuova carta epoca e rifate la finestra.', x0, y + 8, 'Cardo', 12, NAVY)
+    T(c, 'Vince chi arriva per primo a 7 monete.', x0 + w, y + 8, 'Cardo', 12, NAVY, align='r')
+    T(c, 'Stesso anno di una carta della finestra: valgono entrambi gli spazi accanto.', x0, y + 15,
+      'Pop', 7.6, GREY)
 
 
 def plancia(out_dir):
@@ -279,120 +281,186 @@ def tessere_monete(out_dir, anni):
     c.save()
 
 
+# ------------------------------------------------------------------ carte epoca (D32)
+# gli anni devono seguire epoca_da_anno() di genera_carte.py (D27)
+ANNI_EPOCA = {'ANTICHITÀ': 'fino al 476', 'MEDIOEVO': '477 – 1452', 'ETÀ MODERNA': '1453 – 1799',
+              'OTTOCENTO': '1800 – 1900', 'NOVECENTO': '1901 – 1969', 'DAL 1970': '1970 – oggi'}
+
+
+def carta_epoca_fronte(c, k, x0, y0, edge):
+    """Fronte: pannello del colore dell'epoca su bordo avorio (il taglio non tocca mai due colori diversi)."""
+    e = EPOCHS[k]
+    cx = x0 + g.CW / 2
+    g._sfondo(c, x0, y0, edge, IVORY)
+    rect(c, x0 + 3.2, y0 + 3.2, g.CW - 6.4, g.CH - 6.4, fill=e['color'], r=2.6)
+    rect(c, x0 + 5, y0 + 5, g.CW - 10, g.CH - 10, stroke=Color(1, 1, 1, alpha=0.6), lw=0.25, r=1.6)
+    T(c, 'CAPITOLO', cx, y0 + 13.4, 'Pop-Med', 6.4, IVORY, align='c', sp=1.6)
+    icon(c, e['icon'], cx, y0 + 36, 30, WHITE, lw=1.6)
+    s = 23.0
+    while text_w(e['name'], 'Cardo', s) > g.CW - 16:
+        s -= 0.5
+    T(c, e['name'], cx, y0 + 64, 'Cardo', s, WHITE, align='c')
+    T(c, ANNI_EPOCA[k], cx, y0 + 71.4, 'Pop-Med', 9.0, IVORY, align='c', sp=0.3)
+    T(c, '3 carte nella finestra, poi 3 turni', cx, y0 + 79.2, 'Pop', 5.8, IVORY, align='c')
+
+
+def carta_epoca_retro(c, x0, y0, edge):
+    """Retro uguale per tutte: non deve far capire quale epoca c'è sotto."""
+    cx = x0 + g.CW / 2
+    g._sfondo(c, x0, y0, edge, NAVY)
+    rect(c, x0 + 5, y0 + 5, g.CW - 10, g.CH - 10, stroke=Color(1, 1, 1, alpha=0.35), lw=0.25, r=1.6)
+    logo(c, cx, y0 + 37, 14, scuro=True)
+    T(c, 'Millesimo', cx, y0 + 64, 'Cardo', 20, IVORY, align='c')
+    T(c, 'CARTA EPOCA', cx, y0 + 71, 'Pop-Med', 6.0, OCRA, align='c', sp=1.6)
+
+
+def carte_epoca(out_dir):
+    c = nuova(os.path.join(out_dir, 'carte_epoca.pdf'), 210, 297, 'Millesimo · Ogni anno al suo posto · carte epoca')
+    gx, gy = (210 - 3 * g.CW) / 2, (297 - 3 * g.CH) / 2
+    for lato in ('fronte', 'retro'):
+        g.begin_page(c)
+        for i, k in enumerate(ERE):
+            col, row = i % 3 if lato == 'fronte' else 2 - i % 3, i // 3
+            x, y, edge = gx + col * g.CW, gy + row * g.CH, (col == 0, row == 0, col == 2, row == 1)
+            if lato == 'fronte':
+                carta_epoca_fronte(c, k, x, y, edge)
+            else:
+                carta_epoca_retro(c, x, y, edge)
+        g.crop_marks(c, gx, gy, 3, 2)
+        T(c, 'MILLESIMO · CARTE EPOCA · %s · fronte/retro, ribaltamento sul lato lungo' % lato.upper(),
+          10.5, 7.5, 'Pop', 5, GREY_L, sp=0.6)
+        g.end_page(c)
+    c.save()
+
+
 # ------------------------------------------------------------------ regolamento
 def regolamento(out_dir, n_carte=220):
     c = nuova(os.path.join(out_dir, 'regolamento.pdf'), 210, 297, 'Millesimo · Ogni anno al suo posto · regolamento')
     g.begin_page(c)
     X, W = 18.0, 174.0
-    rect(c, 0, 0, 210, 46, fill=NAVY)
-    logo(c, X + 11, 23, 9, scuro=True)
-    T(c, 'Millesimo', X + 26, 26, 'Cardo', 30, IVORY)
-    T(c, 'OGNI ANNO AL SUO POSTO', X + 27, 34.5, 'Pop-Med', 7.2, OCRA, sp=1.6)
-    T(c, '2–6 giocatori · da 10 anni · 15 minuti', X + W, 22, 'Pop', 8.2, IVORY, align='r')
-    T(c, 'Tre anni sul tavolo, un fatto da piazzare.', X + W, 30, 'Cardo', 11, IVORY, align='r')
-    T(c, 'Tutti rispondono, nessuno deve sapere la data.', X + W, 35.5, 'Cardo', 11, IVORY, align='r')
+    PS = 7.7                          # corpo del testo
+    rect(c, 0, 0, 210, 38, fill=NAVY)
+    logo(c, X + 11, 19, 9, scuro=True)
+    T(c, 'Millesimo', X + 26, 22, 'Cardo', 30, IVORY)
+    T(c, 'OGNI ANNO AL SUO POSTO', X + 27, 30, 'Pop-Med', 7.2, OCRA, sp=1.6)
+    T(c, '2–6 giocatori · da 10 anni · 15 minuti', X + W, 15.5, 'Pop', 8.2, IVORY, align='r')
+    T(c, 'Tre anni sul tavolo, un fatto da piazzare.', X + W, 23.5, 'Cardo', 11, IVORY, align='r')
+    T(c, 'Tutti rispondono, nessuno deve sapere la data.', X + W, 29, 'Cardo', 11, IVORY, align='r')
 
     def titolo(s, y, x=X):
         T(c, s.upper(), x, y, 'Pop-Med', 7.4, HexColor('#B5532E'), sp=1.5)
         return y + 5.2
 
     # colonna sinistra e destra della parte alta
-    y = titolo('Nella scatola', 58)
-    y = paragrafo(c, f'{n_carte} carte: davanti il fatto, dietro l’anno e una curiosità · 1 plancia · '
-                     '24 tessere A–D (4 per giocatore, un colore a testa) · 42 monete.', X, y, 82)
-    y = titolo('Preparazione', y + 4)
-    y = paragrafo(c, 'Ognuno prende le 4 tessere del suo colore. Mescolate il mazzo e posatelo con il fatto in '
-                     'alto. Girate le prime tre carte sul lato dell’anno e mettetele sulla plancia in ordine, '
-                     'dalla più antica alla più recente: è la finestra. Le monete vanno al centro. Il più giovane '
-                     'è il primo Lettore.', X, y, 82)
-    # schema della finestra a destra
-    sx, sy = X + 92, 54
-    rect(c, sx, sy, 82, 50, fill=IVORY, r=3)
-    anni = [('1492', '', 'ETÀ MODERNA'), ('1861', '', 'OTTOCENTO'), ('1969', '', 'NOVECENTO')]
-    zx = sx + 4
-    for i, L in enumerate('ABCD'):
-        circle(c, zx + 4.2, sy + 24, 4.2, fill=NAVY)
-        T_centro(c, L, zx + 4.2, sy + 24, 'Pop-Bold', 9, IVORY)
-        zx += 8.4 + 1.2
-        if i < 3:
-            num, suf, k = anni[i]
-            col = EPOCHS[k]['color']
-            rect(c, zx, sy + 8, 15.6, 32, fill=col, r=1.5)
-            rect(c, zx + 1, sy + 9, 13.6, 30, fill=WHITE, r=1.2)
-            c.setStrokeColor(col)
-            c.setLineWidth(0.3)
-            c.setFillColor(IVORY)
-            c.circle(zx + 7.8, sy + 24, 6, stroke=1, fill=1)
-            if suf:
-                T(c, num, zx + 7.8, sy + 24.4, 'Cardo', 8.5 if len(num) < 4 else 7.6, NAVY, align='c')
-            else:
-                T_centro(c, num, zx + 7.8, sy + 24, 'Cardo', 8.5 if len(num) < 4 else 7.6, NAVY)
-            if suf:
-                T(c, suf, zx + 7.8, sy + 27.6, 'Cardo', 4.4, NAVY, align='c')
-            zx += 15.6 + 1.2
-    T(c, 'A prima · B e C in mezzo · D dopo', sx + 41, sy + 46, 'Pop', 6.6, GREY, align='c')
+    y = titolo('Nella scatola', 48)
+    y = paragrafo(c, f'{n_carte} carte fatto: davanti il fatto, dietro l’anno · 6 carte epoca · 1 plancia · '
+                     '24 tessere A–D (4 a testa) · 42 monete. Per lo spareggio servono carta e penna.', X, y, 82, size=PS)
+    y = titolo('Preparazione', y + 3)
+    y = paragrafo(c, 'Dividete le carte fatto in sei pile, una per epoca (il simbolo è in alto a sinistra), '
+                     'mescolatele e posatele con il fatto in alto. Mescolate coperte le 6 carte epoca. '
+                     'Ognuno prende le 4 tessere del suo colore; le monete vanno al centro. Il più giovane '
+                     'è il primo Lettore.', X, y, 82, size=PS)
+    xd = X + 92
+    y2 = titolo('Si gioca a capitoli', 48, xd)
+    y2 = paragrafo(c, 'Ogni capitolo dura 3 turni e si gioca in una sola epoca. Girate una carta epoca. Prendete tre '
+                     'carte da quella pila, giratele sul lato dell’anno e mettetele sulla plancia in ordine, dalla '
+                     'più antica alla più recente: è la finestra. Dopo 3 turni rimettete tutte le carte usate in '
+                     'fondo alla loro pila, con il fatto in alto, e girate la carta epoca successiva.', xd, y2, 82, size=PS)
+    def schema(sx, sy, w):
+        """La finestra dell'esempio: tre carte e i quattro spazi, centrati in una fascia larga w."""
+        rc, wc, hc, sp = 3.8, 12.6, 25.0, 1.2
+        zx = sx + (w - (8 * rc + 3 * wc + 6 * sp)) / 2
+        cy = sy + hc / 2
+        col = EPOCHS['NOVECENTO']['color']
+        for i, L in enumerate('ABCD'):
+            circle(c, zx + rc, cy, rc, fill=NAVY)
+            T_centro(c, L, zx + rc, cy, 'Pop-Bold', 8.4, IVORY)
+            zx += 2 * rc + sp
+            if i < 3:
+                rect(c, zx, sy, wc, hc, fill=col, r=1.5)
+                rect(c, zx + 0.9, sy + 0.9, wc - 1.8, hc - 1.8, fill=WHITE, r=1.2)
+                c.setStrokeColor(col)
+                c.setLineWidth(0.3)
+                c.setFillColor(IVORY)
+                c.circle(zx + wc / 2, cy, 4.9, stroke=1, fill=1)
+                T_centro(c, ('1912', '1945', '1961')[i], zx + wc / 2, cy, 'Cardo', 7.2, NAVY)
+                zx += wc + sp
 
     # il turno
-    y = max(y, sy + 50) + 9
+    y = max(y, y2) + 5
     line(c, X, y - 4, X + W, y - 4, LINEN, 0.4)
     y = titolo('Un turno in quattro passi', y + 1)
     passi = [
-        ('Leggi', 'Il Lettore pesca la prima carta e legge ad alta voce il fatto, senza girarla. '
-                  'Anche il Lettore gioca: l’anno è sul retro e non lo vede nessuno.'),
+        ('Leggi', 'Il Lettore prende la prima carta dalla pila dell’epoca e legge il fatto, senza girarla. '
+                  'Gioca anche lui: l’anno è sul retro e non lo vede nessuno.'),
         ('Scegli', 'Entro 10 secondi ognuno posa coperta una tessera: A prima della prima carta, B tra la prima '
                    'e la seconda, C tra la seconda e la terza, D dopo la terza. Poi si girano tutte insieme.'),
         ('Gira', 'Il Lettore gira la carta e legge anno e curiosità. Chi ha indovinato prende 1 moneta. '
                  'Se un solo giocatore ha indovinato, ne prende 2.'),
         ('Sposta', 'La carta entra nella finestra al suo posto: ora le carte sono quattro. Il Lettore ne toglie '
-                   'una a scelta e la scarta. Il mazzo passa a sinistra: c’è un nuovo Lettore.'),
+                   'una a scelta e la posa accanto alla carta epoca. Il ruolo di Lettore passa a sinistra.'),
     ]
     cw = (W - 8) / 2
     y0 = y + 2
     for i, (tit, txt) in enumerate(passi):
         x = X + (i % 2) * (cw + 8)
-        yy = y0 + (i // 2) * 31
+        yy = y0 + (i // 2) * 29
         circle(c, x + 4.2, yy + 3.6, 4.2, fill=OCRA)
         T_centro(c, str(i + 1), x + 4.2, yy + 3.6, 'Pop-Bold', 8.5, NAVY)
         T(c, tit, x + 11, yy + 5.6, 'Cardo', 13, NAVY)
         paragrafo(c, txt, x + 11, yy + 12, cw - 11)
-    y = y0 + 64
+    y = y0 + 59
 
     # esempio
     righe = [
-        ('Sul tavolo', '1492 (Colombo in America) · 1861 (Unità d\u2019Italia) · 1969 (uomo sulla Luna).'),
-        ('Si legge', '«Scoppia la Prima guerra mondiale».'),
-        ('Si sceglie', 'Anna pensa che sia prima dell\u2019Unità d\u2019Italia e posa B. '
-                       'Marco pensa che sia tra l\u2019Unità e la Luna e posa C.'),
-        ('Si gira', 'È il 1914, quindi lo spazio C. Solo Marco ha indovinato: prende 2 monete.'),
-        ('Si sposta', 'Il 1914 va tra il 1861 e il 1969. Il Lettore toglie il 1492: '
-                      'sul tavolo restano 1861, 1914, 1969.'),
+        ('Capitolo', 'La carta epoca è il Novecento. Sul tavolo: 1912 (Titanic) · 1945 (Hiroshima) · 1961 (Gagarin).'),
+        ('Si legge', '«Walt Disney crea Topolino».'),
+        ('Si sceglie', 'Anna pensa che sia tra il Titanic e Hiroshima e posa B. Marco pensa che sia prima del Titanic '
+                       'e posa A.'),
+        ('Si gira', 'È il 1928, quindi lo spazio B. Solo Anna ha indovinato: prende 2 monete.'),
+        ('Si sposta', 'Il 1928 va tra il 1912 e il 1945. Il Lettore toglie il 1961: '
+                      'sul tavolo restano 1912, 1928, 1945.'),
     ]
-    lead = 8.0 * 1.42 / M
-    h = 14 + sum(len(wrap(t, 'Pop', 8.0, W - 40)) * lead + 1.4 for _, t in righe)
+    lead = PS * 1.42 / M
+    WS = 82.0                         # fascia dello schema, a sinistra
+    wt = W - WS - 24
+    h = max(8 + sum(len(wrap(s, 'Pop', PS, wt)) * lead + 1.2 for _, s in righe), 46)
     rect(c, X, y, W, h, fill=IVORY, r=3)
     T(c, 'ESEMPIO', X + 6, y + 7, 'Pop-Med', 7, HexColor('#B5532E'), sp=1.5)
-    yy = y + 13
+    schema(X, y + 12, WS)
+    T(c, 'A prima · B e C in mezzo · D dopo', X + WS / 2, y + 42, 'Pop', 6.4, GREY, align='c')
+    yy = y + 7
     for lab, txt in righe:
-        T(c, lab, X + 6, yy, 'Pop-Med', 8.0, NAVY)
-        yy = paragrafo(c, txt, X + 34, yy, W - 40, size=8.0) + 1.4
-    y += h + 8
+        T(c, lab, X + WS + 1, yy, 'Pop-Med', PS, NAVY)
+        yy = paragrafo(c, txt, X + WS + 20, yy, wt, size=PS) + 1.2
+    y += h + 7
 
     # fine e casi
     cw2 = (W - 8) / 2
     ya = titolo('Fine della partita', y)
-    ya = paragrafo(c, 'Vince chi arriva per primo a 7 monete (6 se siete in 5 o 6). Se ci arrivate in più nello '
-                      'stesso turno vince chi ne ha di più; se siete ancora pari, giocate un altro turno.',
-                   X, ya, cw2)
-    ya = titolo('Casi particolari', ya + 4)
+    ya = paragrafo(c, 'Vince chi arriva per primo a 7 monete, anche a metà capitolo. Se ci arrivate in più nello '
+                      'stesso turno vince chi ne ha di più.', X, ya, cw2, size=PS)
+    ya = titolo('Spareggio', ya + 3)
+    ya = paragrafo(c, 'Se siete ancora pari, si legge un altro fatto della stessa epoca e i giocatori pari scrivono '
+                      'di nascosto l’anno: vince chi si avvicina di più. Se la distanza è uguale, un altro fatto.',
+                   X, ya, cw2, size=PS)
+    ya = titolo('Casi particolari', ya + 3)
     ya = paragrafo(c, 'Stesso anno di una carta della finestra: valgono entrambi gli spazi accanto. Nessuno '
-                      'indovina: niente monete, la carta entra comunque e il Lettore ne toglie una.', X, ya, cw2)
+                      'indovina: niente monete, la carta entra comunque. Finite le 6 carte epoca: rimescolatele.',
+                   X, ya, cw2, size=PS)
     xb = X + cw2 + 8
-    yb = titolo('Per chi vuole di più: la Puntata', y, xb)
+    yb = titolo('Regola facile, per famiglie', y, xb)
+    yb = paragrafo(c, 'Senza carte epoca e senza capitoli: mescolate tutte le carte fatto in un solo mazzo e fate la '
+                      'finestra una volta sola, all’inizio. Le carte tolte si scartano. Il resto non cambia.', xb, yb, cw2, size=PS)
+    yb = titolo('Per chi vuole di più: la Puntata', yb + 3, xb)
     yb = paragrafo(c, 'Prima che si girino le tessere puoi posare sulla tua 1 o 2 monete. Se indovini le '
-                      'raddoppi, se sbagli vanno al centro.', xb, yb, cw2)
-    yb = titolo('Il consiglio per il Lettore', yb + 4, xb)
+                      'raddoppi, se sbagli vanno al centro.', xb, yb, cw2, size=PS)
+    yb = titolo('Il consiglio per il Lettore', yb + 3, xb)
     yb = paragrafo(c, 'Togliere una carta vicina stringe la finestra e rende il turno difficile; toglierne una '
-                      'lontana lo rende facile. Scegli tu.', xb, yb, cw2)
+                      'lontana lo rende facile. Quando accanto alla carta epoca ci sono due carte tolte, il '
+                      'prossimo è l’ultimo turno del capitolo.', xb, yb, cw2, size=PS)
+    if max(ya, yb) > 287:
+        print('ATTENZIONE: il testo del regolamento arriva a %.0f mm, troppo in basso' % max(ya, yb))
     T(c, 'Millesimo · Ogni anno al suo posto · prototipo per playtest · dicembre 2026', 105, 290, 'Pop', 6, GREY_L, align='c')
     g.end_page(c)
     c.save()
@@ -418,8 +486,9 @@ def main():
     random.Random(1).shuffle(anni)
     plancia(a.output)
     tessere_monete(a.output, anni or ['1492'])
+    carte_epoca(a.output)
     regolamento(a.output, len(carte))
-    print('Fatto: plancia_A3.pdf, plancia_2xA4.pdf, tessere_monete.pdf, regolamento.pdf in', a.output)
+    print('Fatto: plancia_A3.pdf, plancia_2xA4.pdf, tessere_monete.pdf, carte_epoca.pdf, regolamento.pdf in', a.output)
 
 
 if __name__ == '__main__':

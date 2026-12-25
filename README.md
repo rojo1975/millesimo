@@ -18,16 +18,18 @@ Il sottotitolo non nomina la storia di proposito: lo stesso gioco funziona con q
 | `generatore/` | Script Python che producono carte e materiali stampabili, i 900 fatti in JSON, le verifiche delle fonti, i font |
 | `originali/` | Materiali della prima versione (gioco a date A–D): regolamento, modalità aggiuntive, carte, scatola, identità visiva |
 | `app/` | App web locale per gestire le carte nei JSON (avvio: `python app/app.py`, istruzioni in `app/LEGGIMI.md`) |
-| `strumenti/` | Simulazione della difficoltà della Finestra |
+| `strumenti/` | Simulazioni: difficoltà della Finestra, varianti di regola, scelta dell'epoca |
 
 ## Come si gioca
 
-1. **Leggi.** Il Lettore pesca una carta e legge il fatto. L'anno è sul retro: gioca anche lui.
+Si gioca a capitoli di 3 turni, ognuno in una sola epoca: si gira una **carta epoca** e si prepara la finestra con tre carte di quell'epoca.
+
+1. **Leggi.** Il Lettore prende un fatto dalla pila dell'epoca e lo legge. L'anno è sul retro: gioca anche lui.
 2. **Scegli.** Entro 10 secondi ognuno posa coperta una tessera A, B, C o D. Si girano tutte insieme.
 3. **Gira.** Si scopre l'anno. Chi ha indovinato prende 1 moneta; se è l'unico, ne prende 2.
-4. **Sposta.** La carta entra nella finestra al suo posto. Il Lettore ne toglie una a scelta. Il mazzo passa a sinistra.
+4. **Sposta.** La carta entra nella finestra al suo posto. Il Lettore ne toglie una a scelta. Il ruolo passa a sinistra.
 
-Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori). Regole complete in [`docs/regole-la-finestra.md`](docs/regole-la-finestra.md).
+Vince chi arriva per primo a 7 monete; in caso di parità, chi scrive l'anno più vicino. Regole complete in [`docs/regole-la-finestra.md`](docs/regole-la-finestra.md).
 
 ## Stampare il prototipo
 
@@ -36,6 +38,7 @@ Il repository non contiene PDF di stampa: si generano con gli script (vedi sotto
 - `carte_finestra_220.pdf`: fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
 - `plancia_A3.pdf` oppure `plancia_2xA4.pdf` (due metà da incollare)
 - `tessere_monete.pdf`: pagine 1–2 fronte/retro, pagina 3 solo fronte
+- `carte_epoca.pdf`: 6 carte epoca, fronte/retro, ribaltamento sul lato lungo, stesso cartoncino delle carte
 - `regolamento.pdf`: una pagina A4
 
 ## Lettere delle risposte A–D
@@ -64,7 +67,7 @@ pip install -r requirements.txt
 # 2. carte (modalità finestra, predefinita)
 python genera_carte.py prototipo_finestra.json -o carte_finestra.pdf
 
-# 3. plancia, tessere, monete, regolamento
+# 3. plancia, tessere, monete, carte epoca, regolamento
 python materiali_finestra.py prototipo_finestra.json -o materiali
 ```
 
@@ -79,13 +82,13 @@ La vecchia modalità a date A–D è ancora disponibile (`-m classico`). Ora spo
 | Scatola | Contenuto |
 | --- | --- |
 | Millesimo · Storia | gioco base, fatti dall'antichità a oggi |
-| Millesimo · Cinema, Musica, Invenzioni, Sport, Italia… | espansioni da circa 110 carte, stesse regole, mescolabili con la base |
+| Millesimo · Cinema, Musica, Invenzioni, Sport, Italia… | mazzi autonomi da 220 carte, stesse regole (D24) |
 
 ## Stato
 
 - [x] Analisi dei concorrenti e scelta della variante
 - [x] Nome e sottotitolo: Millesimo – Ogni anno al suo posto
-- [x] Prototipo stampabile (220 carte, plancia, tessere, monete, regolamento)
+- [x] Prototipo stampabile (220 carte, 6 carte epoca, plancia, tessere, monete, regolamento)
 - [x] Correzione dello sbilanciamento delle risposte A–D nel generatore
 - [ ] Playtest su 5 gruppi: secondi per turno, minuti per partita, chi vince, se il Lettore stringe troppo la finestra
 - [x] Fonte autorevole verificata per ogni carta del mazzo da 220 (restano da verificare gli altri fatti dei tre file da 300)

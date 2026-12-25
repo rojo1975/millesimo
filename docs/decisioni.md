@@ -2,7 +2,7 @@
 
 Ogni scelta importante sul gioco, con il motivo e le alternative scartate. Il file si aggiorna a ogni modifica importante: le decisioni nuove vanno in fondo, quelle superate restano con la nota «superata da».
 
-Ultimo aggiornamento: 21 dicembre 2026
+Ultimo aggiornamento: 25 dicembre 2026
 
 ---
 
@@ -34,7 +34,7 @@ Ultimo aggiornamento: 21 dicembre 2026
 
 **Perché.** Il turno dura 30–45 secondi, nessuno aspetta e la rivelazione simultanea crea un momento di tensione a ogni carta. Il Lettore gioca anche lui, perché l'anno è sul retro.
 
-## D4 · Punteggio e fine partita
+## D4 · Punteggio e fine partita (6 monete in 5-6 giocatori e turno in più superati da D32)
 
 **Decisione.** Chi indovina prende 1 moneta; se è l'unico, ne prende 2. Vince chi arriva per primo a 7 monete (6 con 5 o 6 giocatori). Se ci arrivano in più nello stesso turno vince chi ne ha di più; se c'è ancora parità si gioca un altro turno.
 
@@ -88,7 +88,7 @@ Ultimo aggiornamento: 21 dicembre 2026
 
 **Perché.** Sul tavolo le carte stanno quasi sempre sul lato dell'anno, quindi il retro è la faccia che si vede di più. Il nome suggerisce i due temi: l'anno su una moneta e sull'etichetta di un vino. Sei incisioni danno unità alla serie a un costo sostenibile.
 
-## D11 · Esempio del regolamento
+## D11 · Esempio del regolamento (superata da D32)
 
 **Decisione.** Finestra 1492 – 1861 – 1969; fatto: Prima guerra mondiale (1914); un solo giocatore indovina e prende 2 monete; il Lettore toglie il 1492.
 
@@ -340,7 +340,7 @@ Dal 2000 resta a 26 carte (27 prima della correzione di D23) perché con un anno
 
 **Limiti della ricerca.** Cifre di vendita da comunicati, schede di negozi o editori, non verificate in modo indipendente; solo il comunicato Jumbo è stato aperto per intero. Mancano vendite di Timeline e Anno Domini, prezzi italiani di Hitster, dati su crowdfunding e distribuzione italiana.
 
-## D27 · Regola a capitoli e nuovi confini delle epoche: l'ultima epoca è «Dal 1970»
+## D27 · Regola a capitoli e nuovi confini delle epoche: l'ultima epoca è «Dal 1970» (dado e punti provvisori superati da D32)
 
 **Decisione.**
 - La regola da provare nei playtest come regola normale è **a capitoli**: le carte stanno nella scatola in sei pile, una per epoca; per 3 turni finestra e fatti da piazzare vengono dalla stessa epoca, poi si cambia epoca (scelta con un dado a sei facce, provvisorio). Il turno (Leggi, Scegli, Gira, Sposta) e il punteggio restano quelli di D3 e D4. Il pareggio a 7 monete si risolve con lo spareggio dell'anno scritto: il Lettore legge un fatto della pila del capitolo e vince chi scrive l'anno più vicino. Le regole attuali, con il mazzo mescolato e la finestra mista, restano come «regola facile» per famiglie e bambini. Proposta da Claude e accolta da Giovanni il 18 dicembre 2026; il regolamento si riscrive dopo aver deciso i punti provvisori.
@@ -440,11 +440,49 @@ In `materiali_finestra.py` la funzione `logo()` sceglie da sola la versione in b
 
 **Perché.** Con la linea di base calcolata a occhio le lettere risultavano un po' basse nei cerchi della plancia; con la scritta centrata sull'inchiostro il risultato è corretto per ogni font e ogni misura.
 
+## D32 · Sei carte epoca per scegliere l'epoca del capitolo
+
+**Decisione.** Confermata da Giovanni il 25 dicembre 2026; chiude i punti lasciati provvisori da D27.
+- L'epoca di ogni capitolo la decidono **sei carte epoca**, una per epoca, mescolate coperte: a ogni capitolo se ne gira una. Quelle girate restano scoperte, quindi un'epoca non si ripete finché non sono uscite tutte e sei; poi si rimescolano. Niente dado.
+- Un capitolo dura **3 turni**. Il Lettore cambia a ogni turno, come in D3.
+- Si vince a **7 monete in qualunque numero di giocatori** (prima 6 in 5 o 6, D4).
+- Spareggio: un altro fatto della stessa epoca, i giocatori pari **scrivono** l'anno e vince il più vicino. Servono carta e penna.
+- Le carte tolte dalla finestra si posano accanto alla carta epoca: quando sono due, il prossimo è l'ultimo turno del capitolo. A fine capitolo tutte le carte usate tornano in fondo alla loro pila.
+- La regola facile (mazzo unico, senza capitoli) resta per le famiglie.
+
+**Perché.** Simulazione del 25 dicembre 2026 (`strumenti/simulazione_lettore.py`, 20.000 partite per caso, mazzo base; ogni giocatore è più forte in un'epoca e, se può, la sceglie). Lo scarto è la differenza in punti percentuali tra il posto che vince di più e quello che vince di meno; circa un punto è rumore statistico.
+
+| Giocatori | Sceglie il Lettore, che cambia a ogni turno (capitoli da 3) | Sceglie il Lettore, fisso per il capitolo (capitoli da 3) | Sceglie il Lettore, fisso (capitoli da 2, 7 monete) | Epoca a caso senza ripetizioni (capitoli da 3, 7 monete) |
+| --- | --- | --- | --- | --- |
+| 2 | 0,8 | 0,8 | 0,4 | 0,0 |
+| 3 | 8,5 | 0,7 | 0,3 | 1,1 |
+| 4 | 7,3 | 5,7 | 2,9 | 0,3 |
+| 5 | 11,7 | 12,0 | 2,6 | 0,7 |
+| 6 | 10,2 | 10,1 | 3,1 | 0,7 |
+
+- Con l'epoca a caso nessun posto è avvantaggiato e nessuno perde tempo a decidere.
+- Con il Lettore che sceglie e cambia a ogni turno, in 3 giocatori sceglierebbe sempre lo stesso (turni 1, 4 e 7).
+- Con 7 monete per tutti sparisce un'eccezione e in 5-6 giocatori i pareggi calano un po' (dal 46% al 41% in 5, dal 53% al 47% in 6).
+
+**Alternative scartate.**
+- Dado a sei facce: stesso risultato, ma bisogna ritirare se esce un'epoca già giocata e ricordare quali sono uscite; Giovanni preferiva evitare i dadi.
+- Sceglie il Lettore, oppure chi ha meno monete: più coinvolgente ma meno equo.
+
+**Lati negativi accettati.** Sei carte in più nella scatola. I giocatori non scelgono l'epoca: al Lettore resta la scelta della carta da togliere. I pareggi a 7 restano frequenti nel modello (22-47% secondo il numero di giocatori), sopra la soglia di D26 (meno di 1 su 6): lo spareggio li chiude con una carta, ma nel playtest va visto se dà fastidio.
+
+**Fatto il 25 dicembre 2026.**
+- `materiali_finestra.py` produce anche `carte_epoca.pdf` (fronte/retro, 63 × 88 mm come le altre). Fronte: pannello nel colore dell'epoca su bordo avorio, simbolo grande (D20, D28), nome e anni. Retro blu con il logo (D30), uguale per tutte per non rivelare l'epoca.
+- Regolamento riscritto, sempre in una pagina A4, in `docs/regole-la-finestra.md` e nel PDF; promemoria della plancia, README e Uso.txt aggiornati. Nuovo esempio, tutto nel Novecento: finestra 1912 – 1945 – 1961, fatto «Walt Disney crea Topolino» (1928), solo Anna indovina e prende 2 monete, il Lettore toglie il 1961.
+- Corretto lo schema della finestra nel regolamento: la terza carta e il cerchio D uscivano dal riquadro.
+
+**Da guardare nel playtest.** Le pile stanno con il fatto in alto, quindi il primo fatto di ogni pila si può leggere prima del suo turno: se qualcuno ne approfitta, si coprono le pile.
+
 ---
 
 ## Questioni aperte
 
-- [ ] Playtest su 5 gruppi con la regola a capitoli (D27) e la regola facile, con le soglie di D26: secondi per turno, minuti per partita, pareggi, chi vince, risposte giuste per epoca, se il Lettore stringe troppo la finestra (D5). Decidere scelta dell'epoca, durata del capitolo e forma dello spareggio, poi riscrivere il regolamento.
+- [ ] Playtest su 5 gruppi con la regola a capitoli e le carte epoca (D27, D32) e con la regola facile, con le soglie di D26: secondi per turno, minuti per partita, pareggi e spareggi, chi vince, risposte giuste per epoca, se il Lettore stringe troppo la finestra (D5), se qualcuno legge in anticipo i fatti in cima alle pile (D32).
+- [x] Scelta dell'epoca, durata del capitolo e forma dello spareggio; regolamento riscritto: fatto il 25 dicembre 2026 (D32).
 - [ ] Scrivere il metodo per la scelta delle carte (griglia per epoca, tema, area, protagonista, livello, con quote) e cercare i fatti nuovi per «Dal 1970», soprattutto 1970–1999 (D27).
 - [ ] Nome definitivo dell'ultima epoca «Dal 1970» (D27); simbolo scelto: computer (D28).
 - [x] Nove carte nuove «Dal 1970» nel mazzo base al posto di nove soggetti ripetuti: fatto il 18 dicembre 2026 (D28).

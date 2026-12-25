@@ -15,10 +15,11 @@ MILLESIMO · LA FINESTRA · come generare il prototipo
    Il retro mostra il titolo del fatto: se è troppo lungo aggiungi nel JSON il campo
    "breve", es. "breve": "Nasce Roma".
 
-3) Plancia, tessere, monete e regolamento
+3) Plancia, tessere, monete, carte epoca e regolamento
    python materiali_finestra.py prototipo_finestra.json -o materiali
    - plancia_A3.pdf       (oppure plancia_2xA4.pdf da incollare)
    - tessere_monete.pdf   pagine 1-2 fronte/retro, pagina 3 solo fronte
+   - carte_epoca.pdf      6 carte epoca, pagine 1-2 fronte/retro (valgono per tutti i mazzi)
    - regolamento.pdf
 
 Dopo aver aggiunto o cambiato carte, bilancia le lettere delle risposte giuste (A-D al 25%):
