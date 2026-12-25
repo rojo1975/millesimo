@@ -477,6 +477,14 @@ In `materiali_finestra.py` la funzione `logo()` sceglie da sola la versione in b
 
 **Da guardare nel playtest.** Le pile stanno con il fatto in alto, quindi il primo fatto di ogni pila si può leggere prima del suo turno: se qualcuno ne approfitta, si coprono le pile.
 
+## D33 · I PDF del mazzo di prova stanno nel repository, in `stampa/`
+
+**Decisione.** Su richiesta di Giovanni (25 dicembre 2026) la cartella `stampa/` del repository contiene i PDF pronti per il playtest: `carte_finestra.pdf` (220 carte del mazzo base, 50 pagine fronte/retro), `carte_epoca.pdf`, `tessere_monete.pdf`, `plancia_A3.pdf`, `plancia_2xA4.pdf`, `regolamento.pdf` e `prova_stampa_logo.pdf` (D30). Sostituisce la scelta del 17 dicembre 2026 di non tenere PDF nel repository.
+
+**Regola di lavoro.** Quando cambiano carte, regole o grafica i PDF si rigenerano nello stesso commit, con i due comandi scritti nel README. Il motivo per cui i vecchi PDF erano stati cancellati era proprio che non corrispondevano più alle carte. `prova_stampa_logo.pdf` non è prodotto dai due comandi: si rifà solo se cambia il logo.
+
+**Perché.** Con le regole di D32 il prototipo è completo e si può giocare: chi apre il repository trova subito che cosa stampare.
+
 ---
 
 ## Questioni aperte
@@ -501,5 +509,5 @@ In `materiali_finestra.py` la funzione `logo()` sceglie da sola la versione in b
 - [x] Trovare e verificare una fonte autorevole per ogni carta del prototipo (D16): fatte 220 su 220 il 17 dicembre 2026; restano da verificare i fatti dei tre file da 300 che non sono entrati nel mazzo.
 - [ ] Controllare le curiosità delle carte con una fonte autorevole (D16).
 - [x] Ribilanciare le lettere delle risposte giuste (D18): fatto il 17 dicembre 2026 su prototipo e 900 fatti; da ripetere a ogni nuova carta con `bilancia_lettere.py`.
-- [ ] Rigenerare i PDF di stampa quando il mazzo del prototipo è definitivo (`genera_carte.py` e `materiali_finestra.py`, comandi nel README). I cinque PDF vecchi sono stati cancellati dal repository il 17 dicembre 2026, su richiesta di Giovanni, perché non riflettevano i testi cambiati e le carte sostituite.
+- [x] PDF di stampa del mazzo di prova: generati il 25 dicembre 2026 in `stampa/` (D33); da rigenerare a ogni modifica di carte, regole o grafica. I cinque PDF vecchi sono stati cancellati dal repository il 17 dicembre 2026, su richiesta di Giovanni, perché non riflettevano i testi cambiati e le carte sostituite.
 - [x] Anni uguali nel prototipo: nove coppie risolte il 17 dicembre 2026 sostituendo una carta per coppia (vedi «Terza tornata»). Da ricontrollare ogni volta che si cambia o si aggiunge una carta.

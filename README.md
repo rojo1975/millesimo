@@ -16,6 +16,7 @@ Il sottotitolo non nomina la storia di proposito: lo stesso gioco funziona con q
 | --- | --- |
 | `docs/` | Registro delle decisioni (`decisioni.md`), analisi dei concorrenti e proposta di gioco, regole |
 | `generatore/` | Script Python che producono carte e materiali stampabili, i 900 fatti in JSON, le verifiche delle fonti, i font |
+| `stampa/` | PDF pronti da stampare per il mazzo di prova |
 | `originali/` | Materiali della prima versione (gioco a date A–D): regolamento, modalità aggiuntive, carte, scatola, identità visiva |
 | `app/` | App web locale per gestire le carte nei JSON (avvio: `python app/app.py`, istruzioni in `app/LEGGIMI.md`) |
 | `strumenti/` | Simulazioni: difficoltà della Finestra, varianti di regola, scelta dell'epoca |
@@ -33,13 +34,16 @@ Vince chi arriva per primo a 7 monete; in caso di parità, chi scrive l'anno pi�
 
 ## Stampare il prototipo
 
-Il repository non contiene PDF di stampa: si generano con gli script (vedi sotto) quando il mazzo è definitivo. Dopo la generazione:
+I PDF pronti sono in [`stampa/`](stampa/). Stampare al 100%, senza «adatta alla pagina»:
 
-- `carte_finestra_220.pdf`: fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
+- `carte_finestra.pdf`: 220 carte, 50 pagine (25 fogli), fronte/retro, ribaltamento sul lato lungo, cartoncino 300 g/m²
 - `plancia_A3.pdf` oppure `plancia_2xA4.pdf` (due metà da incollare)
 - `tessere_monete.pdf`: pagine 1–2 fronte/retro, pagina 3 solo fronte
 - `carte_epoca.pdf`: 6 carte epoca, fronte/retro, ribaltamento sul lato lungo, stesso cartoncino delle carte
 - `regolamento.pdf`: una pagina A4
+- `prova_stampa_logo.pdf`: il logo da 3 a 30 mm, per il controllo di stampa
+
+Servono anche carta e penna per lo spareggio.
 
 ## Lettere delle risposte A–D
 
@@ -65,10 +69,10 @@ pip install -r requirements.txt
 # python mazzo_prototipo.py millesimo_bilanciato_1_300.json millesimo_bilanciato_301_600.json millesimo_bilanciato_601_900.json --senza-delicate -o mazzo_estratto.json
 
 # 2. carte (modalità finestra, predefinita)
-python genera_carte.py prototipo_finestra.json -o carte_finestra.pdf
+python genera_carte.py prototipo_finestra.json -o ../stampa/carte_finestra.pdf
 
 # 3. plancia, tessere, monete, carte epoca, regolamento
-python materiali_finestra.py prototipo_finestra.json -o materiali
+python materiali_finestra.py prototipo_finestra.json -o ../stampa
 ```
 
 Dettagli e opzioni in [`generatore/Uso.txt`](generatore/Uso.txt). Per un titolo troppo lungo sul retro della carta, aggiungere nel JSON il campo `"breve"`.
